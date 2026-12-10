@@ -12,7 +12,7 @@ import { Home } from './pages/Home'
 import { Postes } from './pages/Postes'
 import { OrientationTest } from './pages/OrientationTest'
 import { Revision } from './pages/Revision'
-import { ComingSoon } from './pages/ComingSoon'
+import { Dashboard } from './pages/Dashboard'
 import { NotAuthorized } from './pages/NotAuthorized'
 
 function Shell({ children }: { children: ReactNode }) {
@@ -93,7 +93,7 @@ export default function App() {
               path="/tableau-de-bord"
               element={
                 <ProtectedRoute allowedRoles={['president']}>
-                  <ComingSoon titleKey="nav.dashboard" />
+                  <Dashboard />
                 </ProtectedRoute>
               }
             />
