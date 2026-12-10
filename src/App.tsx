@@ -11,6 +11,7 @@ import { ResetPassword } from './pages/auth/ResetPassword'
 import { Home } from './pages/Home'
 import { Postes } from './pages/Postes'
 import { OrientationTest } from './pages/OrientationTest'
+import { Revision } from './pages/Revision'
 import { ComingSoon } from './pages/ComingSoon'
 import { NotAuthorized } from './pages/NotAuthorized'
 
@@ -84,7 +85,7 @@ export default function App() {
               path="/revision"
               element={
                 <ProtectedRoute>
-                  <ComingSoon titleKey="nav.revision" />
+                  <Revision />
                 </ProtectedRoute>
               }
             />

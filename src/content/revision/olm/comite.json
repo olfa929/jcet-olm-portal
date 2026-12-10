@@ -1,0 +1,193 @@
+[
+  {
+    "id": "olm-comite-q1",
+    "reglement": "olm",
+    "chapitreId": "olm-comite",
+    "type": "qcm",
+    "question": { "fr": "Quel poste du Comité de l'OLM est pourvu d'office, sans élection ?", "ar": "أي منصب في مكتب المنظمة المحلية يُشغل بحكم القانون دون انتخاب؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Secrétaire Général", "ar": "الكاتب العام" } },
+      { "id": "b", "texte": { "fr": "Le Trésorier", "ar": "أمين المال" } },
+      { "id": "c", "texte": { "fr": "Le Past-Président", "ar": "الرئيس السابق" } },
+      { "id": "d", "texte": { "fr": "Le Conseiller Juridique", "ar": "المستشار القانوني" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Le Past-Président (Président sortant) est membre de droit, poste pourvu d'office.", "ar": "الرئيس السابق عضو بحكم القانون، منصب يُشغل بحكم القانون." },
+    "reference": { "fr": "Article 5, RI OLM, p. 28", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  },
+  {
+    "id": "olm-comite-q2",
+    "reglement": "olm",
+    "chapitreId": "olm-comite",
+    "type": "qcm",
+    "question": { "fr": "Combien de postes électifs compte le Comité de l'OLM (hors Past-Président et Conseiller Juridique) ?", "ar": "كم عدد المناصب الانتخابية في مكتب المنظمة المحلية (باستثناء الرئيس السابق والمستشار القانوني)؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "3", "ar": "3" } },
+      { "id": "b", "texte": { "fr": "4", "ar": "4" } },
+      { "id": "c", "texte": { "fr": "5", "ar": "5" } },
+      { "id": "d", "texte": { "fr": "7", "ar": "7" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 5 : « 5 Postes électifs » (Président, Secrétaire Général, Trésorier, VP Formation et Développement, VP Programmes et Relations Extérieures).", "ar": "المادة 5: «5 مناصب انتخابية» (الرئيس، الكاتب العام، أمين المال، نائبا الرئيس للتكوين والبرامج)." },
+    "reference": { "fr": "Article 5, RI OLM, p. 28", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  },
+  {
+    "id": "olm-comite-q3",
+    "reglement": "olm",
+    "chapitreId": "olm-comite",
+    "type": "qcm",
+    "question": { "fr": "Qui désigne le Conseiller Juridique de l'OLM ?", "ar": "من يُعيّن المستشار القانوني للمنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "L'Assemblée Générale, par élection annuelle", "ar": "الجمعية العامة، بانتخاب سنوي" } },
+      { "id": "b", "texte": { "fr": "Le Président nouvellement élu, avec l'approbation du Comité", "ar": "الرئيس المنتخب حديثًا، بموافقة المكتب" } },
+      { "id": "c", "texte": { "fr": "Le Bureau National, sur proposition du VPE de zone", "ar": "المكتب الوطني، بناءً على اقتراح نائب الرئيس التنفيذي" } },
+      { "id": "d", "texte": { "fr": "Le Past-Président, en concertation avec le Trésorier", "ar": "الرئيس السابق، بالتشاور مع أمين المال" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 5 : le Président nouvellement élu désigne un Conseiller Juridique avec l'approbation du Comité.", "ar": "المادة 5: يعيّن الرئيس المنتخب حديثًا مستشارًا قانونيًا بموافقة المكتب." },
+    "reference": { "fr": "Article 5, RI OLM, p. 29", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  },
+  {
+    "id": "olm-comite-q4",
+    "reglement": "olm",
+    "chapitreId": "olm-comite",
+    "type": "qcm",
+    "question": { "fr": "Quelle est l'une des responsabilités du Secrétaire Général de l'OLM ?", "ar": "ما هي إحدى مسؤوليات الكاتب العام للمنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Tenir les comptes de l'OLM", "ar": "مسك حسابات المنظمة المحلية" } },
+      { "id": "b", "texte": { "fr": "Établir et diffuser les procès-verbaux", "ar": "إعداد ونشر محاضر الجلسات" } },
+      { "id": "c", "texte": { "fr": "Désigner le Conseiller Juridique", "ar": "تعيين المستشار القانوني" } },
+      { "id": "d", "texte": { "fr": "Représenter l'OLM en justice", "ar": "تمثيل المنظمة المحلية قضائيًا" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 5 : il assure le secrétariat de séance et diffuse les procès-verbaux correspondants.", "ar": "المادة 5: يتولى كتابة محاضر الجلسات ونشرها." },
+    "reference": { "fr": "Article 5, RI OLM, p. 28-29", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 28-29" }
+  },
+  {
+    "id": "olm-comite-q5",
+    "reglement": "olm",
+    "chapitreId": "olm-comite",
+    "type": "qcm",
+    "question": { "fr": "Avant quelle date le trésorier sortant doit-il transmettre les documents et les biens au trésorier élu ?", "ar": "قبل أي تاريخ يجب على أمين المال المنتهية مهامه تسليم الوثائق والممتلكات لأمين المال المنتخب؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le 31 décembre de l'année civile", "ar": "31 ديسمبر من السنة الميلادية" } },
+      { "id": "b", "texte": { "fr": "Le 1er janvier de l'année suivante", "ar": "1 جانفي من السنة الموالية" } },
+      { "id": "c", "texte": { "fr": "Lors de la Convention Nationale", "ar": "خلال المؤتمر الوطني" } },
+      { "id": "d", "texte": { "fr": "Dans un délai de 3 mois", "ar": "في غضون 3 أشهر" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 5 : passation en documents et en biens au trésorier élu au plus tard le 31 décembre.", "ar": "المادة 5: تسليم الوثائق والممتلكات لأمين المال المنتخب في موفى ديسمبر على أقصى تقدير." },
+    "reference": { "fr": "Article 5, RI OLM, p. 29", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  },
+  {
+    "id": "olm-comite-q6",
+    "reglement": "olm",
+    "chapitreId": "olm-comite",
+    "type": "qcm",
+    "question": { "fr": "Quelle responsabilité incombe spécifiquement au VP Formation et Développement ?", "ar": "ما هي المسؤولية الخاصة بنائب الرئيس المكلف بالتكوين والتنمية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Préparer les dossiers de récompenses de l'OLM à la JCI", "ar": "تحضير ملفات مكافآت المنظمة المحلية لدى الغرفة الدولية" } },
+      { "id": "b", "texte": { "fr": "Tenir à jour l'annuaire des adhérents", "ar": "تحديث دليل الأعضاء" } },
+      { "id": "c", "texte": { "fr": "Représenter l'OLM dans les actes de la vie civile", "ar": "تمثيل المنظمة المحلية في التصرفات المدنية" } },
+      { "id": "d", "texte": { "fr": "Tenir les comptes de l'OLM", "ar": "مسك حسابات المنظمة المحلية" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 5 : il établit et met à jour l'annuaire des adhérents de l'OLM.", "ar": "المادة 5: يضع ويحدّث دليل أعضاء المنظمة المحلية." },
+    "reference": { "fr": "Article 5, RI OLM, p. 29", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  },
+  {
+    "id": "olm-comite-q7",
+    "reglement": "olm",
+    "chapitreId": "olm-comite",
+    "type": "qcm",
+    "question": { "fr": "Quelle responsabilité incombe spécifiquement au VP Programmes et Relations Extérieures ?", "ar": "ما هي المسؤولية الخاصة بنائب الرئيس المكلف بالبرامج والعلاقات الخارجية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Susciter et promouvoir les jumelages avec d'autres OLM", "ar": "تحفيز وتعزيز التوأمة مع منظمات محلية أخرى" } },
+      { "id": "b", "texte": { "fr": "Désigner le Conseiller Juridique", "ar": "تعيين المستشار القانوني" } },
+      { "id": "c", "texte": { "fr": "Tenir les comptes de l'OLM", "ar": "مسك حسابات المنظمة المحلية" } },
+      { "id": "d", "texte": { "fr": "Convoquer les Assemblées Générales", "ar": "استدعاء الجمعيات العامة" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 5 : il doit susciter et promouvoir les jumelages et les échanges avec d'autres OLM.", "ar": "المادة 5: يجب أن يحفز وينمي التوأمة والتبادل مع منظمات محلية أخرى." },
+    "reference": { "fr": "Article 5, RI OLM, p. 29", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  },
+  {
+    "id": "olm-comite-q8",
+    "reglement": "olm",
+    "chapitreId": "olm-comite",
+    "type": "qcm",
+    "question": { "fr": "Que transmet le Past-Président au nouveau Comité, et au plus tard quand ?", "ar": "ماذا يسلم الرئيس السابق للمكتب الجديد، وفي أي أجل أقصى؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Uniquement les archives, sans date limite", "ar": "الأرشيف فقط، دون أجل محدد" } },
+      { "id": "b", "texte": { "fr": "Ses pouvoirs et les biens de l'OLM, au plus tard le 31 décembre", "ar": "صلاحياته وممتلكات المنظمة المحلية، في موفى ديسمبر على أقصى تقدير" } },
+      { "id": "c", "texte": { "fr": "Le rapport financier, avant la Convention Nationale", "ar": "التقرير المالي، قبل المؤتمر الوطني" } },
+      { "id": "d", "texte": { "fr": "Rien, le poste est honorifique", "ar": "لا شيء، المنصب شرفي" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 5 : il transmet ses pouvoirs ainsi que les biens de l'OLM au plus tard le 31 décembre de l'année civile.", "ar": "المادة 5: يسلم صلاحياته وممتلكات المنظمة المحلية في موفى ديسمبر من السنة الميلادية على أقصى تقدير." },
+    "reference": { "fr": "Article 5, RI OLM, p. 28", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  },
+  {
+    "id": "olm-comite-tl1",
+    "reglement": "olm",
+    "chapitreId": "olm-comite",
+    "type": "texte_libre",
+    "question": {
+      "fr": "Quels sont les 7 postes qui composent le Comité de l'OLM ? Pour chacun, précisez s'il est élu, désigné ou de droit.",
+      "ar": "ما هي المناصب السبعة التي يتكون منها مكتب المنظمة المحلية؟ حدد لكل منها إن كان منتخبًا أو معيَّنًا أو بحكم القانون."
+    },
+    "reponseModele": {
+      "fr": "Le Comité de l'OLM comprend 5 postes élus (Président, Secrétaire Général, Trésorier, VP Formation et Développement, VP Programmes et Relations Extérieures), 1 poste désigné (Conseiller Juridique, désigné par le Président avec l'approbation du Comité) et 1 poste de droit (Past-Président, qui l'occupe automatiquement en tant que Président sortant).",
+      "ar": "يتكون مكتب المنظمة المحلية من 5 مناصب منتخبة (الرئيس، الكاتب العام، أمين المال، نائب الرئيس للتكوين والتنمية، نائب الرئيس للبرامج والعلاقات الخارجية)، ومنصب واحد معيَّن (المستشار القانوني، يعيّنه الرئيس بموافقة المكتب)، ومنصب واحد بحكم القانون (الرئيس السابق، يشغله تلقائيًا بصفته الرئيس المنتهية ولايته)."
+    },
+    "pointsCles": [
+      { "fr": ["président élu", "le président est élu"], "ar": ["الرئيس منتخب"] },
+      { "fr": ["secrétaire général élu"], "ar": ["الكاتب العام منتخب"] },
+      { "fr": ["trésorier élu"], "ar": ["أمين المال منتخب"] },
+      { "fr": ["vp formation et développement élu", "vice-président formation et développement élu"], "ar": ["نائب الرئيس للتكوين والتنمية منتخب"] },
+      { "fr": ["vp programmes et relations extérieures élu", "vice-président programmes et relations extérieures élu"], "ar": ["نائب الرئيس للبرامج والعلاقات الخارجية منتخب"] },
+      { "fr": ["conseiller juridique désigné", "le conseiller juridique est désigné"], "ar": ["المستشار القانوني معيَّن"] },
+      { "fr": ["past-président de droit", "past-président d'office"], "ar": ["الرئيس السابق بحكم القانون"] }
+    ],
+    "reference": { "fr": "Article 5, RI OLM, p. 28-29", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 28-29" }
+  },
+  {
+    "id": "olm-comite-tl2",
+    "reglement": "olm",
+    "chapitreId": "olm-comite",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles sont les principales responsabilités du Président de l'OLM ?", "ar": "ما هي المسؤوليات الرئيسية لرئيس المنظمة المحلية؟" },
+    "reponseModele": {
+      "fr": "Le Président représente l'OLM auprès de la JCET et dans tous les actes de la vie civile et judiciaire. Il ordonne les dépenses après approbation du Comité, peut déléguer des missions, et préside les réunions du Comité ainsi que les Assemblées Générales.",
+      "ar": "يمثل الرئيس المنظمة المحلية لدى الغرفة وفي جميع التصرفات المدنية والقضائية. يأمر بالنفقات بعد موافقة المكتب، ويمكنه تفويض بعض المهام، ويرأس اجتماعات المكتب والجمعيات العامة."
+    },
+    "pointsCles": [
+      { "fr": ["représente l'olm", "représentant de l'olm"], "ar": ["يمثل المنظمة المحلية", "ممثل المنظمة المحلية"] },
+      { "fr": ["actes de la vie civile et judiciaire"], "ar": ["التصرفات المدنية والقضائية"] },
+      { "fr": ["ordonne les dépenses après approbation du comité"], "ar": ["يأمر بالنفقات بعد موافقة المكتب"] },
+      { "fr": ["peut déléguer des missions", "peut déléguer des pouvoirs"], "ar": ["يمكنه تفويض المهام", "تفويض الصلاحيات"] },
+      { "fr": ["préside les réunions du comité et les assemblées générales"], "ar": ["يرأس اجتماعات المكتب والجمعيات العامة"] }
+    ],
+    "reference": { "fr": "Article 5, RI OLM, p. 28", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  },
+  {
+    "id": "olm-comite-tl3",
+    "reglement": "olm",
+    "chapitreId": "olm-comite",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles sont les responsabilités du Trésorier de l'OLM ?", "ar": "ما هي مسؤوليات أمين المال في المنظمة المحلية؟" },
+    "reponseModele": {
+      "fr": "Le Trésorier tient régulièrement les comptes de l'OLM et règle les dépenses avec le Président. Il propose en début d'exercice un budget d'activité et de fonctionnement et en assure l'exécution, recherche de nouvelles ressources, établit le rapport financier en fin d'exercice, et transmet documents et biens au trésorier élu au plus tard le 31 décembre.",
+      "ar": "يتولى أمين المال بصفة منتظمة مسك حسابات المنظمة المحلية ويُسدد النفقات بالتعاون مع الرئيس. يقترح في بداية السنة ميزانية للنشاط والتسيير ويتولى تنفيذها، ويبحث عن موارد جديدة، ويُعِدّ التقرير المالي في نهاية السنة، ويسلم الوثائق والممتلكات لأمين المال المنتخب في موفى ديسمبر على أقصى تقدير."
+    },
+    "pointsCles": [
+      { "fr": ["tient les comptes", "mesk des comptes", "tenue régulière des comptes"], "ar": ["مسك حسابات المنظمة المحلية", "مسك الحسابات"] },
+      { "fr": ["règle les dépenses avec le président", "règle les dépenses conjointement"], "ar": ["يسدد النفقات بالتعاون مع الرئيس"] },
+      { "fr": ["propose un budget d'activité et de fonctionnement"], "ar": ["يقترح ميزانية للنشاط والتسيير"] },
+      { "fr": ["recherche de nouvelles ressources", "rechercher des ressources"], "ar": ["يبحث عن موارد جديدة"] },
+      { "fr": ["établit le rapport financier"], "ar": ["يعد التقرير المالي"] },
+      { "fr": ["transmet documents et biens au 31 décembre", "passation au trésorier élu au 31 décembre"], "ar": ["يسلم الوثائق والممتلكات في موفى ديسمبر"] }
+    ],
+    "reference": { "fr": "Article 5, RI OLM, p. 29", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  }
+]

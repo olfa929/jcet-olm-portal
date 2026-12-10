@@ -1,0 +1,196 @@
+[
+  {
+    "id": "olm-adherent-q1",
+    "reglement": "olm",
+    "chapitreId": "olm-adherent",
+    "type": "qcm",
+    "question": { "fr": "Quel est l'âge requis pour adhérer à une OLM ?", "ar": "ما هو السن المطلوب للانتساب إلى منظمة محلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "18 à 35 ans", "ar": "من 18 إلى 35 سنة" } },
+      { "id": "b", "texte": { "fr": "18 à 40 ans", "ar": "من 18 إلى 40 سنة" } },
+      { "id": "c", "texte": { "fr": "16 à 40 ans", "ar": "من 16 إلى 40 سنة" } },
+      { "id": "d", "texte": { "fr": "18 à 45 ans", "ar": "من 18 إلى 45 سنة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": {
+      "fr": "Le règlement fixe la tranche 18-40 ans (art. 3.1). L'adhérent peut rester membre jusqu'à la fin de l'année civile où il atteint 40 ans.",
+      "ar": "يحدد النظام الفئة العمرية 18-40 سنة (المادة 3.1). يمكن للعضو أن يبقى منتسبًا إلى نهاية السنة الميلادية التي يبلغ فيها 40 سنة."
+    },
+    "reference": { "fr": "Article 3.1, RI OLM, p. 27", "ar": "المادة 3.1 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-adherent-q2",
+    "reglement": "olm",
+    "chapitreId": "olm-adherent",
+    "type": "qcm",
+    "question": { "fr": "Jusqu'à quand un adhérent qui atteint 40 ans peut-il rester membre ?", "ar": "إلى متى يمكن للعضو الذي بلغ 40 سنة أن يبقى منتسبًا؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Jusqu'à son anniversaire exact", "ar": "إلى تاريخ عيد ميلاده بالضبط" } },
+      { "id": "b", "texte": { "fr": "Jusqu'à la fin de l'année civile en cours", "ar": "إلى نهاية السنة الميلادية الجارية" } },
+      { "id": "c", "texte": { "fr": "Jusqu'à la prochaine Assemblée Générale", "ar": "إلى الجمعية العامة القادمة" } },
+      { "id": "d", "texte": { "fr": "Jusqu'à la fin du mandat du Comité en exercice", "ar": "إلى نهاية مأمورية المكتب الجاري" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 3.1 : jusqu'à la fin de l'année civile pendant laquelle il atteint 40 ans.", "ar": "المادة 3.1: إلى نهاية السنة الميلادية التي يبلغ فيها 40 سنة." },
+    "reference": { "fr": "Article 3.1, RI OLM, p. 27", "ar": "المادة 3.1 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-adherent-q3",
+    "reglement": "olm",
+    "chapitreId": "olm-adherent",
+    "type": "qcm",
+    "question": { "fr": "Parmi les conditions d'admission comme adhérent, laquelle est exacte ?", "ar": "من بين شروط قبول عضو جديد، أيها صحيح؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Être parrainé par un membre du Bureau National de la JCET", "ar": "أن يكون برعاية عضو من المكتب الوطني للغرفة" } },
+      { "id": "b", "texte": { "fr": "Être parrainé par un ancien membre d'une OLM", "ar": "أن يكون برعاية عضو سابق في منظمة محلية" } },
+      { "id": "c", "texte": { "fr": "Avoir déjà occupé un poste électif", "ar": "أن يكون قد شغل منصبًا انتخابيًا من قبل" } },
+      { "id": "d", "texte": { "fr": "Payer une cotisation au Sénat", "ar": "أن يدفع اشتراكًا لمجلس الشيوخ" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 3.2.b : exprimer son désir d'en faire partie et être parrainé par un ancien membre d'une OLM.", "ar": "المادة 3.2.ب: التعبير عن الرغبة في الانتساب والحصول على رعاية عضو سابق في منظمة محلية." },
+    "reference": { "fr": "Article 3.2.b, RI OLM, p. 27", "ar": "المادة 3.2.ب من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-adherent-q4",
+    "reglement": "olm",
+    "chapitreId": "olm-adherent",
+    "type": "qcm",
+    "question": { "fr": "Qui adopte formellement un nouvel adhérent ?", "ar": "من يتولى رسميًا قبول عضو جديد؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Président seul", "ar": "الرئيس وحده" } },
+      { "id": "b", "texte": { "fr": "Le Comité de l'OLM", "ar": "مكتب المنظمة المحلية" } },
+      { "id": "c", "texte": { "fr": "L'Assemblée Générale", "ar": "الجمعية العامة" } },
+      { "id": "d", "texte": { "fr": "Le Conseiller Juridique", "ar": "المستشار القانوني" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 3.2.f : être adopté par le Comité de l'OLM.", "ar": "المادة 3.2.و: أن يتم قبوله من قبل مكتب المنظمة المحلية." },
+    "reference": { "fr": "Article 3.2.f, RI OLM, p. 27", "ar": "المادة 3.2.و من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-adherent-q5",
+    "reglement": "olm",
+    "chapitreId": "olm-adherent",
+    "type": "qcm",
+    "question": { "fr": "Qu'est-ce qu'un candidat adhérent doit faire obligatoirement, en plus d'assister à une réunion ?", "ar": "ماذا يجب على طالب الانتساب القيام به إلزاميًا، بالإضافة إلى حضور اجتماع؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Assister à un cours de formation", "ar": "حضور دورة تكوينية" } },
+      { "id": "b", "texte": { "fr": "Faire un stage de 6 mois", "ar": "القيام بتدريب لمدة 6 أشهر" } },
+      { "id": "c", "texte": { "fr": "Être sénateur", "ar": "أن يكون من مجلس الشيوخ" } },
+      { "id": "d", "texte": { "fr": "Avoir un parrain président d'OLM", "ar": "أن يكون راعيه رئيس منظمة محلية" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 3.2.c.", "ar": "المادة 3.2.ج." },
+    "reference": { "fr": "Article 3.2.c, RI OLM, p. 27", "ar": "المادة 3.2.ج من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-adherent-q6",
+    "reglement": "olm",
+    "chapitreId": "olm-adherent",
+    "type": "qcm",
+    "question": { "fr": "Pour quelle raison le Comité de l'OLM peut-il suspendre un adhérent ?", "ar": "لأي سبب يمكن لمكتب المنظمة المحلية تعليق انتساب عضو؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Absences répétées aux réunions, sans justification", "ar": "غياب متكرر عن الاجتماعات دون تبرير" } },
+      { "id": "b", "texte": { "fr": "Non-paiement de la cotisation", "ar": "عدم دفع الاشتراك" } },
+      { "id": "c", "texte": { "fr": "Désaccord personnel avec un autre adhérent", "ar": "خلاف شخصي مع عضو آخر" } },
+      { "id": "d", "texte": { "fr": "Changement de situation professionnelle", "ar": "تغيير الوضعية المهنية" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 3.3 : manquement aux idéaux/statuts/règlements, ou non-paiement de la cotisation.", "ar": "المادة 3.3: الإخلال بالمبادئ أو الأنظمة، أو عدم دفع الاشتراك." },
+    "reference": { "fr": "Article 3.3, RI OLM, p. 27", "ar": "المادة 3.3 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-adherent-q7",
+    "reglement": "olm",
+    "chapitreId": "olm-adherent",
+    "type": "qcm",
+    "question": { "fr": "Combien de membres élus du Comité doivent donner leur accord pour suspendre un adhérent ?", "ar": "كم عدد الأعضاء المنتخبين الذين يجب أن يوافقوا على تعليق انتساب عضو؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Deux", "ar": "عضوان" } },
+      { "id": "b", "texte": { "fr": "Trois", "ar": "ثلاثة أعضاء" } },
+      { "id": "c", "texte": { "fr": "Quatre", "ar": "أربعة أعضاء" } },
+      { "id": "d", "texte": { "fr": "Cinq", "ar": "خمسة أعضاء" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 3.3 : « requiert l'accord de quatre membres élus ».", "ar": "المادة 3.3: «يتطلب موافقة أربعة أعضاء منتخبين»." },
+    "reference": { "fr": "Article 3.3, RI OLM, p. 27", "ar": "المادة 3.3 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-adherent-q8",
+    "reglement": "olm",
+    "chapitreId": "olm-adherent",
+    "type": "qcm",
+    "question": { "fr": "Qui décide finalement de la levée de la suspension ou de l'exclusion d'un adhérent ?", "ar": "من يقرر في النهاية رفع التعليق أو استبعاد العضو؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Comité de l'OLM seul", "ar": "مكتب المنظمة المحلية وحده" } },
+      { "id": "b", "texte": { "fr": "L'Assemblée Générale de l'OLM", "ar": "الجمعية العامة للمنظمة المحلية" } },
+      { "id": "c", "texte": { "fr": "Le Conseiller Juridique de la JCET", "ar": "المستشار القانوني للغرفة" } },
+      { "id": "d", "texte": { "fr": "Le Bureau National", "ar": "المكتب الوطني" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 3.3 : l'Assemblée décide soit la levée de la suspension, soit l'exclusion.", "ar": "المادة 3.3: تقرر الجمعية إما رفع التعليق أو استبعاد العضو." },
+    "reference": { "fr": "Article 3.3, RI OLM, p. 27", "ar": "المادة 3.3 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-adherent-tl1",
+    "reglement": "olm",
+    "chapitreId": "olm-adherent",
+    "type": "texte_libre",
+    "question": {
+      "fr": "Quelles sont les conditions à remplir, en plus d'assister à une réunion de l'OLM, pour être admis comme adhérent ? Citez-en au moins trois.",
+      "ar": "ما هي الشروط المطلوبة، بالإضافة إلى حضور اجتماع للمنظمة المحلية، لقبول عضو جديد؟ اذكر ثلاثة شروط على الأقل."
+    },
+    "reponseModele": {
+      "fr": "Il faut être parrainé par un ancien membre d'une OLM, assister à un cours de formation, payer la cotisation fixée par le Comité Exécutif de la JCET, s'engager à respecter le règlement intérieur et le credo de la JCET, et être adopté par le Comité de l'OLM.",
+      "ar": "يجب أن يكون العضو الجديد برعاية عضو سابق في منظمة محلية، وأن يحضر دورة تكوينية، وأن يدفع الاشتراك الذي يحدده المكتب التنفيذي للغرفة، وأن يلتزم باحترام النظام الداخلي وعقيدة الغرفة، وأن يتم قبوله من قبل مكتب المنظمة المحلية."
+    },
+    "pointsCles": [
+      { "fr": ["être parrainé par un ancien membre", "parrainage par un ancien membre"], "ar": ["برعاية عضو سابق", "رعاية عضو سابق"] },
+      { "fr": ["assister à un cours de formation", "suivre une formation"], "ar": ["حضور دورة تكوينية", "حضور تكوين"] },
+      { "fr": ["payer la cotisation", "payer les cotisations fixées par le comité exécutif"], "ar": ["دفع الاشتراك", "دفع الاشتراكات"] },
+      { "fr": ["respecter le règlement intérieur et le credo", "s'engager à respecter le règlement et le credo"], "ar": ["احترام النظام الداخلي والعقيدة", "الالتزام بالنظام الداخلي والعقيدة"] },
+      { "fr": ["être adopté par le comité de l'olm", "adoption par le comité"], "ar": ["قبوله من مكتب المنظمة المحلية", "قبول من المكتب"] }
+    ],
+    "reference": { "fr": "Article 3.2, RI OLM, p. 27", "ar": "المادة 3.2 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-adherent-tl2",
+    "reglement": "olm",
+    "chapitreId": "olm-adherent",
+    "type": "texte_libre",
+    "question": {
+      "fr": "Décrivez la procédure de suspension d'un adhérent par le Comité de l'OLM.",
+      "ar": "صف إجراءات تعليق انتساب عضو من قبل مكتب المنظمة المحلية."
+    },
+    "reponseModele": {
+      "fr": "La suspension est prononcée par le Comité de l'OLM avec l'accord de quatre membres élus, après audition préalable de l'adhérent et examen de ses justifications. Le Comité présente ensuite un rapport circonstancié à l'Assemblée Générale, qui décide soit la levée de la suspension, soit l'exclusion.",
+      "ar": "يُعلَن التعليق من قبل مكتب المنظمة المحلية بموافقة أربعة أعضاء منتخبين على الأقل، بعد الاستماع المسبق للعضو المعني ودراسة تبريراته. يقدم المكتب حينها تقريرًا مفصلاً للجمعية العامة، التي تقرر إما رفع التعليق أو استبعاد العضو."
+    },
+    "pointsCles": [
+      { "fr": ["accord de quatre membres élus", "quatre membres élus"], "ar": ["موافقة أربعة أعضاء منتخبين", "أربعة أعضاء منتخبين"] },
+      { "fr": ["audition préalable de l'adhérent", "l'adhérent est entendu avant"], "ar": ["الاستماع المسبق للعضو", "استماع العضو قبل"] },
+      { "fr": ["examen de ses justifications", "étude des justifications"], "ar": ["دراسة تبريراته", "دراسة التبريرات"] },
+      { "fr": ["rapport présenté à l'assemblée générale", "rapport circonstancié à l'assemblée"], "ar": ["تقرير للجمعية العامة", "تقديم تقرير للجمعية"] },
+      { "fr": ["l'assemblée décide de la levée ou de l'exclusion", "levée de la suspension ou exclusion"], "ar": ["رفع التعليق أو الاستبعاد", "قرار رفع التعليق أو الاستبعاد"] }
+    ],
+    "reference": { "fr": "Article 3.3, RI OLM, p. 27", "ar": "المادة 3.3 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-adherent-tl3",
+    "reglement": "olm",
+    "chapitreId": "olm-adherent",
+    "type": "texte_libre",
+    "question": {
+      "fr": "Dans un cas exceptionnel où la JCET propose elle-même la suspension ou l'exclusion d'un adhérent, qui entérine cette décision et à quelle majorité ?",
+      "ar": "في حالة استثنائية تقترح فيها الغرفة نفسها تعليق أو استبعاد عضو، من يصادق على هذا القرار وبأي أغلبية؟"
+    },
+    "reponseModele": {
+      "fr": "Cette proposition de la JCET doit être entérinée par la première Assemblée des OLM, à la majorité des membres présents.",
+      "ar": "يجب أن يُصادَق على هذا الاقتراح من قبل أول جمعية عامة للمنظمات المحلية، بأغلبية الأعضاء الحاضرين."
+    },
+    "pointsCles": [
+      { "fr": ["entérinée par la première assemblée des olm", "la première assemblée des olm entérine"], "ar": ["تصادق عليه أول جمعية عامة للمنظمات المحلية", "أول جمعية عامة تصادق"] },
+      { "fr": ["à la majorité des présents", "majorité des membres présents"], "ar": ["بأغلبية الحاضرين", "أغلبية الأعضاء الحاضرين"] }
+    ],
+    "reference": { "fr": "Article 3.3, RI OLM, p. 27", "ar": "المادة 3.3 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  }
+]

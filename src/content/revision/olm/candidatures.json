@@ -1,0 +1,183 @@
+[
+  {
+    "id": "olm-candidatures-q1",
+    "reglement": "olm",
+    "chapitreId": "olm-candidatures",
+    "type": "qcm",
+    "question": { "fr": "Combien de temps au minimum avant l'Assemblée Générale annuelle le Secrétaire Général doit-il rappeler les postes et conditions aux adhérents ?", "ar": "ما هي أقل مدة قبل الجمعية العامة السنوية يجب أن يذكّر فيها الكاتب العام الأعضاء بالمناصب والشروط؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "15 jours", "ar": "15 يومًا" } },
+      { "id": "b", "texte": { "fr": "1 mois", "ar": "شهر واحد" } },
+      { "id": "c", "texte": { "fr": "2 mois", "ar": "شهران" } },
+      { "id": "d", "texte": { "fr": "3 mois", "ar": "3 أشهر" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 7.1 : un mois au moins avant la date de l'Assemblée Générale.", "ar": "المادة 7.1: شهر على الأقل قبل تاريخ الجمعية العامة." },
+    "reference": { "fr": "Article 7.1, RI OLM, p. 30", "ar": "المادة 7.1 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-candidatures-q2",
+    "reglement": "olm",
+    "chapitreId": "olm-candidatures",
+    "type": "qcm",
+    "question": { "fr": "Sauf dérogation, combien de jours avant l'Assemblée Générale annuelle une candidature doit-elle être déposée ?", "ar": "ما هو عدد الأيام المطلوب، دون استثناء، لتقديم الترشح قبل الجمعية العامة السنوية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "7 jours", "ar": "7 أيام" } },
+      { "id": "b", "texte": { "fr": "15 jours", "ar": "15 يومًا" } },
+      { "id": "c", "texte": { "fr": "30 jours", "ar": "30 يومًا" } },
+      { "id": "d", "texte": { "fr": "45 jours", "ar": "45 يومًا" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 7.2 : au moins 15 jours avant, par lettre au Président, cachet de la poste faisant foi.", "ar": "المادة 7.2: 15 يومًا على الأقل، برسالة للرئيس، وختم البريد هو المرجع." },
+    "reference": { "fr": "Article 7.2, RI OLM, p. 30", "ar": "المادة 7.2 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-candidatures-q3",
+    "reglement": "olm",
+    "chapitreId": "olm-candidatures",
+    "type": "qcm",
+    "question": { "fr": "Pendant combien d'années maximum une fonction élective à l'OLM peut-elle être exercée ?", "ar": "ما هو العدد الأقصى من السنوات التي يمكن فيها شغل منصب انتخابي في المنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "2 ans", "ar": "سنتان" } },
+      { "id": "b", "texte": { "fr": "3 ans", "ar": "3 سنوات" } },
+      { "id": "c", "texte": { "fr": "4 ans", "ar": "4 سنوات" } },
+      { "id": "d", "texte": { "fr": "5 ans", "ar": "5 سنوات" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 7.4 : une fonction élective ne peut être exercée plus de 3 années.", "ar": "المادة 7.4: لا يمكن شغل منصب انتخابي لأكثر من 3 سنوات." },
+    "reference": { "fr": "Article 7.4, RI OLM, p. 30", "ar": "المادة 7.4 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-candidatures-q4",
+    "reglement": "olm",
+    "chapitreId": "olm-candidatures",
+    "type": "qcm",
+    "question": { "fr": "Pour une nouvelle OLM, quelle dérogation est possible au-delà de la durée normale d'une fonction élective ?", "ar": "بالنسبة لمنظمة محلية جديدة، ما هو الاستثناء الممكن بعد المدة العادية لمنصب انتخابي؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Une dérogation de 2 ans renouvelable", "ar": "استثناء لمدة سنتين قابل للتجديد" } },
+      { "id": "b", "texte": { "fr": "Une dérogation spéciale d'une année, non renouvelable", "ar": "استثناء خاص لسنة واحدة غير قابل للتجديد" } },
+      { "id": "c", "texte": { "fr": "Une dérogation illimitée dans le temps", "ar": "استثناء غير محدود زمنيًا" } },
+      { "id": "d", "texte": { "fr": "Aucune dérogation n'est possible", "ar": "لا يوجد أي استثناء ممكن" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 7.4 : dérogation spéciale d'une année non renouvelable du Bureau National pour les nouvelles OLM.", "ar": "المادة 7.4: استثناء خاص لسنة واحدة غير قابل للتجديد من المكتب الوطني للمنظمات الجديدة." },
+    "reference": { "fr": "Article 7.4, RI OLM, p. 30", "ar": "المادة 7.4 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-candidatures-q5",
+    "reglement": "olm",
+    "chapitreId": "olm-candidatures",
+    "type": "qcm",
+    "question": { "fr": "Un adhérent peut-il exercer une fonction élective dans deux OLM différentes la même année ?", "ar": "هل يمكن لعضو أن يشغل منصبًا انتخابيًا في منظمتين محليتين مختلفتين في نفس السنة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Non, c'est interdit", "ar": "لا، هذا ممنوع" } },
+      { "id": "b", "texte": { "fr": "Oui, sans aucune restriction", "ar": "نعم، دون أي قيد" } },
+      { "id": "c", "texte": { "fr": "Oui, mais seulement pour le poste de Trésorier", "ar": "نعم، لكن فقط لمنصب أمين المال" } },
+      { "id": "d", "texte": { "fr": "Oui, avec l'accord préalable du Bureau National", "ar": "نعم، بموافقة مسبقة من المكتب الوطني" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 7.5 : interdit d'exercer une fonction élective dans plusieurs OLM à la fois.", "ar": "المادة 7.5: يُمنع شغل منصب انتخابي في عدة منظمات في آن واحد." },
+    "reference": { "fr": "Article 7.5, RI OLM, p. 30", "ar": "المادة 7.5 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-candidatures-q6",
+    "reglement": "olm",
+    "chapitreId": "olm-candidatures",
+    "type": "qcm",
+    "question": { "fr": "Dans quel délai un responsable d'OLM élu en cours de mandat à un poste de la JCET doit-il convoquer une Assemblée Générale Élective ?", "ar": "في أي أجل يجب على مسؤول في المنظمة المحلية انتُخب خلال مأموريته لمنصب في الغرفة أن يستدعي جمعية عامة انتخابية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "1 mois", "ar": "شهر واحد" } },
+      { "id": "b", "texte": { "fr": "2 mois", "ar": "شهران" } },
+      { "id": "c", "texte": { "fr": "3 mois", "ar": "3 أشهر" } },
+      { "id": "d", "texte": { "fr": "6 mois", "ar": "6 أشهر" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 7.8 : au plus tard deux mois après son élection à son nouveau poste.", "ar": "المادة 7.8: في غضون شهرين على أقصى تقدير من انتخابه للمنصب الجديد." },
+    "reference": { "fr": "Article 7.8, RI OLM, p. 30", "ar": "المادة 7.8 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-candidatures-q7",
+    "reglement": "olm",
+    "chapitreId": "olm-candidatures",
+    "type": "qcm",
+    "question": { "fr": "Qui compose le Comité de candidature de l'OLM, en plus du Président et du Conseiller Juridique ?", "ar": "ممن يتكون لجنة الترشحات في المنظمة المحلية، بالإضافة إلى الرئيس والمستشار القانوني؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Deux adhérents titulaires non candidats", "ar": "عضوان قاران غير مترشحين" } },
+      { "id": "b", "texte": { "fr": "Trois adhérents titulaires non candidats", "ar": "ثلاثة أعضاء قارين غير مترشحين" } },
+      { "id": "c", "texte": { "fr": "Cinq adhérents titulaires non candidats", "ar": "خمسة أعضاء قارين غير مترشحين" } },
+      { "id": "d", "texte": { "fr": "L'ensemble du Comité sortant", "ar": "كل أعضاء المكتب المنتهية ولايته" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 7.9.", "ar": "المادة 7.9." },
+    "reference": { "fr": "Article 7.9, RI OLM, p. 30", "ar": "المادة 7.9 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-candidatures-q8",
+    "reglement": "olm",
+    "chapitreId": "olm-candidatures",
+    "type": "qcm",
+    "question": { "fr": "En cas d'égalité des voix au sein du Comité de candidature, quelle voix est prépondérante ?", "ar": "في حالة تعادل الأصوات داخل لجنة الترشحات، أي صوت يكون حاسمًا؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Celle du Conseiller Juridique", "ar": "صوت المستشار القانوني" } },
+      { "id": "b", "texte": { "fr": "Celle du Président du Comité de candidature", "ar": "صوت رئيس لجنة الترشحات" } },
+      { "id": "c", "texte": { "fr": "Celle du doyen d'âge des membres", "ar": "صوت أكبر الأعضاء سنًا" } },
+      { "id": "d", "texte": { "fr": "Le vote est automatiquement reporté", "ar": "يُؤجَّل التصويت تلقائيًا" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 7.9 : en cas d'égalité de voix, celle du Président du comité est prépondérante.", "ar": "المادة 7.9: في حالة التعادل، يكون صوت رئيس اللجنة حاسمًا." },
+    "reference": { "fr": "Article 7.9, RI OLM, p. 30", "ar": "المادة 7.9 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-candidatures-tl1",
+    "reglement": "olm",
+    "chapitreId": "olm-candidatures",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles sont les règles encadrant le dépôt et l'annonce des candidatures aux postes élus de l'OLM ?", "ar": "ما هي القواعد المنظمة لتقديم وإعلان الترشحات للمناصب الانتخابية بالمنظمة المحلية؟" },
+    "reponseModele": {
+      "fr": "Le Secrétaire Général rappelle les postes et conditions un mois avant l'Assemblée Générale. Les candidatures sont déposées au moins 15 jours avant par lettre au Président. Le Secrétaire Général communique ensuite la liste des candidats avec leur CV avant l'Assemblée.",
+      "ar": "يذكّر الكاتب العام بالمناصب والشروط شهرًا قبل الجمعية العامة. تُقدَّم الترشحات 15 يومًا على الأقل قبل الجمعية برسالة للرئيس. ثم يبلغ الكاتب العام قائمة المترشحين مع سيرهم الذاتية قبل الجمعية."
+    },
+    "pointsCles": [
+      { "fr": ["rappel des postes un mois avant"], "ar": ["التذكير بالمناصب قبل شهر"] },
+      { "fr": ["candidature déposée 15 jours avant par lettre au président"], "ar": ["تقديم الترشح 15 يومًا قبل برسالة للرئيس"] },
+      { "fr": ["liste des candidats avec cv communiquée avant l'ag"], "ar": ["قائمة المترشحين مع السير الذاتية قبل الجمعية"] }
+    ],
+    "reference": { "fr": "Article 7.1-7.3, RI OLM, p. 30", "ar": "المواد 7.1-7.3 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-candidatures-tl2",
+    "reglement": "olm",
+    "chapitreId": "olm-candidatures",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles sont les règles limitant la durée et le cumul des fonctions électives à l'OLM ?", "ar": "ما هي القواعد المحددة لمدة وجمع المناصب الانتخابية بالمنظمة المحلية؟" },
+    "reponseModele": {
+      "fr": "Une fonction élective est limitée à 3 ans (dérogation d'un an non renouvelable pour les nouvelles OLM). Il est interdit d'exercer une fonction élective dans plusieurs OLM à la fois, et interdit de cumuler deux fonctions la même année.",
+      "ar": "يُحدَّد المنصب الانتخابي بـ3 سنوات (استثناء سنة واحدة غير قابل للتجديد للمنظمات الجديدة). يُمنع شغل منصب انتخابي في عدة منظمات في آن واحد، ويُمنع جمع منصبين في نفس السنة."
+    },
+    "pointsCles": [
+      { "fr": ["fonction élective limitée à 3 ans"], "ar": ["المنصب الانتخابي محدد بـ3 سنوات"] },
+      { "fr": ["dérogation d'un an non renouvelable pour nouvelles olm"], "ar": ["استثناء سنة واحدة للمنظمات الجديدة"] },
+      { "fr": ["interdiction de cumuler dans plusieurs olm"], "ar": ["يمنع الجمع بين عدة منظمات"] },
+      { "fr": ["interdiction de cumuler deux fonctions la même année"], "ar": ["يمنع جمع منصبين في نفس السنة"] }
+    ],
+    "reference": { "fr": "Article 7.4-7.6, RI OLM, p. 30", "ar": "المواد 7.4-7.6 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-candidatures-tl3",
+    "reglement": "olm",
+    "chapitreId": "olm-candidatures",
+    "type": "texte_libre",
+    "question": { "fr": "Comment est composé le Comité de candidature de l'OLM, et quel est son rôle ?", "ar": "كيف تتكون لجنة الترشحات بالمنظمة المحلية، وما هو دورها؟" },
+    "reponseModele": {
+      "fr": "Il est présidé par le Président (ou une personne désignée par le Comité), et composé de trois adhérents titulaires non candidats et du Conseiller Juridique. Il vérifie la conformité des candidatures et rédige un rapport d'appréciation lu en Assemblée Générale avant les élections.",
+      "ar": "يرأسها الرئيس (أو شخص يعيّنه المكتب)، وتتكون من ثلاثة أعضاء قارين غير مترشحين والمستشار القانوني. تتحقق من سلامة الترشحات وتُحرّر تقرير تقييم يُقرأ في الجمعية العامة قبل الانتخابات."
+    },
+    "pointsCles": [
+      { "fr": ["présidée par le président ou une personne désignée"], "ar": ["يرأسها الرئيس أو شخص معيَّن"] },
+      { "fr": ["trois adhérents titulaires non candidats et le conseiller juridique"], "ar": ["ثلاثة أعضاء قارين والمستشار القانوني"] },
+      { "fr": ["vérifie la conformité des candidatures"], "ar": ["تتحقق من سلامة الترشحات"] },
+      { "fr": ["rapport d'appréciation lu en assemblée générale"], "ar": ["تقرير تقييم يُقرأ في الجمعية"] }
+    ],
+    "reference": { "fr": "Article 7.9, RI OLM, p. 30", "ar": "المادة 7.9 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  }
+]

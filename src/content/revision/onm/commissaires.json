@@ -1,0 +1,82 @@
+[
+  {
+    "id": "onm-commissaires-q1",
+    "reglement": "onm",
+    "chapitreId": "onm-commissaires",
+    "type": "qcm",
+    "question": { "fr": "Pour quelle durée le commissaire aux comptes de la JCET est-il désigné ?", "ar": "لأي مدة يُعيَّن مراقب حسابات الغرفة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "1 an, renouvelable", "ar": "سنة واحدة، قابلة للتجديد" } },
+      { "id": "b", "texte": { "fr": "2 ans, renouvelable une fois", "ar": "سنتان، قابلة للتجديد مرة واحدة" } },
+      { "id": "c", "texte": { "fr": "3 ans, non renouvelable", "ar": "3 سنوات، غير قابلة للتجديد" } },
+      { "id": "d", "texte": { "fr": "5 ans, renouvelable", "ar": "5 سنوات، قابلة للتجديد" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 3.1 : désigné pour 3 ans, non renouvelable.", "ar": "المادة 3.1: يُعيَّن لمدة 3 سنوات، غير قابلة للتجديد." },
+    "reference": { "fr": "Article 3.1, RI ONM, p. 19", "ar": "المادة 3.1 من النظام الداخلي للمنظمة الوطنية، ص. 19" }
+  },
+  {
+    "id": "onm-commissaires-q2",
+    "reglement": "onm",
+    "chapitreId": "onm-commissaires",
+    "type": "qcm",
+    "question": { "fr": "Dans quel délai le commissaire aux comptes doit-il soumettre son rapport après la présentation des états financiers ?", "ar": "في أي أجل يجب على مراقب الحسابات تقديم تقريره بعد عرض القوائم المالية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "7 jours", "ar": "7 أيام" } },
+      { "id": "b", "texte": { "fr": "15 jours", "ar": "15 يومًا" } },
+      { "id": "c", "texte": { "fr": "1 mois", "ar": "شهر واحد" } },
+      { "id": "d", "texte": { "fr": "2 mois", "ar": "شهران" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 3.2 : dans un délai de 15 jours à compter de la présentation des états financiers.", "ar": "المادة 3.2: في غضون 15 يومًا من تاريخ عرض القوائم المالية." },
+    "reference": { "fr": "Article 3.2, RI ONM, p. 19", "ar": "المادة 3.2 من النظام الداخلي للمنظمة الوطنية، ص. 19" }
+  },
+  {
+    "id": "onm-commissaires-q3",
+    "reglement": "onm",
+    "chapitreId": "onm-commissaires",
+    "type": "qcm",
+    "question": { "fr": "Qui prend en charge les honoraires du commissaire aux comptes ?", "ar": "من يتحمل أتعاب مراقب الحسابات؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Chaque OLM, proportionnellement à son effectif", "ar": "كل منظمة، بنسبة عدد أعضائها" } },
+      { "id": "b", "texte": { "fr": "La JCET", "ar": "الغرفة الوطنية" } },
+      { "id": "c", "texte": { "fr": "Le commissaire lui-même, à titre bénévole", "ar": "مراقب الحسابات نفسه، بصفة تطوعية" } },
+      { "id": "d", "texte": { "fr": "Le Sénat Tunisien", "ar": "مجلس الشيوخ التونسي" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 3.3 : honoraires à la charge de la JCET.", "ar": "المادة 3.3: الأتعاب على عهدة الغرفة." },
+    "reference": { "fr": "Article 3.3, RI ONM, p. 19", "ar": "المادة 3.3 من النظام الداخلي للمنظمة الوطنية، ص. 19" }
+  },
+  {
+    "id": "onm-commissaires-q4",
+    "reglement": "onm",
+    "chapitreId": "onm-commissaires",
+    "type": "qcm",
+    "question": { "fr": "Dans quel délai les états financiers et le rapport d'audit doivent-ils être publiés après leur approbation ?", "ar": "في أي أجل يجب نشر القوائم المالية وتقرير التدقيق بعد اعتمادها؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "15 jours", "ar": "15 يومًا" } },
+      { "id": "b", "texte": { "fr": "Un mois", "ar": "شهر واحد" } },
+      { "id": "c", "texte": { "fr": "Deux mois", "ar": "شهران" } },
+      { "id": "d", "texte": { "fr": "Trois mois", "ar": "3 أشهر" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 3.5 : publication dans un délai d'un mois à compter de la date d'approbation.", "ar": "المادة 3.5: النشر في غضون شهر من تاريخ الاعتماد." },
+    "reference": { "fr": "Article 3.5, RI ONM, p. 19", "ar": "المادة 3.5 من النظام الداخلي للمنظمة الوطنية، ص. 19" }
+  },
+  {
+    "id": "onm-commissaires-tl1",
+    "reglement": "onm",
+    "chapitreId": "onm-commissaires",
+    "type": "texte_libre",
+    "question": { "fr": "Parmi quels professionnels le commissaire aux comptes de la JCET doit-il être choisi ?", "ar": "من بين أي مهنيين يجب اختيار مراقب حسابات الغرفة؟" },
+    "reponseModele": {
+      "fr": "Il doit être choisi parmi les experts comptables inscrits au tableau de l'ordre des experts comptables de Tunisie, ou inscrits à la compagnie des comptables de Tunisie, à la sous-section des techniciens en comptabilité.",
+      "ar": "يجب اختياره من بين الخبراء المحاسبين المسجلين بجدول هيئة الخبراء المحاسبين بتونس، أو المسجلين بهيئة المحاسبين بتونس، في الفرع الفرعي لتقنيي المحاسبة."
+    },
+    "pointsCles": [
+      { "fr": ["experts comptables inscrits au tableau de l'ordre"], "ar": ["خبراء محاسبون مسجلون بجدول الهيئة"] },
+      { "fr": ["compagnie des comptables, techniciens en comptabilité"], "ar": ["هيئة المحاسبين، تقنيو المحاسبة"] }
+    ],
+    "reference": { "fr": "Article 3.1, RI ONM, p. 19", "ar": "المادة 3.1 من النظام الداخلي للمنظمة الوطنية، ص. 19" }
+  }
+]

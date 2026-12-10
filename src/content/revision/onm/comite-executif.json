@@ -1,0 +1,152 @@
+[
+  {
+    "id": "onm-comite-executif-q1",
+    "reglement": "onm",
+    "chapitreId": "onm-comite-executif",
+    "type": "qcm",
+    "question": { "fr": "Combien de temps au minimum avant l'Assemblée Générale Élective le Secrétaire Général doit-il rappeler les postes prévus aux OLM ?", "ar": "ما هي أقل مدة قبل الجمعية العامة الانتخابية يجب أن يذكّر فيها الكاتب العام المنظمات بالمناصب المحددة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "1 mois", "ar": "شهر واحد" } },
+      { "id": "b", "texte": { "fr": "2 mois", "ar": "شهران" } },
+      { "id": "c", "texte": { "fr": "3 mois", "ar": "3 أشهر" } },
+      { "id": "d", "texte": { "fr": "6 mois", "ar": "6 أشهر" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 4.1 : trois mois au moins avant la date de l'Assemblée Générale Elective des Présidents.", "ar": "المادة 4.1: 3 أشهر على الأقل قبل تاريخ الجمعية العامة الانتخابية للرؤساء." },
+    "reference": { "fr": "Article 4.1, RI ONM, p. 19", "ar": "المادة 4.1 من النظام الداخلي للمنظمة الوطنية، ص. 19" }
+  },
+  {
+    "id": "onm-comite-executif-q2",
+    "reglement": "onm",
+    "chapitreId": "onm-comite-executif",
+    "type": "qcm",
+    "question": { "fr": "Quelle ancienneté minimale à la JCET est requise pour être candidat au poste de Président National ?", "ar": "ما هي الأقدمية الدنيا المطلوبة في الغرفة للترشح لمنصب الرئيس الوطني؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "3 ans", "ar": "3 سنوات" } },
+      { "id": "b", "texte": { "fr": "5 ans", "ar": "5 سنوات" } },
+      { "id": "c", "texte": { "fr": "7 ans", "ar": "7 سنوات" } },
+      { "id": "d", "texte": { "fr": "10 ans", "ar": "10 سنوات" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.4.2 : ancienneté de cinq années au moins à la JCET.", "ar": "المادة 4.4.2: أقدمية لا تقل عن 5 سنوات في الغرفة." },
+    "reference": { "fr": "Article 4.4.2, RI ONM, p. 19", "ar": "المادة 4.4.2 من النظام الداخلي للمنظمة الوطنية، ص. 19" }
+  },
+  {
+    "id": "onm-comite-executif-q3",
+    "reglement": "onm",
+    "chapitreId": "onm-comite-executif",
+    "type": "qcm",
+    "question": { "fr": "Le poste de Président National est-il compatible avec un autre poste électif de la JCI ou de la JCET ?", "ar": "هل يتوافق منصب الرئيس الوطني مع منصب انتخابي آخر في الغرفة الدولية أو الوطنية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Non, il est incompatible", "ar": "لا، غير متوافق" } },
+      { "id": "b", "texte": { "fr": "Oui, sans aucune restriction", "ar": "نعم، دون أي قيد" } },
+      { "id": "c", "texte": { "fr": "Oui, uniquement avec un poste au Sénat", "ar": "نعم، فقط مع منصب في مجلس الشيوخ" } },
+      { "id": "d", "texte": { "fr": "Oui, uniquement durant la première année du mandat", "ar": "نعم، فقط خلال السنة الأولى من المأمورية" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 4.4.6 : le poste de Président National est incompatible avec tout autre poste électif de la JCI ou de la JCET.", "ar": "المادة 4.4.6: منصب الرئيس الوطني لا يتوافق مع أي منصب انتخابي آخر." },
+    "reference": { "fr": "Article 4.4.6, RI ONM, p. 19", "ar": "المادة 4.4.6 من النظام الداخلي للمنظمة الوطنية، ص. 19" }
+  },
+  {
+    "id": "onm-comite-executif-q4",
+    "reglement": "onm",
+    "chapitreId": "onm-comite-executif",
+    "type": "qcm",
+    "question": { "fr": "Combien de mandats électifs maximum un membre peut-il exercer au Comité Exécutif de la JCET ?", "ar": "كم أقصى عدد من الولايات الانتخابية يمكن لعضو أن يشغلها في المكتب التنفيذي للغرفة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Un seul", "ar": "ولاية واحدة" } },
+      { "id": "b", "texte": { "fr": "Deux", "ar": "ولايتان" } },
+      { "id": "c", "texte": { "fr": "Trois", "ar": "ثلاث ولايات" } },
+      { "id": "d", "texte": { "fr": "Sans limite", "ar": "دون حدود" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.3 : tout membre ne peut exercer plus de deux mandats électifs au Comité Exécutif.", "ar": "المادة 4.3: لا يمكن لأي عضو شغل أكثر من ولايتين انتخابيتين." },
+    "reference": { "fr": "Article 4.3, RI ONM, p. 19", "ar": "المادة 4.3 من النظام الداخلي للمنظمة الوطنية، ص. 19" }
+  },
+  {
+    "id": "onm-comite-executif-q5",
+    "reglement": "onm",
+    "chapitreId": "onm-comite-executif",
+    "type": "qcm",
+    "question": { "fr": "Quel est le montant du formulaire de candidature payant pour le poste de Président National ?", "ar": "ما هي قيمة استمارة الترشح المدفوعة لمنصب الرئيس الوطني؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "500 Dinars", "ar": "500 دينار" } },
+      { "id": "b", "texte": { "fr": "1000 Dinars", "ar": "1000 دينار" } },
+      { "id": "c", "texte": { "fr": "1500 Dinars", "ar": "1500 دينار" } },
+      { "id": "d", "texte": { "fr": "2000 Dinars", "ar": "2000 دينار" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.9 : 1000 Dinars pour le Président, 500 pour un membre exécutif, 100 pour un membre directeur.", "ar": "المادة 4.9: 1000 دينار للرئيس، 500 لعضو تنفيذي، 100 لعضو بالمكتب المدير." },
+    "reference": { "fr": "Article 4.9, RI ONM, p. 19-20", "ar": "المادة 4.9 من النظام الداخلي للمنظمة الوطنية، ص. 19-20" }
+  },
+  {
+    "id": "onm-comite-executif-q6",
+    "reglement": "onm",
+    "chapitreId": "onm-comite-executif",
+    "type": "qcm",
+    "question": { "fr": "Les sommes versées pour les formulaires de candidature sont-elles remboursables ?", "ar": "هل المبالغ المدفوعة مقابل استمارات الترشح قابلة للاسترجاع؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Non", "ar": "لا" } },
+      { "id": "b", "texte": { "fr": "Oui, intégralement", "ar": "نعم، بالكامل" } },
+      { "id": "c", "texte": { "fr": "Oui, à hauteur de 50%", "ar": "نعم، بنسبة 50%" } },
+      { "id": "d", "texte": { "fr": "Oui, si le candidat n'est finalement pas élu", "ar": "نعم، إذا لم يُنتخب المترشح في النهاية" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 4.9 : les sommes collectées ne sont pas remboursables.", "ar": "المادة 4.9: المبالغ المجمعة غير قابلة للاسترجاع." },
+    "reference": { "fr": "Article 4.9, RI ONM, p. 19-20", "ar": "المادة 4.9 من النظام الداخلي للمنظمة الوطنية، ص. 19-20" }
+  },
+  {
+    "id": "onm-comite-executif-q7",
+    "reglement": "onm",
+    "chapitreId": "onm-comite-executif",
+    "type": "qcm",
+    "question": { "fr": "Qui compose le Comité de candidature national, en plus du Président National et du Conseiller Juridique ?", "ar": "ممن تتكون لجنة الترشحات الوطنية، بالإضافة إلى الرئيس الوطني والمستشار القانوني؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Deux représentants d'OLM", "ar": "ممثلان عن منظمتين محليتين" } },
+      { "id": "b", "texte": { "fr": "Trois représentants d'OLM ne présentant pas de candidat", "ar": "ثلاثة ممثلين عن منظمات لا تقدم مترشحًا" } },
+      { "id": "c", "texte": { "fr": "Cinq représentants, un par zone", "ar": "خمسة ممثلين، واحد عن كل منطقة" } },
+      { "id": "d", "texte": { "fr": "Le Bureau National dans son intégralité", "ar": "المكتب الوطني بأكمله" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.8.", "ar": "المادة 4.8." },
+    "reference": { "fr": "Article 4.8, RI ONM, p. 19-20", "ar": "المادة 4.8 من النظام الداخلي للمنظمة الوطنية، ص. 19-20" }
+  },
+  {
+    "id": "onm-comite-executif-tl1",
+    "reglement": "onm",
+    "chapitreId": "onm-comite-executif",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles sont les conditions pour être candidat au poste de Président National de la JCET ?", "ar": "ما هي شروط الترشح لمنصب الرئيس الوطني للغرفة؟" },
+    "reponseModele": {
+      "fr": "Être membre inscrit régulièrement à une OLM, avoir 5 ans d'ancienneté, avoir été membre élu du Comité Exécutif pendant 1 an, avoir participé à un Congrès Mondial, avoir annoncé sa candidature à la 1ère Conférence des Présidents, le poste étant incompatible avec tout autre poste électif.",
+      "ar": "أن يكون عضوًا منتسبًا بصفة منتظمة لمنظمة محلية، وله 5 سنوات أقدمية، وأن يكون قد شغل منصبًا منتخبًا في المكتب التنفيذي لسنة، وأن يكون قد شارك في مؤتمر عالمي، وأن يكون قد أعلن ترشحه في المؤتمر الوطني الأول، مع عدم توافق المنصب مع أي منصب انتخابي آخر."
+    },
+    "pointsCles": [
+      { "fr": ["membre inscrit régulièrement à une olm"], "ar": ["عضو منتسب بصفة منتظمة"] },
+      { "fr": ["5 ans d'ancienneté"], "ar": ["5 سنوات أقدمية"] },
+      { "fr": ["membre élu du comité exécutif pendant 1 an"], "ar": ["عضو منتخب بالمكتب التنفيذي لسنة"] },
+      { "fr": ["avoir participé à un congrès mondial"], "ar": ["المشاركة في مؤتمر عالمي"] },
+      { "fr": ["annoncé sa candidature à la 1ère conférence"], "ar": ["الإعلان عن الترشح في المؤتمر الأول"] },
+      { "fr": ["incompatible avec tout autre poste électif"], "ar": ["لا يتوافق مع منصب انتخابي آخر"] }
+    ],
+    "reference": { "fr": "Article 4.4, RI ONM, p. 19", "ar": "المادة 4.4 من النظام الداخلي للمنظمة الوطنية، ص. 19" }
+  },
+  {
+    "id": "onm-comite-executif-tl2",
+    "reglement": "onm",
+    "chapitreId": "onm-comite-executif",
+    "type": "texte_libre",
+    "question": { "fr": "Comment sont fixés les frais de candidature aux postes du bureau exécutif national, et sont-ils remboursables ?", "ar": "كيف تُحدَّد مصاريف الترشح لمناصب المكتب التنفيذي الوطني، وهل هي قابلة للاسترجاع؟" },
+    "reponseModele": {
+      "fr": "1000 Dinars pour le poste de Président, 500 Dinars pour un membre exécutif, et 100 Dinars pour un membre directeur. Ces sommes ne sont pas remboursables.",
+      "ar": "1000 دينار لمنصب الرئيس، و500 دينار لعضو تنفيذي، و100 دينار لعضو بالمكتب المدير. هذه المبالغ غير قابلة للاسترجاع."
+    },
+    "pointsCles": [
+      { "fr": ["1000 dinars président"], "ar": ["1000 دينار للرئيس"] },
+      { "fr": ["500 dinars membre exécutif"], "ar": ["500 دينار لعضو تنفيذي"] },
+      { "fr": ["100 dinars membre directeur"], "ar": ["100 دينار لعضو مدير"] },
+      { "fr": ["non remboursables"], "ar": ["غير قابلة للاسترجاع"] }
+    ],
+    "reference": { "fr": "Article 4.9, RI ONM, p. 19-20", "ar": "المادة 4.9 من النظام الداخلي للمنظمة الوطنية، ص. 19-20" }
+  }
+]

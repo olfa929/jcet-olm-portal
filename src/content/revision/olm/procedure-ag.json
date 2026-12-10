@@ -1,0 +1,180 @@
+[
+  {
+    "id": "olm-procedure-ag-q1",
+    "reglement": "olm",
+    "chapitreId": "olm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "Qui préside les Assemblées Générales de l'OLM en tant que président de séance ?", "ar": "من يرأس الجمعيات العامة للمنظمة المحلية بصفته رئيس الجلسة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Conseiller Juridique de l'OLM", "ar": "المستشار القانوني للمنظمة" } },
+      { "id": "b", "texte": { "fr": "Le Président de l'OLM", "ar": "رئيس المنظمة المحلية" } },
+      { "id": "c", "texte": { "fr": "Le Secrétaire Général de l'OLM", "ar": "الكاتب العام للمنظمة" } },
+      { "id": "d", "texte": { "fr": "Le doyen d'âge des adhérents", "ar": "أكبر الأعضاء سنًا" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 10.2.1 : le Président de l'OLM est président de séance.", "ar": "المادة 10.2.1: رئيس المنظمة المحلية هو رئيس الجلسة." },
+    "reference": { "fr": "Article 10.2.1, RI OLM, p. 31", "ar": "المادة 10.2.1 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-procedure-ag-q2",
+    "reglement": "olm",
+    "chapitreId": "olm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "En cas d'empêchement du Président de l'OLM, qui nomme un président de séance ?", "ar": "في حالة تعذّر حضور رئيس المنظمة، من يعيّن رئيس الجلسة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Bureau National de la JCET", "ar": "المكتب الوطني للغرفة" } },
+      { "id": "b", "texte": { "fr": "Le Bureau (Comité) de l'OLM", "ar": "مكتب المنظمة المحلية" } },
+      { "id": "c", "texte": { "fr": "Le Conseiller Juridique, seul", "ar": "المستشار القانوني وحده" } },
+      { "id": "d", "texte": { "fr": "L'adhérent le plus ancien présent", "ar": "أقدم عضو حاضر" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 10.2.1 : en cas d'empêchement, le Bureau nomme un président de séance.", "ar": "المادة 10.2.1: في حالة التعذر، يعيّن المكتب رئيس جلسة." },
+    "reference": { "fr": "Article 10.2.1, RI OLM, p. 31", "ar": "المادة 10.2.1 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-procedure-ag-q3",
+    "reglement": "olm",
+    "chapitreId": "olm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "Le président de séance peut-il voter ou prendre part aux discussions de l'Assemblée ?", "ar": "هل يمكن لرئيس الجلسة أن يصوت أو يشارك في المناقشات؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Non, jamais", "ar": "لا، أبدًا" } },
+      { "id": "b", "texte": { "fr": "Oui, mais seulement en cas d'égalité des voix", "ar": "نعم، لكن فقط عند تعادل الأصوات" } },
+      { "id": "c", "texte": { "fr": "Oui, sans aucune restriction", "ar": "نعم، دون أي قيد" } },
+      { "id": "d", "texte": { "fr": "Oui, mais uniquement sur les amendements", "ar": "نعم، لكن فقط بخصوص التعديلات" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 10.2.3 : le président de séance ne devra jamais voter ou prendre part aux discussions.", "ar": "المادة 10.2.3: لا يجب أن يصوت رئيس الجلسة أو يشارك في المناقشات أبدًا." },
+    "reference": { "fr": "Article 10.2.3, RI OLM, p. 31", "ar": "المادة 10.2.3 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-procedure-ag-q4",
+    "reglement": "olm",
+    "chapitreId": "olm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "À qui toute motion (non de procédure) doit-elle être soumise avant d'être présentée en Assemblée ?", "ar": "لمن يجب تقديم كل مقترح (غير إجرائي) قبل عرضه على الجمعية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Au Trésorier de l'OLM", "ar": "أمين مال المنظمة" } },
+      { "id": "b", "texte": { "fr": "Au Conseiller Juridique", "ar": "المستشار القانوني" } },
+      { "id": "c", "texte": { "fr": "Au Secrétaire Général", "ar": "الكاتب العام" } },
+      { "id": "d", "texte": { "fr": "Au Président seul", "ar": "الرئيس وحده" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 10.3.1 : rédigée et soumise au Conseiller Juridique.", "ar": "المادة 10.3.1: تُحرَّر وتُقدَّم للمستشار القانوني." },
+    "reference": { "fr": "Article 10.3.1, RI OLM, p. 31", "ar": "المادة 10.3.1 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-procedure-ag-q5",
+    "reglement": "olm",
+    "chapitreId": "olm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "La décision du Conseiller Juridique déclarant une motion irrecevable est-elle susceptible d'appel ?", "ar": "هل قرار المستشار القانوني برفض مقترح قابل للطعن؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Non", "ar": "لا" } },
+      { "id": "b", "texte": { "fr": "Oui, devant l'Assemblée Générale", "ar": "نعم، أمام الجمعية العامة" } },
+      { "id": "c", "texte": { "fr": "Oui, devant le Bureau National", "ar": "نعم، أمام المكتب الوطني" } },
+      { "id": "d", "texte": { "fr": "Oui, devant le Comité National d'Arbitrage", "ar": "نعم، أمام اللجنة الوطنية للتحكيم" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 10.3.2 : sa décision n'est pas susceptible d'appel.", "ar": "المادة 10.3.2: قراره غير قابل للطعن." },
+    "reference": { "fr": "Article 10.3.2, RI OLM, p. 31", "ar": "المادة 10.3.2 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-procedure-ag-q6",
+    "reglement": "olm",
+    "chapitreId": "olm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "Qu'est-ce qu'un amendement ne peut jamais faire, selon le règlement ?", "ar": "ماذا لا يمكن أن يقوم به أي تعديل، حسب النظام؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Préciser un détail secondaire de la motion", "ar": "تحديد تفصيل ثانوي من المقترح" } },
+      { "id": "b", "texte": { "fr": "Annuler ou détruire le sens de la motion originale", "ar": "إلغاء أو تدمير معنى المقترح الأصلي" } },
+      { "id": "c", "texte": { "fr": "Réduire légèrement la portée de la motion", "ar": "تقليص نطاق المقترح بشكل طفيف" } },
+      { "id": "d", "texte": { "fr": "Ajouter une condition supplémentaire à la motion", "ar": "إضافة شرط إضافي للمقترح" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 10.4.1.", "ar": "المادة 10.4.1." },
+    "reference": { "fr": "Article 10.4.1, RI OLM, p. 31", "ar": "المادة 10.4.1 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-procedure-ag-q7",
+    "reglement": "olm",
+    "chapitreId": "olm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "Combien de temps maximum l'auteur de la motion originale peut-il parler juste avant le vote, si le débat a été limité ?", "ar": "ما هي أقصى مدة يمكن لمقدّم المقترح الأصلي التحدث فيها قبل التصويت، إذا تم تحديد مدة النقاش؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "2 minutes", "ar": "دقيقتان" } },
+      { "id": "b", "texte": { "fr": "5 minutes", "ar": "5 دقائق" } },
+      { "id": "c", "texte": { "fr": "10 minutes", "ar": "10 دقائق" } },
+      { "id": "d", "texte": { "fr": "Un temps illimité", "ar": "وقت غير محدود" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 10.6.2 : droit de prendre la parole 5 minutes maximum immédiatement avant le vote.", "ar": "المادة 10.6.2: حق التحدث لمدة 5 دقائق كحد أقصى قبل التصويت مباشرة." },
+    "reference": { "fr": "Article 10.6.2, RI OLM, p. 32", "ar": "المادة 10.6.2 من النظام الداخلي للمنظمة المحلية، ص. 32" }
+  },
+  {
+    "id": "olm-procedure-ag-q8",
+    "reglement": "olm",
+    "chapitreId": "olm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "Sans autorisation de l'Assemblée Générale, combien de temps maximum un intervenant peut-il parler ?", "ar": "دون إذن الجمعية العامة، ما هي أقصى مدة يمكن للمتحدث أن يتكلم فيها؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "1 minute", "ar": "دقيقة واحدة" } },
+      { "id": "b", "texte": { "fr": "2 minutes", "ar": "دقيقتان" } },
+      { "id": "c", "texte": { "fr": "3 minutes", "ar": "3 دقائق" } },
+      { "id": "d", "texte": { "fr": "5 minutes", "ar": "5 دقائق" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 10.8.4.", "ar": "المادة 10.8.4." },
+    "reference": { "fr": "Article 10.8.4, RI OLM, p. 32", "ar": "المادة 10.8.4 من النظام الداخلي للمنظمة المحلية، ص. 32" }
+  },
+  {
+    "id": "olm-procedure-ag-tl1",
+    "reglement": "olm",
+    "chapitreId": "olm-procedure-ag",
+    "type": "texte_libre",
+    "question": { "fr": "Quel est le rôle du président de séance lors d'une Assemblée Générale de l'OLM, et quelle restriction lui est imposée ?", "ar": "ما هو دور رئيس الجلسة خلال الجمعية العامة، وما هو القيد المفروض عليه؟" },
+    "reponseModele": {
+      "fr": "Le président de séance est seul interprète du règlement de procédure de l'Assemblée. Il ne doit jamais voter ni prendre part aux discussions.",
+      "ar": "رئيس الجلسة هو المفسّر الوحيد لنظام إجراءات الجمعية. لا يجب أن يصوت أو يشارك في المناقشات أبدًا."
+    },
+    "pointsCles": [
+      { "fr": ["seul interprète du règlement de procédure"], "ar": ["المفسر الوحيد لنظام الإجراءات"] },
+      { "fr": ["ne doit jamais voter ni prendre part aux discussions"], "ar": ["لا يصوت ولا يشارك في المناقشات أبدًا"] }
+    ],
+    "reference": { "fr": "Article 10.2, RI OLM, p. 31", "ar": "المادة 10.2 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-procedure-ag-tl2",
+    "reglement": "olm",
+    "chapitreId": "olm-procedure-ag",
+    "type": "texte_libre",
+    "question": { "fr": "Quelle est la procédure à suivre pour qu'une motion soit valablement présentée en Assemblée Générale ?", "ar": "ما هي الإجراءات المطلوبة لتقديم مقترح بشكل صحيح للجمعية العامة؟" },
+    "reponseModele": {
+      "fr": "La motion doit être rédigée et soumise au Conseiller Juridique, et comporter le lieu, la date, le texte, le nom et prénom et la qualité de son auteur. Si elle n'est pas conforme, le Conseiller Juridique la déclare irrecevable, sans appel possible.",
+      "ar": "يجب أن يُحرَّر المقترح ويُقدَّم للمستشار القانوني، وأن يتضمن المكان والتاريخ والنص واسم ولقب وصفة صاحبه. إذا لم يكن متوافقًا، يرفضه المستشار القانوني دون إمكانية الطعن."
+    },
+    "pointsCles": [
+      { "fr": ["rédigée et soumise au conseiller juridique"], "ar": ["محررة ومقدمة للمستشار القانوني"] },
+      { "fr": ["lieu date texte nom prénom qualité de l'auteur"], "ar": ["المكان والتاريخ والنص واسم صاحب المقترح"] },
+      { "fr": ["irrecevable sans appel possible"], "ar": ["رفض دون إمكانية الطعن"] }
+    ],
+    "reference": { "fr": "Article 10.3, RI OLM, p. 31", "ar": "المادة 10.3 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-procedure-ag-tl3",
+    "reglement": "olm",
+    "chapitreId": "olm-procedure-ag",
+    "type": "texte_libre",
+    "question": { "fr": "Quels sont les trois points d'ordre que le président de séance peut autoriser, par ordre de priorité ?", "ar": "ما هي نقاط النظام الثلاث التي يمكن لرئيس الجلسة أن يسمح بها، بحسب الأولوية؟" },
+    "reponseModele": {
+      "fr": "Par ordre de priorité : le point de procédure, le point d'explication personnelle, et le point d'information.",
+      "ar": "بحسب الأولوية: نقطة الإجراء، ثم نقطة التوضيح الشخصي، ثم نقطة الإعلام."
+    },
+    "pointsCles": [
+      { "fr": ["point de procédure"], "ar": ["نقطة الإجراء"] },
+      { "fr": ["point d'explication personnelle"], "ar": ["نقطة التوضيح الشخصي"] },
+      { "fr": ["point d'information"], "ar": ["نقطة الإعلام"] }
+    ],
+    "reference": { "fr": "Article 10.7, RI OLM, p. 32", "ar": "المادة 10.7 من النظام الداخلي للمنظمة المحلية، ص. 32" }
+  }
+]

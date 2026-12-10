@@ -1,0 +1,181 @@
+[
+  {
+    "id": "olm-demission-q1",
+    "reglement": "olm",
+    "chapitreId": "olm-demission",
+    "type": "qcm",
+    "question": { "fr": "Comment une démission d'un poste électif de l'OLM doit-elle être notifiée ?", "ar": "كيف يجب تبليغ الاستقالة من منصب انتخابي في المنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Oralement, lors d'une réunion du Comité", "ar": "شفويًا، خلال اجتماع المكتب" } },
+      { "id": "b", "texte": { "fr": "Par écrit, au Comité de l'OLM", "ar": "كتابيًا، لمكتب المنظمة المحلية" } },
+      { "id": "c", "texte": { "fr": "Par un simple message informel au Président", "ar": "برسالة غير رسمية للرئيس" } },
+      { "id": "d", "texte": { "fr": "Elle n'a besoin d'aucune notification particulière", "ar": "لا تحتاج إلى أي تبليغ خاص" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.1 : toute démission doit être notifiée par écrit au Comité de l'OLM.", "ar": "المادة 8.1: يجب تبليغ كل استقالة كتابيًا لمكتب المنظمة المحلية." },
+    "reference": { "fr": "Article 8.1, RI OLM, p. 30", "ar": "المادة 8.1 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-demission-q2",
+    "reglement": "olm",
+    "chapitreId": "olm-demission",
+    "type": "qcm",
+    "question": { "fr": "Que peut décider l'Assemblée Générale après examen des motifs d'une démission ?", "ar": "ماذا يمكن أن تقرره الجمعية العامة بعد دراسة أسباب الاستقالة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Rien, elle prend simplement acte de la démission", "ar": "لا شيء، تأخذ علمًا بالاستقالة فقط" } },
+      { "id": "b", "texte": { "fr": "Interdire au démissionnaire de postuler à un nouveau poste électif", "ar": "منع المستقيل من الترشح لمنصب انتخابي جديد" } },
+      { "id": "c", "texte": { "fr": "Annuler automatiquement la démission", "ar": "إلغاء الاستقالة تلقائيًا" } },
+      { "id": "d", "texte": { "fr": "Exiger le remboursement des frais de candidature", "ar": "طلب استرجاع مصاريف الترشح" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.1 : l'Assemblée peut décider d'interdire une nouvelle candidature, quelle que soit la date de la démission.", "ar": "المادة 8.1: يمكن للجمعية منع ترشح جديد، بغض النظر عن تاريخ الاستقالة." },
+    "reference": { "fr": "Article 8.1, RI OLM, p. 30", "ar": "المادة 8.1 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-demission-q3",
+    "reglement": "olm",
+    "chapitreId": "olm-demission",
+    "type": "qcm",
+    "question": { "fr": "Par quel organe la révocation d'un responsable d'OLM peut-elle être prononcée ?", "ar": "من يمكنه النظر في عزل مسؤول بالمنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Uniquement par le Bureau National de la JCET", "ar": "المكتب الوطني للغرفة فقط" } },
+      { "id": "b", "texte": { "fr": "Par le Comité à la majorité, ou par l'Assemblée Générale à la majorité", "ar": "المكتب بالأغلبية، أو الجمعية العامة بالأغلبية" } },
+      { "id": "c", "texte": { "fr": "Uniquement par le Conseiller Juridique de l'OLM", "ar": "المستشار القانوني للمنظمة فقط" } },
+      { "id": "d", "texte": { "fr": "Uniquement par décision personnelle du Président", "ar": "بقرار شخصي من الرئيس فقط" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.2.", "ar": "المادة 8.2." },
+    "reference": { "fr": "Article 8.2, RI OLM, p. 30-31", "ar": "المادة 8.2 من النظام الداخلي للمنظمة المحلية، ص. 30-31" }
+  },
+  {
+    "id": "olm-demission-q4",
+    "reglement": "olm",
+    "chapitreId": "olm-demission",
+    "type": "qcm",
+    "question": { "fr": "Quelle est l'une des raisons pouvant entraîner la révocation d'un responsable d'OLM ?", "ar": "ما هو أحد الأسباب التي قد تؤدي إلى عزل مسؤول بالمنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Un désaccord personnel avec le Président", "ar": "خلاف شخصي مع الرئيس" } },
+      { "id": "b", "texte": { "fr": "Des absences répétées et injustifiées aux réunions", "ar": "غياب متكرر وغير مبرر عن الاجتماعات" } },
+      { "id": "c", "texte": { "fr": "Un changement de domicile", "ar": "تغيير محل السكن" } },
+      { "id": "d", "texte": { "fr": "Une candidature à un poste national", "ar": "الترشح لمنصب وطني" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.2 : absences répétées et injustifiées aux réunions du Comité et aux Assemblées Générales.", "ar": "المادة 8.2: الغياب المتكرر وغير المبرر عن اجتماعات المكتب والجمعيات العامة." },
+    "reference": { "fr": "Article 8.2, RI OLM, p. 30-31", "ar": "المادة 8.2 من النظام الداخلي للمنظمة المحلية، ص. 30-31" }
+  },
+  {
+    "id": "olm-demission-q5",
+    "reglement": "olm",
+    "chapitreId": "olm-demission",
+    "type": "qcm",
+    "question": { "fr": "Dans quel délai le Comité doit-il organiser le remplacement d'un responsable démissionnaire ou révoqué ?", "ar": "في أي أجل يجب على المكتب تنظيم تعويض مسؤول مستقيل أو معزول؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "15 jours", "ar": "15 يومًا" } },
+      { "id": "b", "texte": { "fr": "Un mois", "ar": "شهر واحد" } },
+      { "id": "c", "texte": { "fr": "Deux mois", "ar": "شهران" } },
+      { "id": "d", "texte": { "fr": "Trois mois", "ar": "3 أشهر" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.3 : dans le mois qui suit.", "ar": "المادة 8.3: في الشهر الذي يلي." },
+    "reference": { "fr": "Article 8.3, RI OLM, p. 31", "ar": "المادة 8.3 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-demission-q6",
+    "reglement": "olm",
+    "chapitreId": "olm-demission",
+    "type": "qcm",
+    "question": { "fr": "Par quels moyens le remplacement d'un responsable peut-il être organisé ?", "ar": "بأي وسائل يمكن تنظيم تعويض مسؤول؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Uniquement par désignation directe du Président", "ar": "بتعيين مباشر من الرئيس فقط" } },
+      { "id": "b", "texte": { "fr": "Lors d'une Assemblée Générale, ou par correspondance", "ar": "خلال جمعية عامة، أو عبر المراسلة" } },
+      { "id": "c", "texte": { "fr": "Uniquement par tirage au sort entre les adhérents", "ar": "بالقرعة بين الأعضاء فقط" } },
+      { "id": "d", "texte": { "fr": "Uniquement par cooptation du Comité restant", "ar": "باختيار من المكتب المتبقي فقط" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.3 : soit au cours d'une Assemblée Générale, soit par correspondance.", "ar": "المادة 8.3: خلال جمعية عامة، أو عبر المراسلة." },
+    "reference": { "fr": "Article 8.3, RI OLM, p. 31", "ar": "المادة 8.3 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-demission-q7",
+    "reglement": "olm",
+    "chapitreId": "olm-demission",
+    "type": "qcm",
+    "question": { "fr": "Comment une motion de révocation proposée en Assemblée Générale doit-elle être traitée ?", "ar": "كيف يجب معالجة طلب عزل مُقدَّم في الجمعية العامة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Elle est automatiquement rejetée sans débat", "ar": "تُرفض تلقائيًا دون نقاش" } },
+      { "id": "b", "texte": { "fr": "Elle est proposée puis votée à la majorité", "ar": "تُقترح ثم يُصوَّت عليها بالأغلبية" } },
+      { "id": "c", "texte": { "fr": "Elle nécessite l'unanimité des adhérents", "ar": "تتطلب إجماع الأعضاء" } },
+      { "id": "d", "texte": { "fr": "Elle doit d'abord être validée par le Bureau National", "ar": "يجب أن يوافق عليها المكتب الوطني أولاً" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.2 : révocation par l'AG à la majorité suite à une motion proposée dans ce sens.", "ar": "المادة 8.2: عزل من قبل الجمعية بالأغلبية بعد اقتراح في هذا الاتجاه." },
+    "reference": { "fr": "Article 8.2, RI OLM, p. 30-31", "ar": "المادة 8.2 من النظام الداخلي للمنظمة المحلية، ص. 30-31" }
+  },
+  {
+    "id": "olm-demission-q8",
+    "reglement": "olm",
+    "chapitreId": "olm-demission",
+    "type": "qcm",
+    "question": { "fr": "Le non-paiement de la cotisation peut-il justifier la révocation d'un responsable, comme pour la suspension d'un simple adhérent ?", "ar": "هل يمكن أن يكون عدم دفع الاشتراك سببًا لعزل مسؤول، كما هو الحال لتعليق عضو عادي؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Oui, c'est l'une des raisons prévues, comme pour la suspension d'un adhérent", "ar": "نعم، هو من الأسباب المنصوص عليها، كما هو حال تعليق العضو" } },
+      { "id": "b", "texte": { "fr": "Non, cela ne concerne que les adhérents simples", "ar": "لا، هذا يخص الأعضاء العاديين فقط" } },
+      { "id": "c", "texte": { "fr": "Non, seules les absences répétées comptent", "ar": "لا، فقط الغياب المتكرر يُحتسب" } },
+      { "id": "d", "texte": { "fr": "Non, le règlement ne prévoit aucun motif financier", "ar": "لا، لا ينص النظام على أي سبب مالي" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 8.2 renvoie aux raisons de l'article 3.3 (manquement, non-paiement) en y ajoutant les absences répétées.", "ar": "المادة 8.2 تشير إلى أسباب المادة 3.3 (الإخلال، عدم الدفع) مضيفة الغياب المتكرر." },
+    "reference": { "fr": "Articles 8.2 et 3.3, RI OLM, p. 27 et 30-31", "ar": "المادتان 8.2 و3.3 من النظام الداخلي للمنظمة المحلية، ص. 27 و30-31" }
+  },
+  {
+    "id": "olm-demission-tl1",
+    "reglement": "olm",
+    "chapitreId": "olm-demission",
+    "type": "texte_libre",
+    "question": { "fr": "Quelle est la procédure à suivre par un adhérent souhaitant démissionner d'un poste électif de l'OLM ?", "ar": "ما هي الإجراءات التي يجب أن يتبعها العضو الراغب في الاستقالة من منصب انتخابي؟" },
+    "reponseModele": {
+      "fr": "La démission doit être notifiée par écrit au Comité de l'OLM. Elle est ensuite portée à la connaissance de la prochaine Assemblée Générale, qui peut, après examen des motifs, interdire au démissionnaire de postuler à un nouveau poste électif.",
+      "ar": "يجب تبليغ الاستقالة كتابيًا لمكتب المنظمة المحلية. ثم تُعرض على الجمعية العامة القادمة، التي يمكنها، بعد دراسة الأسباب، منع المستقيل من الترشح لمنصب انتخابي جديد."
+    },
+    "pointsCles": [
+      { "fr": ["notification par écrit au comité"], "ar": ["تبليغ كتابي للمكتب"] },
+      { "fr": ["portée à la connaissance de la prochaine assemblée générale"], "ar": ["تُعرض على الجمعية العامة القادمة"] },
+      { "fr": ["l'assemblée peut interdire une nouvelle candidature"], "ar": ["يمكن للجمعية منع ترشح جديد"] }
+    ],
+    "reference": { "fr": "Article 8.1, RI OLM, p. 30", "ar": "المادة 8.1 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-demission-tl2",
+    "reglement": "olm",
+    "chapitreId": "olm-demission",
+    "type": "texte_libre",
+    "question": { "fr": "Pour quelles raisons un responsable d'OLM peut-il être révoqué ?", "ar": "ما هي الأسباب التي قد تؤدي إلى عزل مسؤول بالمنظمة المحلية؟" },
+    "reponseModele": {
+      "fr": "Un responsable peut être révoqué pour manquement aux idéaux, principes, statuts et règlements, pour non-paiement de la cotisation, ou pour absences répétées et injustifiées aux réunions du Comité et aux Assemblées Générales.",
+      "ar": "يمكن عزل المسؤول للإخلال بالمبادئ والأنظمة، أو لعدم دفع الاشتراك، أو للغياب المتكرر وغير المبرر عن اجتماعات المكتب والجمعيات العامة."
+    },
+    "pointsCles": [
+      { "fr": ["manquement aux idéaux principes statuts règlements"], "ar": ["الإخلال بالمبادئ والأنظمة"] },
+      { "fr": ["non-paiement de la cotisation"], "ar": ["عدم دفع الاشتراك"] },
+      { "fr": ["absences répétées et injustifiées"], "ar": ["الغياب المتكرر وغير المبرر"] }
+    ],
+    "reference": { "fr": "Article 8.2, RI OLM, p. 30-31", "ar": "المادة 8.2 من النظام الداخلي للمنظمة المحلية، ص. 30-31" }
+  },
+  {
+    "id": "olm-demission-tl3",
+    "reglement": "olm",
+    "chapitreId": "olm-demission",
+    "type": "texte_libre",
+    "question": { "fr": "Comment le Comité de l'OLM doit-il procéder pour remplacer un responsable démissionnaire ou révoqué ?", "ar": "كيف يجب على مكتب المنظمة المحلية التصرف لتعويض مسؤول مستقيل أو معزول؟" },
+    "reponseModele": {
+      "fr": "Le Comité doit, dans le mois qui suit, organiser des élections, soit au cours d'une Assemblée Générale, soit par correspondance.",
+      "ar": "يجب على المكتب، في غضون الشهر الذي يلي، تنظيم انتخابات، إما خلال جمعية عامة، أو عبر المراسلة."
+    },
+    "pointsCles": [
+      { "fr": ["dans le mois qui suit"], "ar": ["في الشهر الذي يلي"] },
+      { "fr": ["organiser des élections"], "ar": ["تنظيم انتخابات"] },
+      { "fr": ["au cours d'une assemblée générale ou par correspondance"], "ar": ["خلال جمعية عامة أو عبر المراسلة"] }
+    ],
+    "reference": { "fr": "Article 8.3, RI OLM, p. 31", "ar": "المادة 8.3 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  }
+]

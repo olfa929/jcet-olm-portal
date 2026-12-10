@@ -120,8 +120,17 @@ un fournisseur SMTP dans *Project Settings* → *Auth* → *SMTP Settings*.
   chaque question propose exactement une option par poste et que chacun des
   4 postes peut arriver seul en tête du classement — s'il échoue, c'est que
   la question modifiée casse l'équilibre du test.
-- *(Section complétée à l'étape "Révision" du projet pour les questions de
-  révision du règlement.)*
+- **Révision du règlement** : `src/content/revision/chapitres.json` (titre,
+  référence, `essentiel` pour l'ONM, `noteInfo` pour une mise en garde
+  affichée sans être notée) et un fichier par chapitre sous
+  `src/content/revision/olm/` et `src/content/revision/onm/`. Chaque question
+  a `type: "qcm"` (avec `options` et `bonneReponseId`) ou `type: "texte_libre"`
+  (avec `reponseModele` et `pointsCles` — liste de formulations acceptées,
+  utile pour corriger ou ajouter un synonyme). Après toute modification,
+  lancez `npm run test` : `revisionContent.test.ts` vérifie que chaque
+  chapitre a une référence, que chaque QCM a une bonne réponse valide, et
+  qu'aucune question ne porte sur le point connu comme incohérent
+  (VPE de zone, art. 4.5.2 vs 11.3.1.2 du RI ONM).
 
 ## 6. Déploiement
 

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "onm-reunions-nationales-q1",
+    "reglement": "onm",
+    "chapitreId": "onm-reunions-nationales",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Combien de réunions nationales ordinaires la JCET doit-elle tenir chaque année ?", "ar": "كم عدد الاجتماعات الوطنية العادية التي يجب أن تعقدها الغرفة كل سنة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Deux", "ar": "اثنان" } },
+      { "id": "b", "texte": { "fr": "Trois", "ar": "ثلاثة" } },
+      { "id": "c", "texte": { "fr": "Quatre", "ar": "أربعة" } },
+      { "id": "d", "texte": { "fr": "Cinq", "ar": "خمسة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "1ère Conférence des Présidents, 2ème Conférence des Présidents, Convention Nationale.", "ar": "المؤتمر الأول للرؤساء، المؤتمر الثاني للرؤساء، المؤتمر الوطني العام." },
+    "reference": { "fr": "Article 8, RI ONM, p. 20", "ar": "المادة 8 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-reunions-nationales-q2",
+    "reglement": "onm",
+    "chapitreId": "onm-reunions-nationales",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Au cours de quel mois se tient la 1ère Conférence des Présidents ?", "ar": "في أي شهر يُعقد المؤتمر الأول للرؤساء؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Mars", "ar": "مارس" } },
+      { "id": "b", "texte": { "fr": "Avril", "ar": "أفريل" } },
+      { "id": "c", "texte": { "fr": "Mai", "ar": "ماي" } },
+      { "id": "d", "texte": { "fr": "Juin", "ar": "جوان" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.1.", "ar": "المادة 8.1." },
+    "reference": { "fr": "Article 8.1, RI ONM, p. 20", "ar": "المادة 8.1 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-reunions-nationales-q3",
+    "reglement": "onm",
+    "chapitreId": "onm-reunions-nationales",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quelles élections nationales ont lieu lors de la 2ème Conférence des Présidents ?", "ar": "ما هي الانتخابات الوطنية التي تجري خلال المؤتمر الثاني للرؤساء؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Secrétaire Général et le Conseiller Juridique", "ar": "الكاتب العام والمستشار القانوني" } },
+      { "id": "b", "texte": { "fr": "Le Président National, le VPE Formation et Programme, et le Trésorier National", "ar": "الرئيس الوطني ونائبه للتكوين والبرامج وأمين المال الوطني" } },
+      { "id": "c", "texte": { "fr": "Les cinq Vice-Présidents Exécutifs de zone", "ar": "نواب الرئيس التنفيذيون الخمسة للمناطق" } },
+      { "id": "d", "texte": { "fr": "Les deux commissaires aux comptes", "ar": "مراقبا الحسابات" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.2.", "ar": "المادة 8.2." },
+    "reference": { "fr": "Article 8.2, RI ONM, p. 20-21", "ar": "المادة 8.2 من النظام الداخلي للمنظمة الوطنية، ص. 20-21" }
+  },
+  {
+    "id": "onm-reunions-nationales-q4",
+    "reglement": "onm",
+    "chapitreId": "onm-reunions-nationales",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Au cours de quel mois se tient la 2ème Conférence des Présidents ?", "ar": "في أي شهر يُعقد المؤتمر الثاني للرؤساء؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Juillet", "ar": "جويلية" } },
+      { "id": "b", "texte": { "fr": "Septembre", "ar": "سبتمبر" } },
+      { "id": "c", "texte": { "fr": "Octobre", "ar": "أكتوبر" } },
+      { "id": "d", "texte": { "fr": "Novembre", "ar": "نوفمبر" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.2.", "ar": "المادة 8.2." },
+    "reference": { "fr": "Article 8.2, RI ONM, p. 20-21", "ar": "المادة 8.2 من النظام الداخلي للمنظمة الوطنية، ص. 20-21" }
+  },
+  {
+    "id": "onm-reunions-nationales-q5",
+    "reglement": "onm",
+    "chapitreId": "onm-reunions-nationales",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quand les responsables élus lors de la 2ème Conférence des Présidents prennent-ils leurs fonctions ?", "ar": "متى يتولى المسؤولون المنتخبون خلال المؤتمر الثاني مهامهم؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Immédiatement après leur élection", "ar": "فورًا بعد انتخابهم" } },
+      { "id": "b", "texte": { "fr": "Le 1er janvier de l'année suivante", "ar": "في 1 جانفي من السنة الموالية" } },
+      { "id": "c", "texte": { "fr": "Lors de la Convention Nationale", "ar": "خلال المؤتمر الوطني العام" } },
+      { "id": "d", "texte": { "fr": "Le 1er avril suivant", "ar": "في 1 أفريل الموالي" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.2.", "ar": "المادة 8.2." },
+    "reference": { "fr": "Article 8.2, RI ONM, p. 20-21", "ar": "المادة 8.2 من النظام الداخلي للمنظمة الوطنية، ص. 20-21" }
+  },
+  {
+    "id": "onm-reunions-nationales-q6",
+    "reglement": "onm",
+    "chapitreId": "onm-reunions-nationales",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Qu'est-ce qui a lieu lors de la Convention Nationale, en plus de l'adoption des rapports moral et financier ?", "ar": "ماذا يحدث خلال المؤتمر الوطني العام، بالإضافة إلى اعتماد التقريرين الأخلاقي والمالي؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "L'élection du Conseiller Juridique", "ar": "انتخاب المستشار القانوني" } },
+      { "id": "b", "texte": { "fr": "La cérémonie d'intronisation du nouveau Président et les Assises d'hiver des zones", "ar": "حفل تنصيب الرئيس الجديد وملتقيات الشتاء للمناطق" } },
+      { "id": "c", "texte": { "fr": "Le Congrès Mondial de la JCI", "ar": "المؤتمر العالمي للغرفة الدولية" } },
+      { "id": "d", "texte": { "fr": "L'élection des commissaires aux comptes des zones", "ar": "انتخاب مراقبي حسابات المناطق" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 8.3.", "ar": "المادة 8.3." },
+    "reference": { "fr": "Article 8.3, RI ONM, p. 21", "ar": "المادة 8.3 من النظام الداخلي للمنظمة الوطنية، ص. 21" }
+  },
+  {
+    "id": "onm-reunions-nationales-tl1",
+    "reglement": "onm",
+    "chapitreId": "onm-reunions-nationales",
+    "type": "texte_libre",
+    "essentiel": true,
+    "question": { "fr": "Quelles sont les trois réunions nationales ordinaires de la JCET, et à quel mois chacune se tient-elle ?", "ar": "ما هي الاجتماعات الوطنية العادية الثلاثة للغرفة، وفي أي شهر يُعقد كل منها؟" },
+    "reponseModele": {
+      "fr": "La 1ère Conférence des Présidents (avril), la 2ème Conférence des Présidents (septembre), et la Convention Nationale (décembre).",
+      "ar": "المؤتمر الأول للرؤساء (أفريل)، المؤتمر الثاني للرؤساء (سبتمبر)، والمؤتمر الوطني العام (ديسمبر)."
+    },
+    "pointsCles": [
+      { "fr": ["1ère conférence des présidents en avril"], "ar": ["المؤتمر الأول في أفريل"] },
+      { "fr": ["2ème conférence des présidents en septembre"], "ar": ["المؤتمر الثاني في سبتمبر"] },
+      { "fr": ["convention nationale en décembre"], "ar": ["المؤتمر الوطني في ديسمبر"] }
+    ],
+    "reference": { "fr": "Article 8, RI ONM, p. 20-21", "ar": "المادة 8 من النظام الداخلي للمنظمة الوطنية، ص. 20-21" }
+  },
+  {
+    "id": "onm-reunions-nationales-tl2",
+    "reglement": "onm",
+    "chapitreId": "onm-reunions-nationales",
+    "type": "texte_libre",
+    "essentiel": true,
+    "question": { "fr": "Que se passe-t-il lors de la Convention Nationale de décembre ?", "ar": "ماذا يحدث خلال المؤتمر الوطني العام في ديسمبر؟" },
+    "reponseModele": {
+      "fr": "La cérémonie d'intronisation du nouveau Président National et du Comité Directeur, l'adoption des rapports moral et financier, l'adoption du programme et budget de l'année suivante, les Assises d'hiver des zones, et l'élection des OLM organisatrices de l'année suivante.",
+      "ar": "حفل تنصيب الرئيس الجديد والمكتب المدير، واعتماد التقريرين الأخلاقي والمالي، واعتماد برنامج وميزانية السنة القادمة، وملتقيات الشتاء للمناطق، وانتخاب المنظمات المنظمة للسنة القادمة."
+    },
+    "pointsCles": [
+      { "fr": ["cérémonie d'intronisation du nouveau président"], "ar": ["حفل تنصيب الرئيس الجديد"] },
+      { "fr": ["adoption des rapports moral et financier"], "ar": ["اعتماد التقريرين الأخلاقي والمالي"] },
+      { "fr": ["adoption du programme et budget de l'année suivante"], "ar": ["اعتماد برنامج وميزانية السنة القادمة"] },
+      { "fr": ["assises d'hiver des zones"], "ar": ["ملتقيات الشتاء للمناطق"] },
+      { "fr": ["élection des olm organisatrices"], "ar": ["انتخاب المنظمات المنظمة"] }
+    ],
+    "reference": { "fr": "Article 8.3, RI ONM, p. 21", "ar": "المادة 8.3 من النظام الداخلي للمنظمة الوطنية، ص. 21" }
+  }
+]

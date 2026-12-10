@@ -1,0 +1,115 @@
+[
+  {
+    "id": "olm-annulation-q1",
+    "reglement": "olm",
+    "chapitreId": "olm-annulation",
+    "type": "qcm",
+    "question": { "fr": "Comment doit être présentée toute contestation d'une élection ou d'une décision de l'Assemblée Générale de l'OLM ?", "ar": "كيف يجب تقديم أي طعن في انتخاب أو قرار للجمعية العامة بالمنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Oralement, lors de la réunion suivante", "ar": "شفويًا، خلال الاجتماع التالي" } },
+      { "id": "b", "texte": { "fr": "Par écrit, au Comité de l'OLM", "ar": "كتابيًا، لمكتب المنظمة المحلية" } },
+      { "id": "c", "texte": { "fr": "Par voie de presse locale", "ar": "عبر الصحافة المحلية" } },
+      { "id": "d", "texte": { "fr": "Directement auprès du Bureau National", "ar": "مباشرة لدى المكتب الوطني" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 9 : présentée par écrit au Comité de l'OLM.", "ar": "المادة 9: تُقدَّم كتابيًا لمكتب المنظمة المحلية." },
+    "reference": { "fr": "Article 9, RI OLM, p. 31", "ar": "المادة 9 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-annulation-q2",
+    "reglement": "olm",
+    "chapitreId": "olm-annulation",
+    "type": "qcm",
+    "question": { "fr": "Quelle proportion des signatures des adhérents est requise pour qu'une contestation soit recevable ?", "ar": "ما هي نسبة توقيعات الأعضاء المطلوبة لقبول الطعن؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "La majorité simple", "ar": "الأغلبية البسيطة" } },
+      { "id": "b", "texte": { "fr": "La moitié des adhérents", "ar": "نصف الأعضاء" } },
+      { "id": "c", "texte": { "fr": "Les deux tiers des adhérents", "ar": "ثلثا الأعضاء" } },
+      { "id": "d", "texte": { "fr": "Les trois quarts des adhérents", "ar": "ثلاثة أرباع الأعضاء" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 9 : réunir les 2/3 au moins des signatures des adhérents de l'OLM.", "ar": "المادة 9: جمع ثلثي توقيعات أعضاء المنظمة على الأقل." },
+    "reference": { "fr": "Article 9, RI OLM, p. 31", "ar": "المادة 9 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-annulation-q3",
+    "reglement": "olm",
+    "chapitreId": "olm-annulation",
+    "type": "qcm",
+    "question": { "fr": "Que permet la réunion des 2/3 des signatures requises pour une contestation ?", "ar": "ماذا يسمح به جمع ثلثي التوقيعات المطلوبة للطعن؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "L'annulation immédiate et automatique de la décision", "ar": "إلغاء القرار فورًا وتلقائيًا" } },
+      { "id": "b", "texte": { "fr": "De convoquer ou réunir une Assemblée Générale qui statuera", "ar": "استدعاء أو عقد جمعية عامة تبتّ في الأمر" } },
+      { "id": "c", "texte": { "fr": "La saisine directe du Comité National d'Arbitrage", "ar": "اللجوء المباشر للجنة الوطنية للتحكيم" } },
+      { "id": "d", "texte": { "fr": "La dissolution automatique du Comité sortant", "ar": "حل المكتب المنتهية ولايته تلقائيًا" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 9 : cette condition suffit pour convoquer ou réunir une AG qui procédera aux amendements et annulations nécessaires.", "ar": "المادة 9: هذا الشرط كافٍ لاستدعاء جمعية عامة تقوم بالتعديلات والإلغاءات اللازمة." },
+    "reference": { "fr": "Article 9, RI OLM, p. 31", "ar": "المادة 9 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-annulation-q4",
+    "reglement": "olm",
+    "chapitreId": "olm-annulation",
+    "type": "qcm",
+    "question": { "fr": "Que fait l'Assemblée Générale convoquée suite à une contestation recevable ?", "ar": "ماذا تفعل الجمعية العامة المستدعاة بعد طعن مقبول؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Elle dissout automatiquement l'OLM", "ar": "تحل المنظمة تلقائيًا" } },
+      { "id": "b", "texte": { "fr": "Elle procède aux amendements et annulations nécessaires", "ar": "تقوم بالتعديلات والإلغاءات اللازمة" } },
+      { "id": "c", "texte": { "fr": "Elle transmet systématiquement le dossier au Sénat", "ar": "تحوّل الملف دائمًا لمجلس الشيوخ" } },
+      { "id": "d", "texte": { "fr": "Elle se limite à un simple vote de confiance", "ar": "تقتصر على تصويت ثقة بسيط" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 9.", "ar": "المادة 9." },
+    "reference": { "fr": "Article 9, RI OLM, p. 31", "ar": "المادة 9 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-annulation-q5",
+    "reglement": "olm",
+    "chapitreId": "olm-annulation",
+    "type": "qcm",
+    "question": { "fr": "Qui, parmi les membres de l'OLM, peut signer une contestation d'une élection ou d'une décision ?", "ar": "من يمكنه، من بين أعضاء المنظمة، التوقيع على طعن في انتخاب أو قرار؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Uniquement les membres du Comité sortant", "ar": "أعضاء المكتب المنتهية ولايته فقط" } },
+      { "id": "b", "texte": { "fr": "Les adhérents de l'OLM, à hauteur d'au moins deux tiers", "ar": "أعضاء المنظمة، بنسبة الثلثين على الأقل" } },
+      { "id": "c", "texte": { "fr": "Uniquement le Conseiller Juridique", "ar": "المستشار القانوني فقط" } },
+      { "id": "d", "texte": { "fr": "Uniquement les candidats non élus", "ar": "المترشحون غير المنتخبين فقط" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 9 : réunir les 2/3 au moins des signatures des adhérents de l'OLM.", "ar": "المادة 9: جمع ثلثي توقيعات أعضاء المنظمة على الأقل." },
+    "reference": { "fr": "Article 9, RI OLM, p. 31", "ar": "المادة 9 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-annulation-tl1",
+    "reglement": "olm",
+    "chapitreId": "olm-annulation",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles sont les conditions à remplir pour qu'une contestation d'une élection ou d'une décision de l'Assemblée Générale soit recevable ?", "ar": "ما هي الشروط المطلوبة لقبول الطعن في انتخاب أو قرار للجمعية العامة؟" },
+    "reponseModele": {
+      "fr": "La contestation doit être présentée par écrit, adressée au Comité de l'OLM, et réunir au moins les deux tiers des signatures des adhérents de l'OLM.",
+      "ar": "يجب تقديم الطعن كتابيًا، موجهًا لمكتب المنظمة المحلية، وأن يجمع ثلثي توقيعات أعضاء المنظمة على الأقل."
+    },
+    "pointsCles": [
+      { "fr": ["présentée par écrit"], "ar": ["تقديم كتابي"] },
+      { "fr": ["adressée au comité de l'olm"], "ar": ["موجهة لمكتب المنظمة"] },
+      { "fr": ["au moins deux tiers des signatures"], "ar": ["ثلثا التوقيعات على الأقل"] }
+    ],
+    "reference": { "fr": "Article 9, RI OLM, p. 31", "ar": "المادة 9 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-annulation-tl2",
+    "reglement": "olm",
+    "chapitreId": "olm-annulation",
+    "type": "texte_libre",
+    "question": { "fr": "Que se passe-t-il une fois qu'une contestation recevable est déposée ?", "ar": "ماذا يحدث بعد تقديم طعن مقبول؟" },
+    "reponseModele": {
+      "fr": "Cette condition suffit à convoquer ou réunir une Assemblée Générale, qui procédera aux amendements et annulations nécessaires.",
+      "ar": "يكفي هذا الشرط لاستدعاء أو عقد جمعية عامة، تقوم بالتعديلات والإلغاءات اللازمة."
+    },
+    "pointsCles": [
+      { "fr": ["suffit à convoquer une assemblée générale"], "ar": ["يكفي لاستدعاء جمعية عامة"] },
+      { "fr": ["procède aux amendements et annulations nécessaires"], "ar": ["تقوم بالتعديلات والإلغاءات اللازمة"] }
+    ],
+    "reference": { "fr": "Article 9, RI OLM, p. 31", "ar": "المادة 9 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  }
+]

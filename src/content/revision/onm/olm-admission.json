@@ -1,0 +1,143 @@
+[
+  {
+    "id": "onm-olm-admission-q1",
+    "reglement": "onm",
+    "chapitreId": "onm-olm-admission",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Combien d'années accomplies une OLM titulaire doit-elle avoir pour pouvoir parrainer une nouvelle OLM ?", "ar": "كم عدد السنوات الكاملة التي يجب أن تكون قد أتمتها منظمة محلية قارة لرعاية منظمة جديدة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "1 année accomplie", "ar": "سنة واحدة كاملة" } },
+      { "id": "b", "texte": { "fr": "2 années accomplies", "ar": "سنتان كاملتان" } },
+      { "id": "c", "texte": { "fr": "3 années accomplies", "ar": "3 سنوات كاملة" } },
+      { "id": "d", "texte": { "fr": "5 années accomplies", "ar": "5 سنوات كاملة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 1.1.1 : toute OLM titulaire depuis deux années accomplies a le droit de parrainer.", "ar": "المادة 1.1.1: يحق لكل منظمة قارة منذ سنتين كاملتين أن ترعى منظمة أخرى." },
+    "reference": { "fr": "Article 1.1.1, RI ONM, p. 17", "ar": "المادة 1.1.1 من النظام الداخلي للمنظمة الوطنية، ص. 17" }
+  },
+  {
+    "id": "onm-olm-admission-q2",
+    "reglement": "onm",
+    "chapitreId": "onm-olm-admission",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Combien d'OLM une OLM titulaire peut-elle parrainer en même temps ?", "ar": "كم منظمة محلية يمكن للمنظمة القارة رعايتها في الوقت نفسه؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Une seule", "ar": "واحدة فقط" } },
+      { "id": "b", "texte": { "fr": "Deux au maximum", "ar": "اثنتان كحد أقصى" } },
+      { "id": "c", "texte": { "fr": "Trois au maximum", "ar": "ثلاث كحد أقصى" } },
+      { "id": "d", "texte": { "fr": "Un nombre illimité", "ar": "عدد غير محدود" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 1.1.1 : seulement une OLM, tant que cette dernière n'est pas admise définitivement.", "ar": "المادة 1.1.1: منظمة واحدة فقط، إلى حين قبولها بشكل نهائي." },
+    "reference": { "fr": "Article 1.1.1, RI ONM, p. 17", "ar": "المادة 1.1.1 من النظام الداخلي للمنظمة الوطنية، ص. 17" }
+  },
+  {
+    "id": "onm-olm-admission-q3",
+    "reglement": "onm",
+    "chapitreId": "onm-olm-admission",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quel est le statut d'une OLM après l'annonce de son parrainage lors de la 1ère Conférence des Présidents ?", "ar": "ما هي صفة المنظمة المحلية بعد الإعلان عن رعايتها خلال المؤتمر الوطني الأول للرؤساء؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Titulaire", "ar": "قارة" } },
+      { "id": "b", "texte": { "fr": "Stagiaire", "ar": "متدربة" } },
+      { "id": "c", "texte": { "fr": "Observatrice", "ar": "ملاحظة" } },
+      { "id": "d", "texte": { "fr": "Potentielle", "ar": "محتملة" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 1.1.1 : l'OLM est considérée comme observatrice jusqu'à la prochaine Convention Nationale.", "ar": "المادة 1.1.1: تُعتبر المنظمة ملاحظة إلى حين المؤتمر الوطني العام القادم." },
+    "reference": { "fr": "Article 1.1.1, RI ONM, p. 17", "ar": "المادة 1.1.1 من النظام الداخلي للمنظمة الوطنية، ص. 17" }
+  },
+  {
+    "id": "onm-olm-admission-q4",
+    "reglement": "onm",
+    "chapitreId": "onm-olm-admission",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quel est le nombre minimum d'adhérents pour qu'une OLM soit considérée de plein droit (titulaire) ?", "ar": "ما هو العدد الأدنى من الأعضاء لتُعتبر المنظمة قارة بصفة كاملة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "10 adhérents", "ar": "10 أعضاء" } },
+      { "id": "b", "texte": { "fr": "15 adhérents", "ar": "15 عضوًا" } },
+      { "id": "c", "texte": { "fr": "20 adhérents", "ar": "20 عضوًا" } },
+      { "id": "d", "texte": { "fr": "25 adhérents", "ar": "25 عضوًا" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 1.2.1 : le nombre minimum des adhérents d'une OLM de plein droit est de vingt (20).", "ar": "المادة 1.2.1: العدد الأدنى لأعضاء المنظمة ذات الحق الكامل هو عشرون (20)." },
+    "reference": { "fr": "Article 1.2.1, RI ONM, p. 17", "ar": "المادة 1.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 17" }
+  },
+  {
+    "id": "onm-olm-admission-q5",
+    "reglement": "onm",
+    "chapitreId": "onm-olm-admission",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Pendant combien d'années successives maximum une OLM peut-elle rester au statut « potentielle » (10 à 20 adhérents) ?", "ar": "ما هي أقصى مدة متتالية بالسنوات يمكن أن تبقى فيها المنظمة بصفة «محتملة» (10 إلى 20 عضوًا)؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "1 an", "ar": "سنة واحدة" } },
+      { "id": "b", "texte": { "fr": "2 ans", "ar": "سنتان" } },
+      { "id": "c", "texte": { "fr": "3 ans", "ar": "3 سنوات" } },
+      { "id": "d", "texte": { "fr": "Indéfiniment", "ar": "بلا حدود" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 1.2.1 : une OLM potentielle ne peut le rester pendant plus de 2 années successives.", "ar": "المادة 1.2.1: لا يمكن أن تبقى المنظمة المحتملة أكثر من سنتين متتاليتين." },
+    "reference": { "fr": "Article 1.2.1, RI ONM, p. 17", "ar": "المادة 1.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 17" }
+  },
+  {
+    "id": "onm-olm-admission-q6",
+    "reglement": "onm",
+    "chapitreId": "onm-olm-admission",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Après combien d'années consécutives de non-paiement des cotisations une OLM risque-t-elle la radiation ?", "ar": "بعد كم سنة متتالية من عدم دفع الاشتراكات تخاطر المنظمة بالحل؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "1 an", "ar": "سنة واحدة" } },
+      { "id": "b", "texte": { "fr": "2 ans", "ar": "سنتان" } },
+      { "id": "c", "texte": { "fr": "3 ans", "ar": "3 سنوات" } },
+      { "id": "d", "texte": { "fr": "4 ans", "ar": "4 سنوات" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 1.3.1.1 : défaut de règlement des cotisations pendant deux années consécutives.", "ar": "المادة 1.3.1.1: عدم تسديد الاشتراكات لمدة سنتين متتاليتين." },
+    "reference": { "fr": "Article 1.3.1.1, RI ONM, p. 18", "ar": "المادة 1.3.1.1 من النظام الداخلي للمنظمة الوطنية، ص. 18" }
+  },
+  {
+    "id": "onm-olm-admission-tl1",
+    "reglement": "onm",
+    "chapitreId": "onm-olm-admission",
+    "type": "texte_libre",
+    "essentiel": true,
+    "question": { "fr": "Quelles sont les étapes par lesquelles une OLM passe, depuis son parrainage jusqu'à sa reconnaissance définitive comme titulaire ?", "ar": "ما هي المراحل التي تمر بها المنظمة المحلية، من رعايتها إلى الاعتراف النهائي بها كمنظمة قارة؟" },
+    "reponseModele": {
+      "fr": "L'OLM est d'abord observatrice après l'annonce de son parrainage. Le Comité Exécutif décide ensuite de son admission comme stagiaire (1 an de stage), puis de sa reconnaissance définitive comme titulaire, chaque étape étant annoncée lors d'une Convention Nationale.",
+      "ar": "تكون المنظمة أولاً ملاحظة بعد الإعلان عن رعايتها. يقرر المكتب التنفيذي لاحقًا قبولها كمتدربة (سنة تدريب)، ثم الاعتراف النهائي بها كقارة، وتُعلَن كل مرحلة خلال مؤتمر وطني عام."
+    },
+    "pointsCles": [
+      { "fr": ["observatrice après annonce du parrainage"], "ar": ["ملاحظة بعد الإعلان عن الرعاية"] },
+      { "fr": ["admission comme stagiaire décidée par le comité exécutif"], "ar": ["قبول كمتدربة بقرار من المكتب التنفيذي"] },
+      { "fr": ["un an de stage"], "ar": ["سنة تدريب"] },
+      { "fr": ["reconnaissance définitive comme titulaire"], "ar": ["الاعتراف النهائي كقارة"] },
+      { "fr": ["annoncée lors de la convention nationale"], "ar": ["تُعلَن خلال المؤتمر الوطني العام"] }
+    ],
+    "reference": { "fr": "Article 1.1.2, RI ONM, p. 17", "ar": "المادة 1.1.2 من النظام الداخلي للمنظمة الوطنية، ص. 17" }
+  },
+  {
+    "id": "onm-olm-admission-tl2",
+    "reglement": "onm",
+    "chapitreId": "onm-olm-admission",
+    "type": "texte_libre",
+    "essentiel": true,
+    "question": { "fr": "Pour quels motifs le Comité Exécutif peut-il proposer la radiation d'une OLM ?", "ar": "لأي أسباب يمكن للمكتب التنفيذي أن يقترح حل منظمة محلية؟" },
+    "reponseModele": {
+      "fr": "La radiation peut être proposée pour défaut de règlement des cotisations pendant deux années consécutives, pour insuffisance d'adhérents, pour inactivité notoire, ou pour non-respect des principes de la JCI et des statuts/règlements de la JCET.",
+      "ar": "يمكن اقتراح الحل لعدم تسديد الاشتراكات لمدة سنتين متتاليتين، أو لقلة عدد الأعضاء، أو للخمول الواضح، أو لعدم احترام مبادئ الغرفة الدولية وأنظمة الغرفة الوطنية."
+    },
+    "pointsCles": [
+      { "fr": ["défaut de règlement des cotisations 2 ans consécutives"], "ar": ["عدم تسديد الاشتراكات لسنتين متتاليتين"] },
+      { "fr": ["insuffisance d'adhérents"], "ar": ["قلة عدد الأعضاء"] },
+      { "fr": ["inactivité notoire"], "ar": ["الخمول الواضح"] },
+      { "fr": ["non-respect des principes jci et statuts jcet"], "ar": ["عدم احترام مبادئ الغرفة الدولية والأنظمة"] }
+    ],
+    "reference": { "fr": "Article 1.3.1, RI ONM, p. 18", "ar": "المادة 1.3.1 من النظام الداخلي للمنظمة الوطنية، ص. 18" }
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "onm-modalites-vote-q1",
+    "reglement": "onm",
+    "chapitreId": "onm-modalites-vote",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Une OLM peut-elle être représentée en Assemblée Générale par une autre OLM ?", "ar": "هل يمكن تمثيل منظمة محلية في الجمعية العامة من قبل منظمة أخرى؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Non, c'est interdit", "ar": "لا، هذا ممنوع" } },
+      { "id": "b", "texte": { "fr": "Oui, par simple procuration écrite", "ar": "نعم، بوكالة كتابية بسيطة" } },
+      { "id": "c", "texte": { "fr": "Oui, uniquement entre OLM de la même zone", "ar": "نعم، فقط بين منظمات المنطقة نفسها" } },
+      { "id": "d", "texte": { "fr": "Oui, si les deux Présidents concernés sont d'accord", "ar": "نعم، إذا اتفق الرئيسان المعنيان" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 9.1 : la représentation d'une OLM par une autre OLM est interdite.", "ar": "المادة 9.1: يُمنع تمثيل منظمة محلية من قبل منظمة أخرى." },
+    "reference": { "fr": "Article 9.1, RI ONM, p. 21", "ar": "المادة 9.1 من النظام الداخلي للمنظمة الوطنية، ص. 21" }
+  },
+  {
+    "id": "onm-modalites-vote-q2",
+    "reglement": "onm",
+    "chapitreId": "onm-modalites-vote",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Au plus tard quand le pouvoir d'un délégué d'OLM doit-il être déposé auprès du Secrétaire Général ?", "ar": "في أي أجل أقصى يجب تقديم وكالة ممثل المنظمة للكاتب العام؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Une semaine avant l'Assemblée Générale", "ar": "أسبوع قبل الجمعية العامة" } },
+      { "id": "b", "texte": { "fr": "Le jour de l'Assemblée Générale", "ar": "يوم الجمعية العامة" } },
+      { "id": "c", "texte": { "fr": "Le lendemain de l'Assemblée Générale", "ar": "غداة الجمعية العامة" } },
+      { "id": "d", "texte": { "fr": "Un mois avant l'Assemblée Générale", "ar": "شهر قبل الجمعية العامة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 9.2 : au plus tard le jour de l'Assemblée Générale.", "ar": "المادة 9.2: في أجل أقصاه يوم الجمعية العامة." },
+    "reference": { "fr": "Article 9.2, RI ONM, p. 21", "ar": "المادة 9.2 من النظام الداخلي للمنظمة الوطنية، ص. 21" }
+  },
+  {
+    "id": "onm-modalites-vote-q3",
+    "reglement": "onm",
+    "chapitreId": "onm-modalites-vote",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Comment se déroule le vote pour l'élection du Président National, du VPE Formation/Programme et du Trésorier National ?", "ar": "كيف يتم التصويت لانتخاب الرئيس الوطني ونائبه للتكوين والبرامج وأمين المال الوطني؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "À main levée", "ar": "برفع الأيدي" } },
+      { "id": "b", "texte": { "fr": "Par bulletins secrets, simultanément pour les trois postes", "ar": "بأوراق سرية، في آن واحد للمناصب الثلاثة" } },
+      { "id": "c", "texte": { "fr": "Par pancartes levées", "ar": "برفع اللوحات" } },
+      { "id": "d", "texte": { "fr": "Par vote électronique à distance", "ar": "بتصويت إلكتروني عن بُعد" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Articles 9.3 et 9.5.", "ar": "المادتان 9.3 و9.5." },
+    "reference": { "fr": "Articles 9.3 et 9.5, RI ONM, p. 21", "ar": "المادتان 9.3 و9.5 من النظام الداخلي للمنظمة الوطنية، ص. 21" }
+  },
+  {
+    "id": "onm-modalites-vote-q4",
+    "reglement": "onm",
+    "chapitreId": "onm-modalites-vote",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Comment se déroulent, par défaut, tous les autres votes en Assemblée Générale ?", "ar": "كيف تتم، بشكل تلقائي، باقي عمليات التصويت في الجمعية العامة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Toujours par bulletins secrets", "ar": "دائمًا بأوراق سرية" } },
+      { "id": "b", "texte": { "fr": "Par pancartes levées, sauf demande expresse de bulletins secrets", "ar": "برفع اللوحات، إلا إذا طُلب التصويت السري صريحًا" } },
+      { "id": "c", "texte": { "fr": "Toujours à main levée, sans aucune exception", "ar": "دائمًا برفع الأيدي، دون أي استثناء" } },
+      { "id": "d", "texte": { "fr": "Par vote électronique systématique", "ar": "بتصويت إلكتروني بشكل منتظم" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 9.4.", "ar": "المادة 9.4." },
+    "reference": { "fr": "Article 9.4, RI ONM, p. 21", "ar": "المادة 9.4 من النظام الداخلي للمنظمة الوطنية، ص. 21" }
+  },
+  {
+    "id": "onm-modalites-vote-q5",
+    "reglement": "onm",
+    "chapitreId": "onm-modalites-vote",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quelle condition, en plus d'être en règle avec les cotisations, permet à une OLM de jouir de tous ses droits en Assemblée Générale ?", "ar": "ما هو الشرط الإضافي، بجانب تسوية الاشتراكات، لتستفيد المنظمة من كامل حقوقها في الجمعية العامة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Avoir organisé une manifestation nationale", "ar": "أن تكون قد نظمت تظاهرة وطنية" } },
+      { "id": "b", "texte": { "fr": "Avoir participé à la 1ère assemblée nationale de l'année en cours", "ar": "أن تكون قد شاركت في الجمعية الوطنية الأولى للسنة الجارية" } },
+      { "id": "c", "texte": { "fr": "Avoir plus de 20 adhérents", "ar": "أن يكون لها أكثر من 20 عضوًا" } },
+      { "id": "d", "texte": { "fr": "Avoir un Conseiller Juridique en exercice", "ar": "أن يكون لها مستشار قانوني في مهامه" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 9.6.", "ar": "المادة 9.6." },
+    "reference": { "fr": "Article 9.6, RI ONM, p. 21-22", "ar": "المادة 9.6 من النظام الداخلي للمنظمة الوطنية، ص. 21-22" }
+  },
+  {
+    "id": "onm-modalites-vote-tl1",
+    "reglement": "onm",
+    "chapitreId": "onm-modalites-vote",
+    "type": "texte_libre",
+    "essentiel": true,
+    "question": { "fr": "Comment se déroule le vote pour l'élection du Président National, du VPE Formation et Programme, et du Trésorier National ?", "ar": "كيف يتم التصويت لانتخاب الرئيس الوطني ونائبه للتكوين والبرامج وأمين المال الوطني؟" },
+    "reponseModele": {
+      "fr": "Le vote se fait par bulletins secrets, avec un dépouillement secret assuré par un bureau de vote de 3 membres JCI, proposés par le Président National et approuvés par l'Assemblée Générale. Les trois postes sont élus simultanément.",
+      "ar": "يتم التصويت بأوراق سرية، ويتولى الفرز السري مكتب تصويت من 3 أعضاء من الغرفة الدولية، يقترحهم الرئيس الوطني وتوافق عليهم الجمعية العامة. تُنتخب المناصب الثلاثة في آن واحد."
+    },
+    "pointsCles": [
+      { "fr": ["vote par bulletins secrets"], "ar": ["تصويت بأوراق سرية"] },
+      { "fr": ["dépouillement par un bureau de 3 membres jci"], "ar": ["فرز من قبل مكتب من 3 أعضاء"] },
+      { "fr": ["proposés par le président national et approuvés par l'assemblée"], "ar": ["يقترحهم الرئيس وتوافق عليهم الجمعية"] },
+      { "fr": ["les trois postes élus simultanément"], "ar": ["المناصب الثلاثة تُنتخب في آن واحد"] }
+    ],
+    "reference": { "fr": "Articles 9.3 et 9.5, RI ONM, p. 21", "ar": "المادتان 9.3 و9.5 من النظام الداخلي للمنظمة الوطنية، ص. 21" }
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "onm-manifestations-q1",
+    "reglement": "onm",
+    "chapitreId": "onm-manifestations",
+    "type": "qcm",
+    "question": { "fr": "Qui décide qu'une manifestation a un caractère national ?", "ar": "من يقرر أن تظاهرة ما تكتسي صبغة وطنية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Chaque OLM individuellement", "ar": "كل منظمة بشكل فردي" } },
+      { "id": "b", "texte": { "fr": "L'Assemblée Générale des Présidents par vote, ou le Comité Exécutif", "ar": "الجمعية العامة للرؤساء بالتصويت، أو المكتب التنفيذي" } },
+      { "id": "c", "texte": { "fr": "Le Sénat Tunisien", "ar": "مجلس الشيوخ التونسي" } },
+      { "id": "d", "texte": { "fr": "Le Conseiller Juridique seul", "ar": "المستشار القانوني وحده" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 7.1.", "ar": "المادة 7.1." },
+    "reference": { "fr": "Article 7.1, RI ONM, p. 20", "ar": "المادة 7.1 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-manifestations-q2",
+    "reglement": "onm",
+    "chapitreId": "onm-manifestations",
+    "type": "qcm",
+    "question": { "fr": "Comment le choix de la ville hôte et de la date d'une manifestation nationale est-il déterminé ?", "ar": "كيف يتم تحديد المدينة المستضيفة وتاريخ التظاهرة الوطنية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Par tirage au sort entre les OLM", "ar": "بالقرعة بين المنظمات" } },
+      { "id": "b", "texte": { "fr": "Par vote en Assemblée Générale des Présidents", "ar": "بالتصويت في الجمعية العامة للرؤساء" } },
+      { "id": "c", "texte": { "fr": "Par décision unilatérale du Président National", "ar": "بقرار منفرد من الرئيس الوطني" } },
+      { "id": "d", "texte": { "fr": "Selon l'ancienneté de l'OLM candidate", "ar": "حسب أقدمية المنظمة المترشحة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 7.3.", "ar": "المادة 7.3." },
+    "reference": { "fr": "Article 7.3, RI ONM, p. 20", "ar": "المادة 7.3 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-manifestations-q3",
+    "reglement": "onm",
+    "chapitreId": "onm-manifestations",
+    "type": "qcm",
+    "question": { "fr": "Dans quel délai minimum avant la Convention Nationale une OLM doit-elle présenter sa candidature pour organiser une conférence des Présidents ?", "ar": "ما هو الأجل الأدنى قبل المؤتمر الوطني العام لتقديم ترشح منظمة لتنظيم مؤتمر الرؤساء؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "15 jours", "ar": "15 يومًا" } },
+      { "id": "b", "texte": { "fr": "20 jours", "ar": "20 يومًا" } },
+      { "id": "c", "texte": { "fr": "30 jours", "ar": "30 يومًا" } },
+      { "id": "d", "texte": { "fr": "45 jours", "ar": "45 يومًا" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 7.5 : au moins 30 jours avant la date de la Convention Nationale.", "ar": "المادة 7.5: 30 يومًا على الأقل قبل تاريخ المؤتمر الوطني العام." },
+    "reference": { "fr": "Article 7.5, RI ONM, p. 20", "ar": "المادة 7.5 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-manifestations-q4",
+    "reglement": "onm",
+    "chapitreId": "onm-manifestations",
+    "type": "qcm",
+    "question": { "fr": "Que doit accompagner la candidature d'une OLM à l'organisation d'une manifestation nationale ?", "ar": "بماذا يجب أن يكون مصحوبًا ترشح منظمة لتنظيم تظاهرة وطنية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Un simple courrier informel", "ar": "رسالة غير رسمية بسيطة" } },
+      { "id": "b", "texte": { "fr": "Un formulaire type et un cahier des charges signé", "ar": "استمارة نموذجية وكراس شروط موقّع" } },
+      { "id": "c", "texte": { "fr": "Uniquement un budget prévisionnel détaillé", "ar": "ميزانية تقديرية مفصلة فقط" } },
+      { "id": "d", "texte": { "fr": "L'accord préalable du Sénat Tunisien", "ar": "موافقة مسبقة من مجلس الشيوخ" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 7.5.", "ar": "المادة 7.5." },
+    "reference": { "fr": "Article 7.5, RI ONM, p. 20", "ar": "المادة 7.5 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-manifestations-tl1",
+    "reglement": "onm",
+    "chapitreId": "onm-manifestations",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles conditions une OLM doit-elle remplir pour candidater à l'organisation d'une conférence des Présidents ou de la Convention Nationale ?", "ar": "ما هي الشروط التي يجب أن تستوفيها منظمة للترشح لتنظيم مؤتمر الرؤساء أو المؤتمر الوطني العام؟" },
+    "reponseModele": {
+      "fr": "La candidature se fait par lettre recommandée avec accusé de réception adressée au Président National, au moins 30 jours avant la date de la Convention Nationale, accompagnée d'un formulaire type et d'un cahier des charges signé.",
+      "ar": "يُقدَّم الترشح برسالة مضمونة الوصول موجهة للرئيس الوطني، 30 يومًا على الأقل قبل تاريخ المؤتمر الوطني العام، مرفقة باستمارة نموذجية وكراس شروط موقّع."
+    },
+    "pointsCles": [
+      { "fr": ["lettre recommandée avec accusé de réception au président national"], "ar": ["رسالة مضمونة الوصول للرئيس الوطني"] },
+      { "fr": ["au moins 30 jours avant la convention nationale"], "ar": ["30 يومًا على الأقل قبل المؤتمر"] },
+      { "fr": ["formulaire type et cahier des charges signé"], "ar": ["استمارة نموذجية وكراس شروط موقع"] }
+    ],
+    "reference": { "fr": "Article 7.5, RI ONM, p. 20", "ar": "المادة 7.5 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  }
+]

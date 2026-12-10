@@ -1,0 +1,137 @@
+[
+  {
+    "id": "olm-intro",
+    "reglement": "olm",
+    "titre": { "fr": "Qu'est-ce que l'OLM", "ar": "ما هي المنظمة المحلية" },
+    "reference": { "fr": "Articles 1-2, Règlement intérieur de l'OLM, p. 27", "ar": "المادتان 1-2 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-adherent",
+    "reglement": "olm",
+    "titre": { "fr": "L'Adhérent", "ar": "العضو المنتسب" },
+    "reference": { "fr": "Article 3, Règlement intérieur de l'OLM, p. 27", "ar": "المادة 3 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-ag",
+    "reglement": "olm",
+    "titre": { "fr": "Assemblées Générales des Adhérents", "ar": "الجمعيات العامة للأعضاء" },
+    "reference": { "fr": "Article 4, Règlement intérieur de l'OLM, p. 27-28", "ar": "المادة 4 من النظام الداخلي للمنظمة المحلية، ص. 27-28" }
+  },
+  {
+    "id": "olm-comite",
+    "reglement": "olm",
+    "titre": { "fr": "Le Comité de l'OLM", "ar": "مكتب المنظمة المحلية" },
+    "reference": { "fr": "Article 5, Règlement intérieur de l'OLM, p. 28-29", "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 28-29" }
+  },
+  {
+    "id": "olm-eligibilite",
+    "reglement": "olm",
+    "titre": { "fr": "Conditions d'éligibilité", "ar": "شروط الترشح" },
+    "reference": { "fr": "Article 6, Règlement intérieur de l'OLM, p. 29-30", "ar": "المادة 6 من النظام الداخلي للمنظمة المحلية، ص. 29-30" }
+  },
+  {
+    "id": "olm-candidatures",
+    "reglement": "olm",
+    "titre": { "fr": "Candidatures aux postes élus", "ar": "الترشحات للمناصب الانتخابية" },
+    "reference": { "fr": "Article 7, Règlement intérieur de l'OLM, p. 30", "ar": "المادة 7 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-demission",
+    "reglement": "olm",
+    "titre": { "fr": "Démission, révocation et remplacement", "ar": "الاستقالة والعزل والتعويض" },
+    "reference": { "fr": "Article 8, Règlement intérieur de l'OLM, p. 30-31", "ar": "المادة 8 من النظام الداخلي للمنظمة المحلية، ص. 30-31" }
+  },
+  {
+    "id": "olm-annulation",
+    "reglement": "olm",
+    "titre": { "fr": "Annulation des élections et décisions", "ar": "إلغاء الانتخابات والقرارات" },
+    "reference": { "fr": "Article 9, Règlement intérieur de l'OLM, p. 31", "ar": "المادة 9 من النظام الداخلي للمنظمة المحلية، ص. 31" }
+  },
+  {
+    "id": "olm-procedure-ag",
+    "reglement": "olm",
+    "titre": { "fr": "Procédure en Assemblée Générale", "ar": "إجراءات الجمعية العامة" },
+    "reference": { "fr": "Article 10, Règlement intérieur de l'OLM, p. 31-32", "ar": "المادة 10 من النظام الداخلي للمنظمة المحلية، ص. 31-32" }
+  },
+  {
+    "id": "olm-divers",
+    "reglement": "olm",
+    "titre": { "fr": "Divers", "ar": "أحكام متفرقة" },
+    "reference": { "fr": "Article 11, Règlement intérieur de l'OLM, p. 32", "ar": "المادة 11 من النظام الداخلي للمنظمة المحلية، ص. 32" }
+  },
+  {
+    "id": "onm-olm-admission",
+    "reglement": "onm",
+    "titre": { "fr": "L'OLM : parrainage, admission, activité, radiation", "ar": "المنظمة المحلية: الرعاية، القبول، النشاط، الحل" },
+    "reference": { "fr": "Article 1, Règlement intérieur de l'ONM, p. 17-18", "ar": "المادة 1 من النظام الداخلي للمنظمة الوطنية، ص. 17-18" },
+    "essentiel": true
+  },
+  {
+    "id": "onm-cotisation-finances",
+    "reglement": "onm",
+    "titre": { "fr": "Cotisation - Finances", "ar": "الاشتراكات والمالية" },
+    "reference": { "fr": "Article 2, Règlement intérieur de l'ONM, p. 18", "ar": "المادة 2 من النظام الداخلي للمنظمة الوطنية، ص. 18" },
+    "essentiel": true
+  },
+  {
+    "id": "onm-commissaires",
+    "reglement": "onm",
+    "titre": { "fr": "Commissaires aux comptes", "ar": "مراقبو الحسابات" },
+    "reference": { "fr": "Article 3, Règlement intérieur de l'ONM, p. 19", "ar": "المادة 3 من النظام الداخلي للمنظمة الوطنية، ص. 19" }
+  },
+  {
+    "id": "onm-comite-executif",
+    "reglement": "onm",
+    "titre": { "fr": "Le Comité Exécutif : candidatures nationales", "ar": "المكتب التنفيذي: الترشحات الوطنية" },
+    "reference": { "fr": "Article 4, Règlement intérieur de l'ONM, p. 19-20", "ar": "المادة 4 من النظام الداخلي للمنظمة الوطنية، ص. 19-20" }
+  },
+  {
+    "id": "onm-delegation-president",
+    "reglement": "onm",
+    "titre": { "fr": "Délégation du Président", "ar": "تفويض الرئيس" },
+    "reference": { "fr": "Article 5, Règlement intérieur de l'ONM, p. 20", "ar": "المادة 5 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-past-president",
+    "reglement": "onm",
+    "titre": { "fr": "Le Past Président Immédiat", "ar": "الرئيس السابق المباشر" },
+    "reference": { "fr": "Article 6, Règlement intérieur de l'ONM, p. 20", "ar": "المادة 6 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-manifestations",
+    "reglement": "onm",
+    "titre": { "fr": "Manifestations nationales", "ar": "التظاهرات الوطنية" },
+    "reference": { "fr": "Article 7, Règlement intérieur de l'ONM, p. 20", "ar": "المادة 7 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-reunions-nationales",
+    "reglement": "onm",
+    "titre": { "fr": "Les réunions nationales", "ar": "الاجتماعات الوطنية" },
+    "reference": { "fr": "Article 8, Règlement intérieur de l'ONM, p. 20-21", "ar": "المادة 8 من النظام الداخلي للمنظمة الوطنية، ص. 20-21" },
+    "essentiel": true
+  },
+  {
+    "id": "onm-modalites-vote",
+    "reglement": "onm",
+    "titre": { "fr": "Modalités de vote en Assemblée Générale", "ar": "طرق التصويت في الجمعية العامة" },
+    "reference": { "fr": "Article 9, Règlement intérieur de l'ONM, p. 21-22", "ar": "المادة 9 من النظام الداخلي للمنظمة الوطنية، ص. 21-22" },
+    "essentiel": true
+  },
+  {
+    "id": "onm-procedure-ag",
+    "reglement": "onm",
+    "titre": { "fr": "Procédure de travail en Assemblée Générale", "ar": "إجراءات العمل في الجمعية العامة" },
+    "reference": { "fr": "Article 10, Règlement intérieur de l'ONM, p. 22-23", "ar": "المادة 10 من النظام الداخلي للمنظمة الوطنية، ص. 22-23" }
+  },
+  {
+    "id": "onm-zones",
+    "reglement": "onm",
+    "titre": { "fr": "Les Zones", "ar": "المناطق" },
+    "reference": { "fr": "Article 11, Règlement intérieur de l'ONM, p. 23-26", "ar": "المادة 11 من النظام الداخلي للمنظمة الوطنية، ص. 23-26" },
+    "essentiel": true,
+    "noteInfo": {
+      "fr": "À noter (non évalué dans le test) : le règlement contient une incohérence connue sur les conditions d'éligibilité au poste de Vice-Président Exécutif de zone. L'article 4.5.2 exige un mandat entier de président d'OLM OU un mandat au sein de la zone, alors que l'article 11.3.1.2 exige deux mandats électifs dont un mandat entier de président d'OLM. Aucune question de ce chapitre ne porte sur ce point précis — voir A_VERIFIER.md.",
+      "ar": "للإشارة (غير مُقيَّم في الاختبار): يحتوي النظام الداخلي على تعارض معروف بخصوص شروط الترشح لمنصب نائب الرئيس التنفيذي للمنطقة. تتطلب المادة 4.5.2 ولاية كاملة كرئيس منظمة محلية أو ولاية داخل المنطقة، بينما تتطلب المادة 11.3.1.2 ولايتين انتخابيتين من ضمنها ولاية كاملة كرئيس منظمة محلية. لا يتناول أي سؤال في هذا الفصل هذه النقطة بالتحديد."
+    }
+  }
+]

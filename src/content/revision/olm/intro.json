@@ -1,0 +1,181 @@
+[
+  {
+    "id": "olm-intro-q1",
+    "reglement": "olm",
+    "chapitreId": "olm-intro",
+    "type": "qcm",
+    "question": { "fr": "L'OLM (Organisation Locale Membre) est membre adhérent de quelle structure ?", "ar": "المنظمة المحلية عضو منتسب لدى أي هيكل؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "La Jeune Chambre Internationale (JCI)", "ar": "الغرفة الشبابية الدولية (JCI)" } },
+      { "id": "b", "texte": { "fr": "La Jeune Chambre Economique de Tunisie (JCET)", "ar": "الغرفة الاقتصادية للشبان بتونس (JCET)" } },
+      { "id": "c", "texte": { "fr": "Le Réseau National d'Affaires (TBN)", "ar": "الشبكة الوطنية للأعمال (TBN)" } },
+      { "id": "d", "texte": { "fr": "Le Comité de Planification Stratégique (CPSAI)", "ar": "لجنة التخطيط الاستراتيجي (CPSAI)" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 1.1 : l'OLM est membre adhérent de la JCET, elle-même membre de la JCI.", "ar": "المادة 1.1: المنظمة المحلية عضو منتسب لدى الغرفة، وهذه الأخيرة عضو في الغرفة الدولية." },
+    "reference": { "fr": "Article 1.1, RI OLM, p. 27", "ar": "المادة 1.1 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-intro-q2",
+    "reglement": "olm",
+    "chapitreId": "olm-intro",
+    "type": "qcm",
+    "question": { "fr": "Quel est le lien exact entre l'OLM et la JCI ?", "ar": "ما هي العلاقة الدقيقة بين المنظمة المحلية والغرفة الدولية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "L'OLM est membre direct de la JCI", "ar": "المنظمة المحلية عضو مباشر في الغرفة الدولية" } },
+      { "id": "b", "texte": { "fr": "L'OLM est membre de la JCET, elle-même membre de la JCI", "ar": "المنظمة المحلية عضو في الغرفة، وهذه الأخيرة عضو في الغرفة الدولية" } },
+      { "id": "c", "texte": { "fr": "L'OLM n'a aucun lien avec la JCI", "ar": "لا توجد أي علاقة بين المنظمة المحلية والغرفة الدولية" } },
+      { "id": "d", "texte": { "fr": "L'OLM est membre du Sénat Tunisien, lui-même membre de la JCI", "ar": "المنظمة المحلية عضو في مجلس الشيوخ، وهذا الأخير عضو في الغرفة الدولية" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 1.1 : l'adhésion à la JCI se fait par l'intermédiaire de la JCET.", "ar": "المادة 1.1: الانتساب للغرفة الدولية يتم عبر الغرفة الوطنية." },
+    "reference": { "fr": "Article 1.1, RI OLM, p. 27", "ar": "المادة 1.1 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-intro-q3",
+    "reglement": "olm",
+    "chapitreId": "olm-intro",
+    "type": "qcm",
+    "question": { "fr": "Parmi les textes suivants, lequel régit directement l'OLM selon l'article 2.1 ?", "ar": "من بين النصوص التالية، أيها ينظم المنظمة المحلية مباشرة حسب المادة 2.1؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le règlement intérieur du Sénat Tunisien", "ar": "النظام الداخلي لمجلس الشيوخ التونسي" } },
+      { "id": "b", "texte": { "fr": "La législation tunisienne en vigueur", "ar": "التشريع التونسي الساري المفعول" } },
+      { "id": "c", "texte": { "fr": "Le règlement intérieur du CNA", "ar": "النظام الداخلي للجنة الوطنية للتحكيم" } },
+      { "id": "d", "texte": { "fr": "Le règlement intérieur du TBN", "ar": "النظام الداخلي للشبكة الوطنية للأعمال" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 2.1 : statuts/RI de la JCET, constitution/RI de la JCI, le présent RI, et la législation tunisienne en vigueur.", "ar": "المادة 2.1: أنظمة الغرفة، دستور ونظام الغرفة الدولية، هذا النظام الداخلي، والتشريع التونسي الساري." },
+    "reference": { "fr": "Article 2.1, RI OLM, p. 27", "ar": "المادة 2.1 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-intro-q4",
+    "reglement": "olm",
+    "chapitreId": "olm-intro",
+    "type": "qcm",
+    "question": { "fr": "À quelle fréquence l'OLM doit-elle communiquer ses rapports financiers et moraux au Bureau National ?", "ar": "بأي وتيرة يجب على المنظمة المحلية إرسال تقاريرها المالية والأخلاقية إلى المكتب الوطني؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Chaque trimestre", "ar": "كل ثلاثة أشهر" } },
+      { "id": "b", "texte": { "fr": "Chaque 6 mois", "ar": "كل 6 أشهر" } },
+      { "id": "c", "texte": { "fr": "Chaque année", "ar": "كل سنة" } },
+      { "id": "d", "texte": { "fr": "Chaque mois", "ar": "كل شهر" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 2.2 : communication des rapports financiers et moraux chaque 6 mois.", "ar": "المادة 2.2: إرسال التقارير المالية والأخلاقية كل 6 أشهر." },
+    "reference": { "fr": "Article 2.2, RI OLM, p. 27", "ar": "المادة 2.2 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-intro-q5",
+    "reglement": "olm",
+    "chapitreId": "olm-intro",
+    "type": "qcm",
+    "question": { "fr": "Quel texte juridique tunisien est explicitement cité dans le RI de l'OLM pour les questions de financement ?", "ar": "ما هو النص القانوني التونسي المذكور صريحًا في النظام الداخلي للمنظمة المحلية بخصوص مسائل التمويل؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le code des sociétés commerciales", "ar": "مجلة الشركات التجارية" } },
+      { "id": "b", "texte": { "fr": "Le décret-loi n° 2011-88 du 24 septembre 2011", "ar": "المرسوم عدد 2011-88 المؤرخ في 24 سبتمبر 2011" } },
+      { "id": "c", "texte": { "fr": "La loi de finances de l'année en cours", "ar": "قانون المالية للسنة الجارية" } },
+      { "id": "d", "texte": { "fr": "Le code du travail tunisien", "ar": "مجلة الشغل التونسية" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 2.2 : décret-loi n° 2011-88 du 24 septembre 2011, portant organisation des associations.", "ar": "المادة 2.2: المرسوم عدد 2011-88 المؤرخ في 24 سبتمبر 2011 المتعلق بتنظيم الجمعيات." },
+    "reference": { "fr": "Article 2.2, RI OLM, p. 27", "ar": "المادة 2.2 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-intro-q6",
+    "reglement": "olm",
+    "chapitreId": "olm-intro",
+    "type": "qcm",
+    "question": { "fr": "Quel chapitre de ce décret-loi concerne les dispositions financières des associations ?", "ar": "أي باب من هذا المرسوم يتعلق بالأحكام المالية للجمعيات؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Chapitre III", "ar": "الباب الثالث" } },
+      { "id": "b", "texte": { "fr": "Chapitre IV", "ar": "الباب الرابع" } },
+      { "id": "c", "texte": { "fr": "Chapitre VI", "ar": "الباب السادس" } },
+      { "id": "d", "texte": { "fr": "Chapitre VIII", "ar": "الباب الثامن" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 2.2 : chapitre VI « dispositions financières » du décret-loi n° 2011-88.", "ar": "المادة 2.2: الباب السادس «الأحكام المالية» من المرسوم عدد 2011-88." },
+    "reference": { "fr": "Article 2.2, RI OLM, p. 27", "ar": "المادة 2.2 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-intro-q7",
+    "reglement": "olm",
+    "chapitreId": "olm-intro",
+    "type": "qcm",
+    "question": { "fr": "En cas de renouvellement du Comité, quelle information bancaire supplémentaire l'OLM doit-elle communiquer ?", "ar": "في حالة تجديد المكتب، ما هي المعلومة البنكية الإضافية التي يجب على المنظمة المحلية إرسالها؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le solde exact du compte", "ar": "الرصيد الدقيق للحساب" } },
+      { "id": "b", "texte": { "fr": "Le numéro du compte bancaire et/ou postal", "ar": "رقم الحساب البنكي و/أو البريدي" } },
+      { "id": "c", "texte": { "fr": "La liste complète des signataires autorisés", "ar": "القائمة الكاملة للموقعين المعتمدين" } },
+      { "id": "d", "texte": { "fr": "Le nom de l'agence bancaire concernée", "ar": "اسم الوكالة البنكية المعنية" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 2.2 : le numéro du compte bancaire et/ou postal en cas de renouvellement.", "ar": "المادة 2.2: رقم الحساب البنكي و/أو البريدي في حالة التجديد." },
+    "reference": { "fr": "Article 2.2, RI OLM, p. 27", "ar": "المادة 2.2 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-intro-q8",
+    "reglement": "olm",
+    "chapitreId": "olm-intro",
+    "type": "qcm",
+    "question": { "fr": "Outre la législation tunisienne et les textes de la JCET, quel autre texte international régit l'OLM ?", "ar": "بالإضافة إلى التشريع التونسي ونصوص الغرفة الوطنية، أي نص دولي آخر ينظم المنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "La charte des Nations Unies", "ar": "ميثاق الأمم المتحدة" } },
+      { "id": "b", "texte": { "fr": "La constitution et le règlement intérieur de la JCI", "ar": "دستور ونظام الغرفة الشبابية الدولية" } },
+      { "id": "c", "texte": { "fr": "Le traité de l'Union du Maghreb Arabe", "ar": "معاهدة اتحاد المغرب العربي" } },
+      { "id": "d", "texte": { "fr": "La convention de l'Organisation Internationale du Travail", "ar": "اتفاقية منظمة العمل الدولية" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 2.1 : la constitution et le règlement intérieur de la JCI font partie des textes qui régissent l'OLM.", "ar": "المادة 2.1: دستور ونظام الغرفة الدولية من ضمن النصوص التي تنظم المنظمة المحلية." },
+    "reference": { "fr": "Article 2.1, RI OLM, p. 27", "ar": "المادة 2.1 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-intro-tl1",
+    "reglement": "olm",
+    "chapitreId": "olm-intro",
+    "type": "texte_libre",
+    "question": { "fr": "Par quels textes l'OLM est-elle régie, selon l'article 2.1 ?", "ar": "بأي نصوص تُنظَّم المنظمة المحلية، حسب المادة 2.1؟" },
+    "reponseModele": {
+      "fr": "L'OLM est régie par les statuts et le règlement intérieur de la JCET, la constitution et le règlement intérieur de la JCI, le présent règlement intérieur de l'OLM, et la législation tunisienne en vigueur.",
+      "ar": "تُنظَّم المنظمة المحلية بأنظمة الغرفة الوطنية، ودستور ونظام الغرفة الدولية، وهذا النظام الداخلي للمنظمة المحلية، والتشريع التونسي الساري المفعول."
+    },
+    "pointsCles": [
+      { "fr": ["statuts et règlement intérieur de la jcet"], "ar": ["أنظمة الغرفة الوطنية"] },
+      { "fr": ["constitution et règlement intérieur de la jci"], "ar": ["دستور ونظام الغرفة الدولية"] },
+      { "fr": ["le présent règlement intérieur", "règlement intérieur de l'olm"], "ar": ["هذا النظام الداخلي", "النظام الداخلي للمنظمة المحلية"] },
+      { "fr": ["législation tunisienne en vigueur"], "ar": ["التشريع التونسي الساري المفعول"] }
+    ],
+    "reference": { "fr": "Article 2.1, RI OLM, p. 27", "ar": "المادة 2.1 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-intro-tl2",
+    "reglement": "olm",
+    "chapitreId": "olm-intro",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles sont les obligations périodiques de l'OLM envers le Bureau National, selon l'article 2.2 ?", "ar": "ما هي الالتزامات الدورية للمنظمة المحلية تجاه المكتب الوطني، حسب المادة 2.2؟" },
+    "reponseModele": {
+      "fr": "L'OLM doit communiquer ses rapports financiers et moraux chaque 6 mois, ainsi qu'un extrait bancaire et/ou postal chaque 6 mois, et le numéro de son compte en cas de renouvellement.",
+      "ar": "يجب على المنظمة المحلية إرسال تقاريرها المالية والأخلاقية كل 6 أشهر، وكذلك مستخرج بنكي و/أو بريدي كل 6 أشهر، ورقم حسابها في حالة التجديد."
+    },
+    "pointsCles": [
+      { "fr": ["rapports financiers et moraux chaque 6 mois"], "ar": ["التقارير المالية والأخلاقية كل 6 أشهر"] },
+      { "fr": ["extrait bancaire et/ou postal chaque 6 mois"], "ar": ["مستخرج بنكي أو بريدي كل 6 أشهر"] },
+      { "fr": ["numéro du compte en cas de renouvellement"], "ar": ["رقم الحساب في حالة التجديد"] }
+    ],
+    "reference": { "fr": "Article 2.2, RI OLM, p. 27", "ar": "المادة 2.2 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-intro-tl3",
+    "reglement": "olm",
+    "chapitreId": "olm-intro",
+    "type": "texte_libre",
+    "question": { "fr": "Quel est le lien hiérarchique entre l'OLM, la JCET et la JCI ?", "ar": "ما هي العلاقة الهرمية بين المنظمة المحلية والغرفة الوطنية والغرفة الدولية؟" },
+    "reponseModele": {
+      "fr": "L'OLM est membre adhérent de la JCET, et la JCET est elle-même membre de la JCI.",
+      "ar": "المنظمة المحلية عضو منتسب لدى الغرفة الوطنية، والغرفة الوطنية بدورها عضو في الغرفة الدولية."
+    },
+    "pointsCles": [
+      { "fr": ["l'olm est membre de la jcet"], "ar": ["المنظمة المحلية عضو في الغرفة الوطنية"] },
+      { "fr": ["la jcet est membre de la jci"], "ar": ["الغرفة الوطنية عضو في الغرفة الدولية"] }
+    ],
+    "reference": { "fr": "Article 1.1, RI OLM, p. 27", "ar": "المادة 1.1 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  }
+]

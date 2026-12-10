@@ -1,0 +1,67 @@
+[
+  {
+    "id": "onm-past-president-q1",
+    "reglement": "onm",
+    "chapitreId": "onm-past-president",
+    "type": "qcm",
+    "question": { "fr": "Quel est le statut du Président sortant au sein du Comité Exécutif ?", "ar": "ما هي صفة الرئيس المنتهية ولايته داخل المكتب التنفيذي؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Il n'en fait plus partie", "ar": "لا يعد جزءًا منه" } },
+      { "id": "b", "texte": { "fr": "Membre de droit", "ar": "عضو بحكم القانون" } },
+      { "id": "c", "texte": { "fr": "Membre consultatif sans droit de vote", "ar": "عضو استشاري دون حق التصويت" } },
+      { "id": "d", "texte": { "fr": "Président honoraire externe au Comité", "ar": "رئيس فخري خارج المكتب" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 6 : le Président sortant est membre de droit du Comité Exécutif.", "ar": "المادة 6: الرئيس المنتهية ولايته عضو بحكم القانون في المكتب التنفيذي." },
+    "reference": { "fr": "Article 6, RI ONM, p. 20", "ar": "المادة 6 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-past-president-q2",
+    "reglement": "onm",
+    "chapitreId": "onm-past-president",
+    "type": "qcm",
+    "question": { "fr": "Quand le Président sortant installe-t-il les nouveaux élus dans leurs fonctions ?", "ar": "متى يُنصّب الرئيس المنتهية ولايته المنتخبين الجدد في مهامهم؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Un mois avant la Convention Nationale", "ar": "شهر قبل المؤتمر الوطني العام" } },
+      { "id": "b", "texte": { "fr": "Juste après la Convention Nationale", "ar": "مباشرة بعد المؤتمر الوطني العام" } },
+      { "id": "c", "texte": { "fr": "Lors de la 1ère Conférence des Présidents", "ar": "خلال المؤتمر الوطني الأول للرؤساء" } },
+      { "id": "d", "texte": { "fr": "Le 1er janvier, sans cérémonie", "ar": "في 1 جانفي، دون احتفال" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 6 : il installe les nouveaux élus juste après la Convention Nationale.", "ar": "المادة 6: يُنصّب المنتخبين الجدد مباشرة بعد المؤتمر الوطني العام." },
+    "reference": { "fr": "Article 6, RI ONM, p. 20", "ar": "المادة 6 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-past-president-q3",
+    "reglement": "onm",
+    "chapitreId": "onm-past-president",
+    "type": "qcm",
+    "question": { "fr": "Qui rédige le procès-verbal de la passation de pouvoirs au niveau national ?", "ar": "من يحرر محضر تسليم المهام على المستوى الوطني؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Président sortant lui-même", "ar": "الرئيس المنتهية ولايته نفسه" } },
+      { "id": "b", "texte": { "fr": "Le Secrétaire Général", "ar": "الكاتب العام" } },
+      { "id": "c", "texte": { "fr": "Le Conseiller Juridique", "ar": "المستشار القانوني" } },
+      { "id": "d", "texte": { "fr": "Le Trésorier National", "ar": "أمين المال الوطني" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 6 : un procès-verbal est rédigé par le Secrétaire Général et signé par tous les membres présents.", "ar": "المادة 6: يحرر الكاتب العام محضرًا يوقعه جميع الأعضاء الحاضرين." },
+    "reference": { "fr": "Article 6, RI ONM, p. 20", "ar": "المادة 6 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-past-president-tl1",
+    "reglement": "onm",
+    "chapitreId": "onm-past-president",
+    "type": "texte_libre",
+    "question": { "fr": "Comment se déroule la passation de pouvoirs entre l'ancien et le nouveau Comité Exécutif ?", "ar": "كيف يتم تسليم المهام بين المكتب التنفيذي القديم والجديد؟" },
+    "reponseModele": {
+      "fr": "La passation se fait en présence des membres de l'ancien et du nouveau Comité Exécutif. Un procès-verbal est rédigé par le Secrétaire Général et signé par tous les membres présents.",
+      "ar": "يتم التسليم بحضور أعضاء المكتب القديم والجديد. يحرر الكاتب العام محضرًا يوقعه جميع الأعضاء الحاضرين."
+    },
+    "pointsCles": [
+      { "fr": ["en présence des membres de l'ancien et du nouveau comité"], "ar": ["بحضور أعضاء المكتب القديم والجديد"] },
+      { "fr": ["procès-verbal rédigé par le secrétaire général"], "ar": ["محضر يحرره الكاتب العام"] },
+      { "fr": ["signé par tous les membres présents"], "ar": ["يوقعه جميع الأعضاء الحاضرين"] }
+    ],
+    "reference": { "fr": "Article 6, RI ONM, p. 20", "ar": "المادة 6 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  }
+]

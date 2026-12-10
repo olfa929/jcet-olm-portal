@@ -1,0 +1,300 @@
+[
+  {
+    "id": "onm-zones-q1",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "En combien de zones les OLM de la JCET sont-elles réparties ?", "ar": "إلى كم منطقة تُقسّم المنظمات المحلية التابعة للغرفة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "3", "ar": "3" } },
+      { "id": "b", "texte": { "fr": "4", "ar": "4" } },
+      { "id": "c", "texte": { "fr": "5", "ar": "5" } },
+      { "id": "d", "texte": { "fr": "6", "ar": "6" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 11.1 : 5 zones (A, B, C, D, E).", "ar": "المادة 11.1: 5 مناطق (أ، ب، ج، د، هـ)." },
+    "reference": { "fr": "Article 11.1, RI ONM, p. 23", "ar": "المادة 11.1 من النظام الداخلي للمنظمة الوطنية، ص. 23" }
+  },
+  {
+    "id": "onm-zones-q2",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quel est le nombre minimum de Vice-Présidents élus au sein d'une zone ?", "ar": "ما هو العدد الأدنى لنواب الرئيس المنتخبين داخل المنطقة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Deux", "ar": "عضوان" } },
+      { "id": "b", "texte": { "fr": "Trois", "ar": "ثلاثة" } },
+      { "id": "c", "texte": { "fr": "Cinq", "ar": "خمسة" } },
+      { "id": "d", "texte": { "fr": "Neuf", "ar": "تسعة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 11.2.1 : trois Vice-Présidents au moins.", "ar": "المادة 11.2.1: ثلاثة نواب رئيس على الأقل." },
+    "reference": { "fr": "Article 11.2.1, RI ONM, p. 24", "ar": "المادة 11.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 24" }
+  },
+  {
+    "id": "onm-zones-q3",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quel est le nombre maximum de Vice-Présidents qu'une zone peut compter ?", "ar": "ما هو العدد الأقصى لنواب الرئيس الذين يمكن أن تضمهم منطقة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Cinq", "ar": "خمسة" } },
+      { "id": "b", "texte": { "fr": "Sept", "ar": "سبعة" } },
+      { "id": "c", "texte": { "fr": "Neuf", "ar": "تسعة" } },
+      { "id": "d", "texte": { "fr": "Illimité", "ar": "غير محدود" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 11.2.1 : le nombre de Vices Présidents ne peut en aucun cas dépasser neuf (9).", "ar": "المادة 11.2.1: لا يمكن أن يتجاوز عدد نواب الرئيس تسعة (9) بأي حال." },
+    "reference": { "fr": "Article 11.2.1, RI ONM, p. 24", "ar": "المادة 11.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 24" }
+  },
+  {
+    "id": "onm-zones-q4",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quelles sont les 3 assemblées générales ordinaires que chaque zone doit tenir annuellement ?", "ar": "ما هي الجمعيات العامة العادية الثلاث التي يجب أن تعقدها كل منطقة سنويًا؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Printemps, été, automne", "ar": "الربيع، الصيف، الخريف" } },
+      { "id": "b", "texte": { "fr": "Printemps, automne, hiver", "ar": "الربيع، الخريف، الشتاء" } },
+      { "id": "c", "texte": { "fr": "Automne, hiver, convention", "ar": "الخريف، الشتاء، المؤتمر" } },
+      { "id": "d", "texte": { "fr": "Hiver, printemps, convention", "ar": "الشتاء، الربيع، المؤتمر" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 11.5 : Assises de printemps, d'automne et d'hiver.", "ar": "المادة 11.5: ملتقيات الربيع والخريف والشتاء." },
+    "reference": { "fr": "Article 11.5, RI ONM, p. 24-25", "ar": "المادة 11.5 من النظام الداخلي للمنظمة الوطنية، ص. 24-25" }
+  },
+  {
+    "id": "onm-zones-q5",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Qui désigne le trésorier zonal, et qui doit approuver cette désignation ?", "ar": "من يعيّن أمين مال المنطقة، ومن يجب أن يوافق على هذا التعيين؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Il est élu directement par les OLM de la zone", "ar": "يُنتخب مباشرة من قبل منظمات المنطقة" } },
+      { "id": "b", "texte": { "fr": "Il est nommé par le VPE de la zone et approuvé par l'assemblée générale des assises d'automne", "ar": "يُعيَّن من قبل نائب الرئيس التنفيذي للمنطقة وتوافق عليه الجمعية العامة لملتقى الخريف" } },
+      { "id": "c", "texte": { "fr": "Il est nommé par le Trésorier National seul", "ar": "يُعيَّن من قبل أمين المال الوطني وحده" } },
+      { "id": "d", "texte": { "fr": "Il est désigné par le Comité Exécutif de la JCET", "ar": "يُعيَّن من قبل المكتب التنفيذي للغرفة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 11.2.1.", "ar": "المادة 11.2.1." },
+    "reference": { "fr": "Article 11.2.1, RI ONM, p. 24", "ar": "المادة 11.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 24" }
+  },
+  {
+    "id": "onm-zones-q6",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quelle condition est exigée du trésorier zonal, en plus d'être inscrit à une OLM de la zone ?", "ar": "ما هو الشرط المطلوب في أمين مال المنطقة، بالإضافة إلى انتسابه لمنظمة بالمنطقة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Avoir occupé au moins le poste de président d'OLM", "ar": "أن يكون قد شغل منصب رئيس منظمة محلية على الأقل" } },
+      { "id": "b", "texte": { "fr": "Avoir été formateur certifié par la JCI", "ar": "أن يكون مكوّنًا معتمدًا من الغرفة الدولية" } },
+      { "id": "c", "texte": { "fr": "Avoir été sénateur de la JCET", "ar": "أن يكون عضوًا بمجلس الشيوخ" } },
+      { "id": "d", "texte": { "fr": "Être titulaire d'un diplôme de comptabilité", "ar": "أن يكون حاملاً لشهادة في المحاسبة" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 11.2.1 : il doit avoir occupé, au moins, le poste de président d'OLM.", "ar": "المادة 11.2.1: يجب أن يكون قد شغل منصب رئيس منظمة محلية على الأقل." },
+    "reference": { "fr": "Article 11.2.1, RI ONM, p. 24", "ar": "المادة 11.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 24" }
+  },
+  {
+    "id": "onm-zones-q7",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Qui peut présenter la candidature d'un adhérent au poste de Vice-Président de zone ?", "ar": "من يمكنه تقديم ترشح عضو لمنصب نائب رئيس المنطقة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "N'importe quelle OLM de la zone", "ar": "أي منظمة في المنطقة" } },
+      { "id": "b", "texte": { "fr": "Uniquement l'OLM où le candidat est affilié", "ar": "المنظمة التي ينتسب إليها المترشح فقط" } },
+      { "id": "c", "texte": { "fr": "Le comité de zone sortant", "ar": "لجنة المنطقة المنتهية ولايتها" } },
+      { "id": "d", "texte": { "fr": "Le Bureau National de la JCET", "ar": "المكتب الوطني للغرفة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 11.2.2.1.", "ar": "المادة 11.2.2.1." },
+    "reference": { "fr": "Article 11.2.2.1, RI ONM, p. 24", "ar": "المادة 11.2.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 24" }
+  },
+  {
+    "id": "onm-zones-q8",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quelle condition minimale est exigée du candidat au poste de VP Formation et Programme de zone ?", "ar": "ما هو الشرط الأدنى المطلوب في المترشح لمنصب نائب الرئيس للتكوين والبرامج بالمنطقة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Avoir été formateur certifié par la JCI depuis 3 ans", "ar": "أن يكون مكوّنًا معتمدًا من الغرفة الدولية منذ 3 سنوات" } },
+      { "id": "b", "texte": { "fr": "Avoir accompli au moins un mandat électif au sein d'une OLM", "ar": "أن يكون قد أتم ولاية انتخابية واحدة على الأقل داخل منظمة محلية" } },
+      { "id": "c", "texte": { "fr": "Avoir participé à un Congrès Mondial de la JCI", "ar": "أن يكون قد شارك في مؤتمر عالمي للغرفة الدولية" } },
+      { "id": "d", "texte": { "fr": "Avoir été trésorier d'une OLM", "ar": "أن يكون قد شغل منصب أمين مال منظمة محلية" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 11.2.2.2.", "ar": "المادة 11.2.2.2." },
+    "reference": { "fr": "Article 11.2.2.2, RI ONM, p. 24", "ar": "المادة 11.2.2.2 من النظام الداخلي للمنظمة الوطنية، ص. 24" }
+  },
+  {
+    "id": "onm-zones-q9",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "question": { "fr": "Qui préside le CRF (Cercle Régional de Formation) de la zone ?", "ar": "من يرأس الدائرة الجهوية للتكوين بالمنطقة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Vice-Président Exécutif de la zone", "ar": "نائب الرئيس التنفيذي للمنطقة" } },
+      { "id": "b", "texte": { "fr": "Le Vice-Président national chargé de la Formation et Programme de la zone", "ar": "نائب الرئيس الوطني المكلف بالتكوين والبرامج للمنطقة" } },
+      { "id": "c", "texte": { "fr": "Le Directeur de l'INF", "ar": "مدير المعهد الوطني للتكوين" } },
+      { "id": "d", "texte": { "fr": "Un président de zone élu par les OLM", "ar": "رئيس منطقة منتخب من المنظمات" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 11.4.", "ar": "المادة 11.4." },
+    "reference": { "fr": "Article 11.4, RI ONM, p. 24", "ar": "المادة 11.4 من النظام الداخلي للمنظمة الوطنية، ص. 24" }
+  },
+  {
+    "id": "onm-zones-q10",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "question": { "fr": "Combien de cercles régionaux de formation le CRF élargi doit-il tenir par an ?", "ar": "كم عدد اللقاءات الجهوية للتكوين التي يجب أن تعقدها الدائرة الجهوية الموسعة في السنة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Un seul", "ar": "واحد فقط" } },
+      { "id": "b", "texte": { "fr": "Deux", "ar": "اثنان" } },
+      { "id": "c", "texte": { "fr": "Trois", "ar": "ثلاثة" } },
+      { "id": "d", "texte": { "fr": "Quatre", "ar": "أربعة" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 11.4 : le CRF élargi tiendra trois cercles régionaux de la formation par an.", "ar": "المادة 11.4: تعقد الدائرة الجهوية الموسعة ثلاثة لقاءات جهوية للتكوين في السنة." },
+    "reference": { "fr": "Article 11.4, RI ONM, p. 24", "ar": "المادة 11.4 من النظام الداخلي للمنظمة الوطنية، ص. 24" }
+  },
+  {
+    "id": "onm-zones-q11",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quels postes sont élus lors des assises d'automne de la zone ?", "ar": "ما هي المناصب التي تُنتخب خلال ملتقى الخريف للمنطقة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Vice-Président Exécutif, les Vice-Présidents, et le VP Formation et Programme", "ar": "نائب الرئيس التنفيذي ونواب الرئيس ونائب الرئيس للتكوين والبرامج" } },
+      { "id": "b", "texte": { "fr": "Uniquement le trésorier zonal", "ar": "أمين مال المنطقة فقط" } },
+      { "id": "c", "texte": { "fr": "Le Président National et le Trésorier National", "ar": "الرئيس الوطني وأمين المال الوطني" } },
+      { "id": "d", "texte": { "fr": "Les cinq membres du CPSAI", "ar": "الأعضاء الخمسة للجنة التخطيط الاستراتيجي" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 11.5.2.1.", "ar": "المادة 11.5.2.1." },
+    "reference": { "fr": "Article 11.5.2.1, RI ONM, p. 25", "ar": "المادة 11.5.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 25" }
+  },
+  {
+    "id": "onm-zones-q12",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "question": { "fr": "Dans quel délai avant les assises d'automne les formulaires de candidature doivent-ils parvenir au siège de la JCET ?", "ar": "في أي أجل قبل ملتقى الخريف يجب أن تصل استمارات الترشح إلى مقر الغرفة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "15 jours", "ar": "15 يومًا" } },
+      { "id": "b", "texte": { "fr": "1 mois", "ar": "شهر واحد" } },
+      { "id": "c", "texte": { "fr": "2 mois", "ar": "شهران" } },
+      { "id": "d", "texte": { "fr": "3 mois", "ar": "3 أشهر" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 11.6.2.2 : dans un délai d'un mois précédant l'assise d'automne.", "ar": "المادة 11.6.2.2: في أجل شهر يسبق ملتقى الخريف." },
+    "reference": { "fr": "Article 11.6.2.2, RI ONM, p. 25", "ar": "المادة 11.6.2.2 من النظام الداخلي للمنظمة الوطنية، ص. 25" }
+  },
+  {
+    "id": "onm-zones-q13",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Au-delà de quel montant un financement national destiné à une zone doit-il avoir l'approbation du Bureau National ?", "ar": "بعد أي مبلغ يجب أن يحصل التمويل الوطني الموجه لمنطقة على موافقة المكتب الوطني؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "5 000 dinars", "ar": "5000 دينار" } },
+      { "id": "b", "texte": { "fr": "10 000 dinars", "ar": "10000 دينار" } },
+      { "id": "c", "texte": { "fr": "20 000 dinars", "ar": "20000 دينار" } },
+      { "id": "d", "texte": { "fr": "50 000 dinars", "ar": "50000 دينار" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 11.7.4 : au-delà de dix mille dinars.", "ar": "المادة 11.7.4: بعد عشرة آلاف دينار." },
+    "reference": { "fr": "Article 11.7.4, RI ONM, p. 26", "ar": "المادة 11.7.4 من النظام الداخلي للمنظمة الوطنية، ص. 26" }
+  },
+  {
+    "id": "onm-zones-tl1",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "texte_libre",
+    "essentiel": true,
+    "question": {
+      "fr": "Quelles sont les 3 réunions (assises) annuelles que chaque zone doit organiser, et à quelle période de l'année chacune se tient-elle ?",
+      "ar": "ما هي الاجتماعات (الملتقيات) الثلاثة السنوية التي يجب أن تنظمها كل منطقة، وفي أي فترة من السنة يُعقد كل منها؟"
+    },
+    "reponseModele": {
+      "fr": "Chaque zone organise les Assises de printemps (en mars), les Assises d'automne (en octobre) et les Assises d'hiver (en marge de la Convention Nationale, en décembre).",
+      "ar": "تنظم كل منطقة ملتقى الربيع (في مارس)، وملتقى الخريف (في أكتوبر)، وملتقى الشتاء (على هامش المؤتمر الوطني، في ديسمبر)."
+    },
+    "pointsCles": [
+      { "fr": ["assises de printemps", "assises du printemps en mars"], "ar": ["ملتقى الربيع", "ملتقيات الربيع"] },
+      { "fr": ["assises d'automne", "assises de l'automne en octobre"], "ar": ["ملتقى الخريف", "ملتقيات الخريف"] },
+      { "fr": ["assises d'hiver", "assises de l'hiver en marge de la convention nationale"], "ar": ["ملتقى الشتاء", "ملتقيات الشتاء"] }
+    ],
+    "reference": { "fr": "Article 11.5, RI ONM, p. 24-25", "ar": "المادة 11.5 من النظام الداخلي للمنظمة الوطنية، ص. 24-25" }
+  },
+  {
+    "id": "onm-zones-tl2",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "texte_libre",
+    "essentiel": true,
+    "question": { "fr": "Comment est composé le Comité de zone ?", "ar": "كيف يتكون مكتب المنطقة؟" },
+    "reponseModele": {
+      "fr": "Le Comité de zone est composé d'au moins 3 Vice-Présidents (9 au maximum), d'un Vice-Président national de Formation et de Programme, et d'un trésorier zonal nommé par le VPE de la zone et approuvé par l'assemblée générale des assises d'automne.",
+      "ar": "يتكون مكتب المنطقة من ثلاثة نواب رئيس على الأقل (تسعة كحد أقصى)، ونائب رئيس وطني مكلف بالتكوين والبرامج، وأمين مال للمنطقة يعيّنه نائب الرئيس التنفيذي للمنطقة وتوافق عليه الجمعية العامة."
+    },
+    "pointsCles": [
+      { "fr": ["au moins 3 vice-présidents", "trois vice-présidents au minimum"], "ar": ["ثلاثة نواب رئيس على الأقل"] },
+      { "fr": ["neuf au maximum", "pas plus de neuf vice-présidents"], "ar": ["تسعة كحد أقصى"] },
+      { "fr": ["un vice-président national de formation et programme"], "ar": ["نائب رئيس وطني للتكوين والبرامج"] },
+      { "fr": ["trésorier zonal nommé par le vpe et approuvé par l'assemblée"], "ar": ["أمين مال يعينه نائب الرئيس التنفيذي وتوافق عليه الجمعية"] }
+    ],
+    "reference": { "fr": "Article 11.2.1, RI ONM, p. 24", "ar": "المادة 11.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 24" }
+  },
+  {
+    "id": "onm-zones-tl3",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles sont les missions du CRF (Cercle Régional de Formation) de la zone ?", "ar": "ما هي مهام الدائرة الجهوية للتكوين بالمنطقة؟" },
+    "reponseModele": {
+      "fr": "Le CRF coordonne les programmes de formation des OLM et assure leur suivi, gère les carrières des formateurs de la zone, exécute le programme zonal de formation, et peut organiser des manifestations interzonales.",
+      "ar": "تنسق الدائرة الجهوية برامج تكوين المنظمات وتتبعها، وتدير مسارات المكوّنين بالمنطقة، وتنفذ برنامج التكوين الجهوي، ويمكنها تنظيم تظاهرات بين المناطق."
+    },
+    "pointsCles": [
+      { "fr": ["coordination des programmes de formation et leur suivi"], "ar": ["تنسيق برامج التكوين وتتبعها"] },
+      { "fr": ["gestion des carrières des formateurs de la zone"], "ar": ["إدارة مسارات المكونين بالمنطقة"] },
+      { "fr": ["exécution du programme zonal de formation"], "ar": ["تنفيذ برنامج التكوين الجهوي"] },
+      { "fr": ["peut organiser des manifestations interzonales"], "ar": ["يمكنها تنظيم تظاهرات بين المناطق"] }
+    ],
+    "reference": { "fr": "Article 11.4, RI ONM, p. 24", "ar": "المادة 11.4 من النظام الداخلي للمنظمة الوطنية، ص. 24" }
+  },
+  {
+    "id": "onm-zones-tl4",
+    "reglement": "onm",
+    "chapitreId": "onm-zones",
+    "type": "texte_libre",
+    "essentiel": true,
+    "question": {
+      "fr": "Quelles sont les principales ressources financières d'une zone, et quelle règle s'applique à un financement national dépassant 10 000 dinars ?",
+      "ar": "ما هي الموارد المالية الرئيسية للمنطقة، وما هي القاعدة المطبقة على التمويل الوطني الذي يتجاوز 10000 دينار؟"
+    },
+    "reponseModele": {
+      "fr": "Les ressources principales sont les aides publiques, les dons/donations/legs, les recettes des biens/activités/projets, et la participation de l'État ou d'organismes publics/privés. Tout financement national dépassant 10 000 dinars doit avoir l'approbation du Bureau National.",
+      "ar": "الموارد الرئيسية هي المساعدات العمومية، والهبات والتبرعات والوصايا، ومداخيل الممتلكات والأنشطة والمشاريع، ومساهمة الدولة أو الهياكل العمومية والخاصة. كل تمويل وطني يتجاوز 10000 دينار يجب أن يحصل على موافقة المكتب الوطني."
+    },
+    "pointsCles": [
+      { "fr": ["aides publiques"], "ar": ["مساعدات عمومية"] },
+      { "fr": ["dons donations legs"], "ar": ["هبات وتبرعات ووصايا"] },
+      { "fr": ["recettes des biens activités et projets"], "ar": ["مداخيل الممتلكات والأنشطة والمشاريع"] },
+      { "fr": ["financement national dépassant 10000 dinars nécessite l'approbation du bureau national"], "ar": ["التمويل الوطني فوق 10000 دينار يتطلب موافقة المكتب الوطني"] }
+    ],
+    "reference": { "fr": "Article 11.7, RI ONM, p. 26", "ar": "المادة 11.7 من النظام الداخلي للمنظمة الوطنية، ص. 26" }
+  }
+]

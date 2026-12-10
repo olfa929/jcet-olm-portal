@@ -1,0 +1,98 @@
+[
+  {
+    "id": "olm-divers-q1",
+    "reglement": "olm",
+    "chapitreId": "olm-divers",
+    "type": "qcm",
+    "question": { "fr": "Qui a le pouvoir d'amender le règlement intérieur de l'OLM ?", "ar": "من له سلطة تعديل النظام الداخلي للمنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Chaque OLM, pour son propre règlement", "ar": "كل منظمة، بخصوص نظامها الخاص" } },
+      { "id": "b", "texte": { "fr": "L'Assemblée Générale annuelle de la JCET", "ar": "الجمعية العامة السنوية للغرفة" } },
+      { "id": "c", "texte": { "fr": "Le Bureau National, seul", "ar": "المكتب الوطني وحده" } },
+      { "id": "d", "texte": { "fr": "Le Comité de l'OLM, seul", "ar": "مكتب المنظمة المحلية وحده" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 11.1.", "ar": "المادة 11.1." },
+    "reference": { "fr": "Article 11.1, RI OLM, p. 32", "ar": "المادة 11.1 من النظام الداخلي للمنظمة المحلية، ص. 32" }
+  },
+  {
+    "id": "olm-divers-q2",
+    "reglement": "olm",
+    "chapitreId": "olm-divers",
+    "type": "qcm",
+    "question": { "fr": "Une OLM peut-elle amender séparément son propre règlement intérieur ?", "ar": "هل يمكن لمنظمة محلية أن تعدّل نظامها الداخلي بمفردها؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Non, en aucun cas", "ar": "لا، بأي حال من الأحوال" } },
+      { "id": "b", "texte": { "fr": "Oui, librement et à tout moment", "ar": "نعم، بحرية وفي أي وقت" } },
+      { "id": "c", "texte": { "fr": "Oui, avec l'accord du Bureau National", "ar": "نعم، بموافقة المكتب الوطني" } },
+      { "id": "d", "texte": { "fr": "Oui, mais seulement une fois tous les 3 ans", "ar": "نعم، لكن مرة كل 3 سنوات فقط" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 11.1 : en aucun cas il ne peut être amendé séparément par les OLM.", "ar": "المادة 11.1: لا يمكن بأي حال تعديله بشكل منفصل من قبل المنظمات المحلية." },
+    "reference": { "fr": "Article 11.1, RI OLM, p. 32", "ar": "المادة 11.1 من النظام الداخلي للمنظمة المحلية، ص. 32" }
+  },
+  {
+    "id": "olm-divers-q3",
+    "reglement": "olm",
+    "chapitreId": "olm-divers",
+    "type": "qcm",
+    "question": { "fr": "Quand les modifications du règlement intérieur de l'OLM entrent-elles en vigueur ?", "ar": "متى تدخل تعديلات النظام الداخلي للمنظمة المحلية حيز التنفيذ؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Un an après leur adoption", "ar": "سنة بعد اعتمادها" } },
+      { "id": "b", "texte": { "fr": "Immédiatement après leur adoption par l'Assemblée Générale", "ar": "فورًا بعد اعتمادها من قبل الجمعية العامة" } },
+      { "id": "c", "texte": { "fr": "À la Convention Nationale suivante seulement", "ar": "في المؤتمر الوطني التالي فقط" } },
+      { "id": "d", "texte": { "fr": "Après ratification séparée par chaque OLM", "ar": "بعد تصديق منفصل من كل منظمة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 11.2.", "ar": "المادة 11.2." },
+    "reference": { "fr": "Article 11.2, RI OLM, p. 32", "ar": "المادة 11.2 من النظام الداخلي للمنظمة المحلية، ص. 32" }
+  },
+  {
+    "id": "olm-divers-q4",
+    "reglement": "olm",
+    "chapitreId": "olm-divers",
+    "type": "qcm",
+    "question": { "fr": "Les modifications du règlement intérieur de l'OLM peuvent-elles contredire les statuts de la JCI ?", "ar": "هل يمكن أن تتعارض تعديلات النظام الداخلي للمنظمة مع أنظمة الغرفة الدولية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Non, jamais", "ar": "لا، أبدًا" } },
+      { "id": "b", "texte": { "fr": "Oui, si l'Assemblée Générale le décide", "ar": "نعم، إذا قررت الجمعية العامة ذلك" } },
+      { "id": "c", "texte": { "fr": "Oui, uniquement pour les nouvelles OLM", "ar": "نعم، فقط بالنسبة للمنظمات الجديدة" } },
+      { "id": "d", "texte": { "fr": "La question n'est pas réglementée", "ar": "هذه النقطة غير منظمة" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 11.2 : ces modifications ne peuvent pas être en contradiction avec les statuts et règlements de la JCET et de la JCI.", "ar": "المادة 11.2: لا يمكن أن تتعارض هذه التعديلات مع أنظمة الغرفة الوطنية والدولية." },
+    "reference": { "fr": "Article 11.2, RI OLM, p. 32", "ar": "المادة 11.2 من النظام الداخلي للمنظمة المحلية، ص. 32" }
+  },
+  {
+    "id": "olm-divers-tl1",
+    "reglement": "olm",
+    "chapitreId": "olm-divers",
+    "type": "texte_libre",
+    "question": { "fr": "Qui peut amender le règlement intérieur de l'OLM, et à quelle fréquence ?", "ar": "من يمكنه تعديل النظام الداخلي للمنظمة المحلية، وبأي وتيرة؟" },
+    "reponseModele": {
+      "fr": "Le règlement intérieur est amendé annuellement par l'Assemblée Générale annuelle de la JCET. Il ne peut en aucun cas être amendé séparément par les OLM.",
+      "ar": "يُعدَّل النظام الداخلي سنويًا من قبل الجمعية العامة السنوية للغرفة. لا يمكن بأي حال تعديله بشكل منفصل من قبل المنظمات المحلية."
+    },
+    "pointsCles": [
+      { "fr": ["amendé annuellement par l'assemblée générale de la jcet"], "ar": ["يُعدَّل سنويًا من قبل الجمعية العامة للغرفة"] },
+      { "fr": ["les olm ne peuvent pas l'amender séparément"], "ar": ["لا يمكن للمنظمات تعديله بشكل منفصل"] }
+    ],
+    "reference": { "fr": "Article 11.1, RI OLM, p. 32", "ar": "المادة 11.1 من النظام الداخلي للمنظمة المحلية، ص. 32" }
+  },
+  {
+    "id": "olm-divers-tl2",
+    "reglement": "olm",
+    "chapitreId": "olm-divers",
+    "type": "texte_libre",
+    "question": { "fr": "Avec quels textes les modifications du règlement intérieur de l'OLM ne peuvent-elles jamais être en contradiction ?", "ar": "مع أي نصوص لا يمكن أن تتعارض تعديلات النظام الداخلي للمنظمة المحلية؟" },
+    "reponseModele": {
+      "fr": "Ces modifications ne peuvent jamais être en contradiction avec les statuts et règlements intérieurs de la JCET et de la JCI.",
+      "ar": "لا يمكن أن تتعارض هذه التعديلات أبدًا مع أنظمة الغرفة الوطنية والغرفة الدولية."
+    },
+    "pointsCles": [
+      { "fr": ["statuts et règlements de la jcet"], "ar": ["أنظمة الغرفة الوطنية"] },
+      { "fr": ["statuts et règlements de la jci"], "ar": ["أنظمة الغرفة الدولية"] }
+    ],
+    "reference": { "fr": "Article 11.2, RI OLM, p. 32", "ar": "المادة 11.2 من النظام الداخلي للمنظمة المحلية، ص. 32" }
+  }
+]

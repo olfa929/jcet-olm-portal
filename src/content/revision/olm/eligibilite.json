@@ -1,0 +1,184 @@
+[
+  {
+    "id": "olm-eligibilite-q1",
+    "reglement": "olm",
+    "chapitreId": "olm-eligibilite",
+    "type": "qcm",
+    "question": { "fr": "Quelle ancienneté minimale à la JCET est requise pour être candidat au poste de Président d'OLM ?", "ar": "ما هي الأقدمية الدنيا المطلوبة في الغرفة للترشح لمنصب رئيس المنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "1 an", "ar": "سنة واحدة" } },
+      { "id": "b", "texte": { "fr": "2 ans", "ar": "سنتان" } },
+      { "id": "c", "texte": { "fr": "3 ans", "ar": "3 سنوات" } },
+      { "id": "d", "texte": { "fr": "5 ans", "ar": "5 سنوات" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 6.1.b : 3 ans au moins (sauf nouvelles OLM n'ayant pas cette ancienneté).", "ar": "المادة 6.1.ب: 3 سنوات على الأقل (باستثناء المنظمات الجديدة)." },
+    "reference": { "fr": "Article 6.1.b, RI OLM, p. 29", "ar": "المادة 6.1.ب من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  },
+  {
+    "id": "olm-eligibilite-q2",
+    "reglement": "olm",
+    "chapitreId": "olm-eligibilite",
+    "type": "qcm",
+    "question": { "fr": "Pendant combien de temps au maximum le candidat au poste de Président doit-il avoir été membre du bureau local ?", "ar": "ما هي أقصى مدة يجب أن يكون المترشح لمنصب الرئيس قد شغل فيها منصبًا في المكتب المحلي؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "1 an", "ar": "سنة واحدة" } },
+      { "id": "b", "texte": { "fr": "2 ans", "ar": "سنتان" } },
+      { "id": "c", "texte": { "fr": "3 ans", "ar": "3 سنوات" } },
+      { "id": "d", "texte": { "fr": "4 ans", "ar": "4 سنوات" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 6.1.c : au moins une année entière, deux années au maximum.", "ar": "المادة 6.1.ج: سنة كاملة على الأقل، وسنتان كحد أقصى." },
+    "reference": { "fr": "Article 6.1.c, RI OLM, p. 29", "ar": "المادة 6.1.ج من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  },
+  {
+    "id": "olm-eligibilite-q3",
+    "reglement": "olm",
+    "chapitreId": "olm-eligibilite",
+    "type": "qcm",
+    "question": { "fr": "Quelle fonction antérieure est exigée du candidat au poste de Président, en plus d'avoir été membre du bureau ?", "ar": "ما هي الوظيفة السابقة المطلوبة من المترشح لمنصب الرئيس، بالإضافة إلى عضوية المكتب؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Avoir été Trésorier d'une autre OLM", "ar": "أن يكون قد شغل منصب أمين مال في منظمة أخرى" } },
+      { "id": "b", "texte": { "fr": "Avoir été directeur d'action locale", "ar": "أن يكون قد كان مديرًا لعمل محلي" } },
+      { "id": "c", "texte": { "fr": "Avoir été Conseiller Juridique", "ar": "أن يكون قد كان مستشارًا قانونيًا" } },
+      { "id": "d", "texte": { "fr": "Avoir été sénateur de la JCET", "ar": "أن يكون قد كان عضوًا بمجلس الشيوخ" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 6.1.d.", "ar": "المادة 6.1.د." },
+    "reference": { "fr": "Article 6.1.d, RI OLM, p. 29", "ar": "المادة 6.1.د من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  },
+  {
+    "id": "olm-eligibilite-q4",
+    "reglement": "olm",
+    "chapitreId": "olm-eligibilite",
+    "type": "qcm",
+    "question": { "fr": "Quelle ancienneté minimale à la JCET est requise pour être candidat à un poste de Vice-Président ?", "ar": "ما هي الأقدمية الدنيا المطلوبة للترشح لمنصب نائب رئيس؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "1 an", "ar": "سنة واحدة" } },
+      { "id": "b", "texte": { "fr": "2 ans", "ar": "سنتان" } },
+      { "id": "c", "texte": { "fr": "3 ans", "ar": "3 سنوات" } },
+      { "id": "d", "texte": { "fr": "4 ans", "ar": "4 سنوات" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 6.2.b.", "ar": "المادة 6.2.ب." },
+    "reference": { "fr": "Article 6.2.b, RI OLM, p. 29", "ar": "المادة 6.2.ب من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  },
+  {
+    "id": "olm-eligibilite-q5",
+    "reglement": "olm",
+    "chapitreId": "olm-eligibilite",
+    "type": "qcm",
+    "question": { "fr": "Combien de mandats de Vice-Président local un candidat peut-il avoir déjà exercés au maximum ?", "ar": "كم أقصى عدد من الولايات كنائب رئيس محلي يمكن أن يكون المترشح قد شغلها؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Aucun", "ar": "لا شيء" } },
+      { "id": "b", "texte": { "fr": "Deux", "ar": "ولايتان" } },
+      { "id": "c", "texte": { "fr": "Trois", "ar": "ثلاث ولايات" } },
+      { "id": "d", "texte": { "fr": "Quatre", "ar": "أربع ولايات" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 6.2.e : ne pas avoir exercé plus que 2 mandats de VP local.", "ar": "المادة 6.2.هـ: ألا يكون قد شغل أكثر من ولايتين كنائب رئيس محلي." },
+    "reference": { "fr": "Article 6.2.e, RI OLM, p. 29", "ar": "المادة 6.2.هـ من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  },
+  {
+    "id": "olm-eligibilite-q6",
+    "reglement": "olm",
+    "chapitreId": "olm-eligibilite",
+    "type": "qcm",
+    "question": { "fr": "Quelle ancienneté minimale à la JCET est exigée pour être désigné Conseiller Juridique de l'OLM ?", "ar": "ما هي الأقدمية الدنيا المطلوبة للتعيين كمستشار قانوني للمنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "1 an", "ar": "سنة واحدة" } },
+      { "id": "b", "texte": { "fr": "2 ans", "ar": "سنتان" } },
+      { "id": "c", "texte": { "fr": "3 ans", "ar": "3 سنوات" } },
+      { "id": "d", "texte": { "fr": "5 ans", "ar": "5 سنوات" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 6.3 : 3 ans d'ancienneté au moins.", "ar": "المادة 6.3: 3 سنوات على الأقل من الأقدمية." },
+    "reference": { "fr": "Article 6.3, RI OLM, p. 29-30", "ar": "المادة 6.3 من النظام الداخلي للمنظمة المحلية، ص. 29-30" }
+  },
+  {
+    "id": "olm-eligibilite-q7",
+    "reglement": "olm",
+    "chapitreId": "olm-eligibilite",
+    "type": "qcm",
+    "question": { "fr": "En plus de l'ancienneté, quelle condition est exigée pour être désigné Conseiller Juridique ?", "ar": "بالإضافة إلى الأقدمية، ما هو الشرط المطلوب للتعيين كمستشار قانوني؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Avoir été Président d'une OLM", "ar": "أن يكون قد كان رئيسًا لمنظمة محلية" } },
+      { "id": "b", "texte": { "fr": "Avoir une année de responsabilité élective", "ar": "أن يكون له سنة من المسؤولية الانتخابية" } },
+      { "id": "c", "texte": { "fr": "Être titulaire d'un diplôme de droit", "ar": "أن يكون حاملاً لشهادة في القانون" } },
+      { "id": "d", "texte": { "fr": "Être sénateur de la JCET", "ar": "أن يكون عضوًا بمجلس الشيوخ" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 6.3 : et une année de responsabilité élective.", "ar": "المادة 6.3: وسنة واحدة من المسؤولية الانتخابية." },
+    "reference": { "fr": "Article 6.3, RI OLM, p. 29-30", "ar": "المادة 6.3 من النظام الداخلي للمنظمة المحلية، ص. 29-30" }
+  },
+  {
+    "id": "olm-eligibilite-q8",
+    "reglement": "olm",
+    "chapitreId": "olm-eligibilite",
+    "type": "qcm",
+    "question": { "fr": "À quelles OLM s'appliquent les conditions d'éligibilité de l'article 6 ?", "ar": "على أي منظمات محلية تنطبق شروط الترشح الواردة في المادة 6؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Toutes les OLM, y compris observatrices", "ar": "جميع المنظمات، بما فيها الملاحظة" } },
+      { "id": "b", "texte": { "fr": "Uniquement les OLM titulaires", "ar": "المنظمات القارة فقط" } },
+      { "id": "c", "texte": { "fr": "Uniquement les OLM stagiaires", "ar": "المنظمات المتدربة فقط" } },
+      { "id": "d", "texte": { "fr": "Aucune, ce sont de simples recommandations", "ar": "لا شيء، هي مجرد توصيات" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 6.4 : les conditions précédentes ne concernent que les OLM titulaires.", "ar": "المادة 6.4: هذه الشروط تخص المنظمات القارة فقط." },
+    "reference": { "fr": "Article 6.4, RI OLM, p. 30", "ar": "المادة 6.4 من النظام الداخلي للمنظمة المحلية، ص. 30" }
+  },
+  {
+    "id": "olm-eligibilite-tl1",
+    "reglement": "olm",
+    "chapitreId": "olm-eligibilite",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles sont les conditions pour être candidat au poste de Président d'OLM ?", "ar": "ما هي شروط الترشح لمنصب رئيس المنظمة المحلية؟" },
+    "reponseModele": {
+      "fr": "Il faut être membre régulièrement inscrit, avoir 3 ans d'ancienneté à la JCET (sauf nouvelles OLM), avoir été membre du bureau local 1 à 2 ans, avoir été directeur d'action locale, et avoir participé à une Assemblée Générale et une réunion trimestrielle de la JCET.",
+      "ar": "يجب أن يكون عضوًا منتسبًا بصفة منتظمة، وله 3 سنوات أقدمية في الغرفة (باستثناء المنظمات الجديدة)، وأن يكون قد شغل منصبًا في المكتب المحلي سنة إلى سنتين، وأن يكون قد كان مديرًا لعمل محلي، وأن يكون قد شارك في جمعية عامة وفي اجتماع فصلي للغرفة."
+    },
+    "pointsCles": [
+      { "fr": ["membre régulièrement inscrit"], "ar": ["عضو منتسب بصفة منتظمة"] },
+      { "fr": ["3 ans d'ancienneté", "ancienneté de trois années"], "ar": ["3 سنوات أقدمية"] },
+      { "fr": ["membre du bureau local 1 à 2 ans", "membre du bureau une année entière"], "ar": ["عضو بالمكتب المحلي سنة إلى سنتين"] },
+      { "fr": ["directeur d'action locale"], "ar": ["مدير عمل محلي"] },
+      { "fr": ["participation à une assemblée générale et une réunion trimestrielle"], "ar": ["المشاركة في جمعية عامة واجتماع فصلي"] }
+    ],
+    "reference": { "fr": "Article 6.1, RI OLM, p. 29", "ar": "المادة 6.1 من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  },
+  {
+    "id": "olm-eligibilite-tl2",
+    "reglement": "olm",
+    "chapitreId": "olm-eligibilite",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles sont les conditions pour être candidat à un poste de Vice-Président d'OLM ?", "ar": "ما هي شروط الترشح لمنصب نائب رئيس المنظمة المحلية؟" },
+    "reponseModele": {
+      "fr": "Il faut être membre régulièrement inscrit, avoir 2 ans d'ancienneté, avoir été membre de la commission, avoir participé à une Assemblée Générale de la JCET, et ne pas avoir exercé plus de 2 mandats de VP local.",
+      "ar": "يجب أن يكون عضوًا منتسبًا بصفة منتظمة، وله سنتان من الأقدمية، وأن يكون قد كان عضوًا في لجنة، وأن يكون قد شارك في جمعية عامة للغرفة، وألا يكون قد شغل أكثر من ولايتين كنائب رئيس محلي."
+    },
+    "pointsCles": [
+      { "fr": ["membre régulièrement inscrit"], "ar": ["عضو منتسب بصفة منتظمة"] },
+      { "fr": ["2 ans d'ancienneté"], "ar": ["سنتان من الأقدمية"] },
+      { "fr": ["avoir été membre de la commission"], "ar": ["عضو في لجنة"] },
+      { "fr": ["participation à une assemblée générale de la jcet"], "ar": ["المشاركة في جمعية عامة للغرفة"] },
+      { "fr": ["pas plus de 2 mandats de vp local"], "ar": ["لا أكثر من ولايتين كنائب رئيس محلي"] }
+    ],
+    "reference": { "fr": "Article 6.2, RI OLM, p. 29", "ar": "المادة 6.2 من النظام الداخلي للمنظمة المحلية، ص. 29" }
+  },
+  {
+    "id": "olm-eligibilite-tl3",
+    "reglement": "olm",
+    "chapitreId": "olm-eligibilite",
+    "type": "texte_libre",
+    "question": { "fr": "Quelles sont les conditions pour être désigné Conseiller Juridique de l'OLM ?", "ar": "ما هي شروط التعيين كمستشار قانوني للمنظمة المحلية؟" },
+    "reponseModele": {
+      "fr": "Le Conseiller Juridique doit justifier d'au moins 3 ans d'ancienneté à la JCET et d'une année de responsabilité élective.",
+      "ar": "يجب أن يكون للمستشار القانوني أقدمية لا تقل عن 3 سنوات في الغرفة، وسنة واحدة من المسؤولية الانتخابية."
+    },
+    "pointsCles": [
+      { "fr": ["au moins 3 ans d'ancienneté"], "ar": ["3 سنوات على الأقل من الأقدمية"] },
+      { "fr": ["une année de responsabilité élective"], "ar": ["سنة واحدة من المسؤولية الانتخابية"] }
+    ],
+    "reference": { "fr": "Article 6.3, RI OLM, p. 29-30", "ar": "المادة 6.3 من النظام الداخلي للمنظمة المحلية، ص. 29-30" }
+  }
+]

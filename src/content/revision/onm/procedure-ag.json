@@ -1,0 +1,82 @@
+[
+  {
+    "id": "onm-procedure-ag-q1",
+    "reglement": "onm",
+    "chapitreId": "onm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "Qui remplace le Président National comme président de séance en cas d'empêchement ?", "ar": "من يعوّض الرئيس الوطني كرئيس جلسة في حالة التعذر؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Secrétaire Général", "ar": "الكاتب العام" } },
+      { "id": "b", "texte": { "fr": "Le Past Président Immédiat", "ar": "الرئيس السابق المباشر" } },
+      { "id": "c", "texte": { "fr": "Le Trésorier National", "ar": "أمين المال الوطني" } },
+      { "id": "d", "texte": { "fr": "Le Conseiller Juridique", "ar": "المستشار القانوني" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 10.2.1.", "ar": "المادة 10.2.1." },
+    "reference": { "fr": "Article 10.2.1, RI ONM, p. 22", "ar": "المادة 10.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 22" }
+  },
+  {
+    "id": "onm-procedure-ag-q2",
+    "reglement": "onm",
+    "chapitreId": "onm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "Si le Past Président Immédiat est également empêché, qui nomme un président de séance ?", "ar": "إذا تعذّر حضور الرئيس السابق المباشر كذلك، من يعيّن رئيس الجلسة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "L'Assemblée Générale, par vote", "ar": "الجمعية العامة، بالتصويت" } },
+      { "id": "b", "texte": { "fr": "Le Comité Exécutif", "ar": "المكتب التنفيذي" } },
+      { "id": "c", "texte": { "fr": "Le Conseiller Juridique, seul", "ar": "المستشار القانوني وحده" } },
+      { "id": "d", "texte": { "fr": "Le Vice-Président Exécutif le plus ancien", "ar": "أقدم نائب رئيس تنفيذي" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 10.2.1 : le Comité Exécutif nomme alors un président de séance.", "ar": "المادة 10.2.1: يعيّن المكتب التنفيذي حينها رئيس جلسة." },
+    "reference": { "fr": "Article 10.2.1, RI ONM, p. 22", "ar": "المادة 10.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 22" }
+  },
+  {
+    "id": "onm-procedure-ag-q3",
+    "reglement": "onm",
+    "chapitreId": "onm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "Qui seules ont le droit de présenter ou de seconder une motion ou un amendement en Assemblée Générale de la JCET ?", "ar": "من وحده له الحق في تقديم أو تزكية مقترح أو تعديل في الجمعية العامة للغرفة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Tous les adhérents présents, individuellement", "ar": "جميع الأعضاء الحاضرين، بصفة فردية" } },
+      { "id": "b", "texte": { "fr": "Les OLM", "ar": "المنظمات المحلية" } },
+      { "id": "c", "texte": { "fr": "Uniquement les membres du Comité Directeur", "ar": "أعضاء المكتب المدير فقط" } },
+      { "id": "d", "texte": { "fr": "Uniquement le président de séance", "ar": "رئيس الجلسة فقط" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 10.3.3 : seules les OLM ont le droit de présenter ou de seconder les motions.", "ar": "المادة 10.3.3: المنظمات المحلية وحدها لها حق تقديم أو تزكية المقترحات." },
+    "reference": { "fr": "Article 10.3.3, RI ONM, p. 22", "ar": "المادة 10.3.3 من النظام الداخلي للمنظمة الوطنية، ص. 22" }
+  },
+  {
+    "id": "onm-procedure-ag-q4",
+    "reglement": "onm",
+    "chapitreId": "onm-procedure-ag",
+    "type": "qcm",
+    "question": { "fr": "Combien de temps maximum un intervenant peut-il parler sans l'autorisation de l'Assemblée Générale ?", "ar": "ما هي أقصى مدة يمكن للمتحدث أن يتكلم فيها دون إذن الجمعية العامة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "2 minutes", "ar": "دقيقتان" } },
+      { "id": "b", "texte": { "fr": "3 minutes", "ar": "3 دقائق" } },
+      { "id": "c", "texte": { "fr": "5 minutes", "ar": "5 دقائق" } },
+      { "id": "d", "texte": { "fr": "10 minutes", "ar": "10 دقائق" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 10.7.3.", "ar": "المادة 10.7.3." },
+    "reference": { "fr": "Article 10.7.3, RI ONM, p. 23", "ar": "المادة 10.7.3 من النظام الداخلي للمنظمة الوطنية، ص. 23" }
+  },
+  {
+    "id": "onm-procedure-ag-tl1",
+    "reglement": "onm",
+    "chapitreId": "onm-procedure-ag",
+    "type": "texte_libre",
+    "question": { "fr": "En cas d'empêchement du Président National pour présider une séance, quel est l'ordre de remplacement prévu ?", "ar": "في حالة تعذر الرئيس الوطني عن رئاسة جلسة، ما هو ترتيب التعويض المحدد؟" },
+    "reponseModele": {
+      "fr": "D'abord le Past Président Immédiat le remplace. Si celui-ci est également empêché, le Comité Exécutif nomme un président de séance.",
+      "ar": "يعوّضه أولاً الرئيس السابق المباشر. وإذا تعذّر هذا الأخير كذلك، يعيّن المكتب التنفيذي رئيس جلسة."
+    },
+    "pointsCles": [
+      { "fr": ["d'abord le past président immédiat"], "ar": ["أولاً الرئيس السابق المباشر"] },
+      { "fr": ["puis le comité exécutif nomme un président de séance"], "ar": ["ثم المكتب التنفيذي يعيّن رئيس جلسة"] }
+    ],
+    "reference": { "fr": "Article 10.2.1, RI ONM, p. 22", "ar": "المادة 10.2.1 من النظام الداخلي للمنظمة الوطنية، ص. 22" }
+  }
+]

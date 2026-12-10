@@ -1,0 +1,185 @@
+[
+  {
+    "id": "olm-ag-q1",
+    "reglement": "olm",
+    "chapitreId": "olm-ag",
+    "type": "qcm",
+    "question": { "fr": "Qui constitue l'Assemblée Générale de l'OLM ?", "ar": "من يُشكّل الجمعية العامة للمنظمة المحلية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Comité de l'OLM uniquement", "ar": "مكتب المنظمة المحلية فقط" } },
+      { "id": "b", "texte": { "fr": "L'ensemble des adhérents titulaires d'une carte d'adhésion", "ar": "جميع الأعضاء الحاملين لبطاقة انتساب" } },
+      { "id": "c", "texte": { "fr": "Les seuls membres fondateurs de l'OLM", "ar": "الأعضاء المؤسسون فقط" } },
+      { "id": "d", "texte": { "fr": "Le Président et les Vice-Présidents seulement", "ar": "الرئيس ونوابه فقط" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.1 : l'AG est l'instance suprême, constituée par l'ensemble des adhérents titulaires d'une carte d'adhésion.", "ar": "المادة 4.1: الجمعية العامة هي الهيئة العليا، وتتكون من جميع الأعضاء الحاملين لبطاقة انتساب." },
+    "reference": { "fr": "Article 4.1, RI OLM, p. 27", "ar": "المادة 4.1 من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-ag-q2",
+    "reglement": "olm",
+    "chapitreId": "olm-ag",
+    "type": "qcm",
+    "question": { "fr": "Entre quelles deux échéances l'Assemblée Générale Élective (AGE) doit-elle se tenir ?", "ar": "بين أي تاريخين يجب أن تُعقد الجمعية العامة الانتخابية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Entre la 1ère et la 2ème Conférence des Présidents", "ar": "بين المؤتمر الوطني الأول والثاني للرؤساء" } },
+      { "id": "b", "texte": { "fr": "Entre la 2ème Conférence des Présidents et la Convention Nationale", "ar": "بين المؤتمر الوطني الثاني للرؤساء والمؤتمر الوطني العام" } },
+      { "id": "c", "texte": { "fr": "Entre la Convention Nationale et la 1ère Conférence des Présidents", "ar": "بين المؤتمر الوطني العام والمؤتمر الوطني الأول للرؤساء" } },
+      { "id": "d", "texte": { "fr": "Entre les assises de printemps et d'automne de la zone", "ar": "بين ملتقى الربيع وملتقى الخريف للمنطقة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.2.a.", "ar": "المادة 4.2.أ." },
+    "reference": { "fr": "Article 4.2.a, RI OLM, p. 27", "ar": "المادة 4.2.أ من النظام الداخلي للمنظمة المحلية، ص. 27" }
+  },
+  {
+    "id": "olm-ag-q3",
+    "reglement": "olm",
+    "chapitreId": "olm-ag",
+    "type": "qcm",
+    "question": { "fr": "Quel est le quorum requis pour la tenue de l'Assemblée Générale Élective ?", "ar": "ما هو النصاب المطلوب لعقد الجمعية العامة الانتخابية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le tiers des adhérents", "ar": "ثلث الأعضاء" } },
+      { "id": "b", "texte": { "fr": "50% + un membre des adhérents", "ar": "50% + عضو واحد من الأعضاء" } },
+      { "id": "c", "texte": { "fr": "Les deux tiers des adhérents", "ar": "ثلثا الأعضاء" } },
+      { "id": "d", "texte": { "fr": "20% des adhérents", "ar": "20% من الأعضاء" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.2.a : quorum fixé à 50% + un membre des adhérents.", "ar": "المادة 4.2.أ: يُحدَّد النصاب بـ50% + عضو واحد من الأعضاء." },
+    "reference": { "fr": "Article 4.2.a, RI OLM, p. 28", "ar": "المادة 4.2.أ من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  },
+  {
+    "id": "olm-ag-q4",
+    "reglement": "olm",
+    "chapitreId": "olm-ag",
+    "type": "qcm",
+    "question": { "fr": "Que se passe-t-il si le quorum de l'AGE n'est pas atteint ?", "ar": "ماذا يحدث إذا لم يتم بلوغ نصاب الجمعية العامة الانتخابية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "L'OLM est immédiatement dissoute", "ar": "تُحل المنظمة المحلية فورًا" } },
+      { "id": "b", "texte": { "fr": "Une nouvelle AG est convoquée dans un délai de 15 jours et siège quel que soit le nombre de présents", "ar": "تُستدعى جمعية عامة جديدة في غضون 15 يومًا وتنعقد بغض النظر عن عدد الحاضرين" } },
+      { "id": "c", "texte": { "fr": "Le Comité sortant reste en fonction indéfiniment", "ar": "يبقى المكتب المنتهية ولايته في مهامه بلا حدود" } },
+      { "id": "d", "texte": { "fr": "Le Bureau National désigne directement un nouveau Comité", "ar": "يُعيّن المكتب الوطني مكتبًا جديدًا مباشرة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.2.a : nouvelle AG dans un délai de 15 jours, siégeant quel que soit le nombre des adhérents présents.", "ar": "المادة 4.2.أ: جمعية جديدة في غضون 15 يومًا، تنعقد بغض النظر عن عدد الحاضرين." },
+    "reference": { "fr": "Article 4.2.a, RI OLM, p. 28", "ar": "المادة 4.2.أ من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  },
+  {
+    "id": "olm-ag-q5",
+    "reglement": "olm",
+    "chapitreId": "olm-ag",
+    "type": "qcm",
+    "question": { "fr": "Combien de commissaires aux comptes l'Assemblée Générale Élective nomme-t-elle ?", "ar": "كم عدد مراقبي الحسابات الذين تعيّنهم الجمعية العامة الانتخابية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Un seul", "ar": "واحد فقط" } },
+      { "id": "b", "texte": { "fr": "Deux", "ar": "اثنان" } },
+      { "id": "c", "texte": { "fr": "Trois", "ar": "ثلاثة" } },
+      { "id": "d", "texte": { "fr": "Quatre", "ar": "أربعة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.2.a : deux commissaires aux comptes, choisis parmi les adhérents titulaires.", "ar": "المادة 4.2.أ: مراقبا حسابات، يُختاران من بين الأعضاء القارين." },
+    "reference": { "fr": "Article 4.2.a, RI OLM, p. 28", "ar": "المادة 4.2.أ من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  },
+  {
+    "id": "olm-ag-q6",
+    "reglement": "olm",
+    "chapitreId": "olm-ag",
+    "type": "qcm",
+    "question": { "fr": "Quel est l'objet de l'Assemblée Générale Programme et Passation (AGPP) ?", "ar": "ما هو موضوع جمعية البرنامج والتسليم (AGPP)؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Élire le Comité de l'OLM", "ar": "انتخاب مكتب المنظمة المحلية" } },
+      { "id": "b", "texte": { "fr": "Approuver les rapports moral/financier et le programme/budget prévisionnel", "ar": "الموافقة على التقريرين الأخلاقي والمالي والبرنامج والميزانية التقديرية" } },
+      { "id": "c", "texte": { "fr": "Nommer le Conseiller Juridique de l'OLM", "ar": "تعيين المستشار القانوني للمنظمة المحلية" } },
+      { "id": "d", "texte": { "fr": "Statuer sur la dissolution de l'OLM", "ar": "البت في حل المنظمة المحلية" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.2.b.", "ar": "المادة 4.2.ب." },
+    "reference": { "fr": "Article 4.2.b, RI OLM, p. 28", "ar": "المادة 4.2.ب من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  },
+  {
+    "id": "olm-ag-q7",
+    "reglement": "olm",
+    "chapitreId": "olm-ag",
+    "type": "qcm",
+    "question": { "fr": "Comment s'appelle l'assemblée qui fusionne l'AGE et l'AGPP en une seule réunion ?", "ar": "ما هو اسم الجمعية التي تجمع بين الانتخابية والبرنامج والتسليم في اجتماع واحد؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "L'Assemblée Générale Extraordinaire", "ar": "الجمعية العامة الاستثنائية" } },
+      { "id": "b", "texte": { "fr": "L'Assemblée Générale Élective et de Passation (AGEP)", "ar": "جمعية الانتخاب والتسليم (AGEP)" } },
+      { "id": "c", "texte": { "fr": "La Convention Locale Annuelle", "ar": "المؤتمر المحلي السنوي" } },
+      { "id": "d", "texte": { "fr": "L'Assemblée Générale Ordinaire Unique", "ar": "الجمعية العامة العادية الموحدة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.2.c.", "ar": "المادة 4.2.ج." },
+    "reference": { "fr": "Article 4.2.c, RI OLM, p. 28", "ar": "المادة 4.2.ج من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  },
+  {
+    "id": "olm-ag-q8",
+    "reglement": "olm",
+    "chapitreId": "olm-ag",
+    "type": "qcm",
+    "question": { "fr": "Dans quel ordre se déroule l'élection du Comité de l'OLM par l'Assemblée Générale ?", "ar": "بأي ترتيب يتم انتخاب مكتب المنظمة المحلية من قبل الجمعية العامة؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Tous les postes sont élus simultanément", "ar": "تُنتخب جميع المناصب في آن واحد" } },
+      { "id": "b", "texte": { "fr": "D'abord le Président, puis le reste des membres du Comité", "ar": "الرئيس أولاً، ثم باقي أعضاء المكتب" } },
+      { "id": "c", "texte": { "fr": "D'abord le Trésorier, puis le Président", "ar": "أمين المال أولاً، ثم الرئيس" } },
+      { "id": "d", "texte": { "fr": "Par tirage au sort entre tous les candidats", "ar": "بالقرعة بين جميع المترشحين" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 4.4 : d'abord le Président, ensuite le reste des membres du Comité.", "ar": "المادة 4.4: الرئيس أولاً، ثم باقي أعضاء المكتب." },
+    "reference": { "fr": "Article 4.4, RI OLM, p. 28", "ar": "المادة 4.4 من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  },
+  {
+    "id": "olm-ag-tl1",
+    "reglement": "olm",
+    "chapitreId": "olm-ag",
+    "type": "texte_libre",
+    "question": {
+      "fr": "Quelles sont les deux assemblées qui doivent se tenir entre la 2ème Conférence des Présidents et la Convention Nationale, et quel est l'objet de chacune ?",
+      "ar": "ما هما الجمعيتان اللتان يجب أن تُعقدا بين المؤتمر الوطني الثاني للرؤساء والمؤتمر الوطني العام، وما هو موضوع كل منهما؟"
+    },
+    "reponseModele": {
+      "fr": "L'Assemblée Générale Élective (AGE) élit le Comité de l'OLM, et l'Assemblée Générale Programme et Passation (AGPP) examine et approuve les rapports moral et financier ainsi que le programme et le budget prévisionnel.",
+      "ar": "الجمعية العامة الانتخابية تنتخب مكتب المنظمة المحلية، وجمعية البرنامج والتسليم تدرس وتوافق على التقريرين الأخلاقي والمالي وعلى البرنامج والميزانية التقديرية."
+    },
+    "pointsCles": [
+      { "fr": ["age élit le comité", "assemblée élective élit le comité"], "ar": ["الجمعية الانتخابية تنتخب المكتب"] },
+      { "fr": ["agpp approuve les rapports moral et financier", "programme et passation approuve rapports"], "ar": ["جمعية البرنامج والتسليم توافق على التقريرين"] },
+      { "fr": ["approuve le programme et le budget prévisionnel"], "ar": ["الموافقة على البرنامج والميزانية التقديرية"] }
+    ],
+    "reference": { "fr": "Article 4.2, RI OLM, p. 27-28", "ar": "المادة 4.2 من النظام الداخلي للمنظمة المحلية، ص. 27-28" }
+  },
+  {
+    "id": "olm-ag-tl2",
+    "reglement": "olm",
+    "chapitreId": "olm-ag",
+    "type": "texte_libre",
+    "question": { "fr": "Comment se déroule le vote pour l'élection du Comité de l'OLM lors de l'Assemblée Générale ?", "ar": "كيف يتم التصويت لانتخاب مكتب المنظمة المحلية خلال الجمعية العامة؟" },
+    "reponseModele": {
+      "fr": "La représentation d'un adhérent par un autre est interdite. Le vote se fait à bulletin secret, le dépouillement est assuré par un bureau de 3 adhérents non candidats choisis par l'Assemblée, et le dépouillement est public. Le Président est élu en premier, puis le reste du Comité.",
+      "ar": "يُمنع تمثيل عضو من قبل عضو آخر. يتم التصويت بورقة سرية، ويتولى الفرز مكتب من 3 أعضاء غير مترشحين تختارهم الجمعية، والفرز علني. يُنتخب الرئيس أولاً، ثم باقي أعضاء المكتب."
+    },
+    "pointsCles": [
+      { "fr": ["représentation d'un adhérent par un autre interdite"], "ar": ["يمنع تمثيل عضو من قبل آخر"] },
+      { "fr": ["vote à bulletin secret"], "ar": ["تصويت بورقة سرية"] },
+      { "fr": ["dépouillement par un bureau de 3 adhérents non candidats"], "ar": ["فرز من قبل مكتب من 3 أعضاء غير مترشحين"] },
+      { "fr": ["dépouillement public"], "ar": ["الفرز علني"] },
+      { "fr": ["président élu en premier puis le reste du comité"], "ar": ["الرئيس أولاً ثم باقي المكتب"] }
+    ],
+    "reference": { "fr": "Article 4.4, RI OLM, p. 28", "ar": "المادة 4.4 من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  },
+  {
+    "id": "olm-ag-tl3",
+    "reglement": "olm",
+    "chapitreId": "olm-ag",
+    "type": "texte_libre",
+    "question": { "fr": "Que risque le Comité de l'OLM si l'AGE ou l'AGPP n'est pas tenue dans les délais prévus ?", "ar": "ماذا يواجه مكتب المنظمة المحلية إذا لم تُعقد الجمعية الانتخابية أو جمعية البرنامج والتسليم في الآجال المحددة؟" },
+    "reponseModele": {
+      "fr": "Le Comité de l'OLM est exposé à la dissolution, jusqu'à la tenue d'une assemblée générale de réactivation selon les procédures prévues.",
+      "ar": "يتعرض مكتب المنظمة المحلية للحل، إلى حين عقد جمعية عامة لإعادة التنشيط وفق الإجراءات المحددة."
+    },
+    "pointsCles": [
+      { "fr": ["le comité est exposé à la dissolution"], "ar": ["يتعرض المكتب للحل"] },
+      { "fr": ["jusqu'à la tenue d'une assemblée de réactivation"], "ar": ["إلى حين عقد جمعية إعادة التنشيط"] }
+    ],
+    "reference": { "fr": "Article 4.2, RI OLM, p. 28", "ar": "المادة 4.2 من النظام الداخلي للمنظمة المحلية، ص. 28" }
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "onm-delegation-president-q1",
+    "reglement": "onm",
+    "chapitreId": "onm-delegation-president",
+    "type": "qcm",
+    "question": { "fr": "Avant de déléguer une mission ou un pouvoir, que doit faire le Président National ?", "ar": "قبل تفويض مهمة أو صلاحية، ماذا يجب على الرئيس الوطني القيام به؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Consulter le Sénat Tunisien", "ar": "استشارة مجلس الشيوخ التونسي" } },
+      { "id": "b", "texte": { "fr": "Consulter le Comité Exécutif", "ar": "استشارة المكتب التنفيذي" } },
+      { "id": "c", "texte": { "fr": "Consulter le Comité National d'Arbitrage", "ar": "استشارة اللجنة الوطنية للتحكيم" } },
+      { "id": "d", "texte": { "fr": "Aucune consultation n'est requise", "ar": "لا تلزم أي استشارة" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 5.1 : après consultation de son Comité Exécutif.", "ar": "المادة 5.1: بعد استشارة مكتبه التنفيذي." },
+    "reference": { "fr": "Article 5.1, RI ONM, p. 20", "ar": "المادة 5.1 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-delegation-president-q2",
+    "reglement": "onm",
+    "chapitreId": "onm-delegation-president",
+    "type": "qcm",
+    "question": { "fr": "Le Comité Exécutif doit-il être consulté avant le retrait d'une délégation accordée par le Président ?", "ar": "هل يجب استشارة المكتب التنفيذي قبل سحب تفويض منحه الرئيس؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Oui", "ar": "نعم" } },
+      { "id": "b", "texte": { "fr": "Non, le Président décide seul", "ar": "لا، يقرر الرئيس بمفرده" } },
+      { "id": "c", "texte": { "fr": "Non, seule l'Assemblée Générale peut retirer une délégation", "ar": "لا، فقط الجمعية العامة يمكنها سحب التفويض" } },
+      { "id": "d", "texte": { "fr": "Uniquement si la délégation dépasse six mois", "ar": "فقط إذا تجاوز التفويض 6 أشهر" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 5.2 : le Comité Exécutif est consulté avant tout retrait, suspension ou changement de délégation.", "ar": "المادة 5.2: يُستشار المكتب التنفيذي قبل أي سحب أو تعليق أو تغيير للتفويض." },
+    "reference": { "fr": "Article 5.2, RI ONM, p. 20", "ar": "المادة 5.2 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-delegation-president-q3",
+    "reglement": "onm",
+    "chapitreId": "onm-delegation-president",
+    "type": "qcm",
+    "question": { "fr": "Dans quelles circonstances le Président National peut-il déléguer une mission ou un pouvoir ?", "ar": "في أي ظروف يمكن للرئيس الوطني أن يفوّض مهمة أو صلاحية؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Uniquement en cas d'absence prolongée à l'étranger", "ar": "فقط في حالة غياب طويل بالخارج" } },
+      { "id": "b", "texte": { "fr": "Chaque fois qu'il le juge utile, après consultation du Comité Exécutif", "ar": "كل مرة يرى فيها ذلك مفيدًا، بعد استشارة المكتب التنفيذي" } },
+      { "id": "c", "texte": { "fr": "Uniquement sur demande écrite d'une OLM", "ar": "فقط بطلب كتابي من منظمة محلية" } },
+      { "id": "d", "texte": { "fr": "Uniquement lors de la Convention Nationale", "ar": "فقط خلال المؤتمر الوطني العام" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 5.1.", "ar": "المادة 5.1." },
+    "reference": { "fr": "Article 5.1, RI ONM, p. 20", "ar": "المادة 5.1 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  },
+  {
+    "id": "onm-delegation-president-tl1",
+    "reglement": "onm",
+    "chapitreId": "onm-delegation-president",
+    "type": "texte_libre",
+    "question": { "fr": "Dans quelles conditions le Président National peut-il déléguer une mission, et comment peut-il la retirer ?", "ar": "في أي شروط يمكن للرئيس الوطني تفويض مهمة، وكيف يمكنه سحبها؟" },
+    "reponseModele": {
+      "fr": "Il peut déléguer chaque fois qu'il le juge utile, après consultation du Comité Exécutif. Le Comité Exécutif est également consulté avant tout retrait, suspension ou changement de la délégation.",
+      "ar": "يمكنه التفويض كل مرة يرى فيها ذلك مفيدًا، بعد استشارة المكتب التنفيذي. يُستشار المكتب التنفيذي أيضًا قبل أي سحب أو تعليق أو تغيير للتفويض."
+    },
+    "pointsCles": [
+      { "fr": ["chaque fois qu'il le juge utile"], "ar": ["كل مرة يراه مفيدًا"] },
+      { "fr": ["après consultation du comité exécutif"], "ar": ["بعد استشارة المكتب التنفيذي"] },
+      { "fr": ["comité consulté avant tout retrait suspension ou changement"], "ar": ["استشارة المكتب قبل السحب أو التعليق أو التغيير"] }
+    ],
+    "reference": { "fr": "Article 5, RI ONM, p. 20", "ar": "المادة 5 من النظام الداخلي للمنظمة الوطنية، ص. 20" }
+  }
+]

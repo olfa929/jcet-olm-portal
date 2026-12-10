@@ -1,0 +1,87 @@
+[
+  {
+    "id": "onm-cotisation-q1",
+    "reglement": "onm",
+    "chapitreId": "onm-cotisation-finances",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Qui annonce le montant de la carte d'adhésion lors de la Convention Nationale ?", "ar": "من يعلن قيمة بطاقة الانتساب خلال المؤتمر الوطني؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le Président sortant", "ar": "الرئيس السابق" } },
+      { "id": "b", "texte": { "fr": "Le Président National nouvellement élu, après consultation du Trésorier National nouvellement élu", "ar": "الرئيس الوطني المنتخب حديثًا، بعد التشاور مع أمين المال الوطني المنتخب حديثًا" } },
+      { "id": "c", "texte": { "fr": "Le Comité de Planification Stratégique", "ar": "لجنة التخطيط الاستراتيجي" } },
+      { "id": "d", "texte": { "fr": "Le Commissaire aux comptes", "ar": "مراقب الحسابات" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Article 2.1, RI ONM.", "ar": "المادة 2.1 من النظام الداخلي للمنظمة الوطنية." },
+    "reference": { "fr": "Article 2.1, RI ONM, p. 18", "ar": "المادة 2.1 من النظام الداخلي للمنظمة الوطنية، ص. 18" }
+  },
+  {
+    "id": "onm-cotisation-q2",
+    "reglement": "onm",
+    "chapitreId": "onm-cotisation-finances",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Quelle est la date limite pour le versement des 50% restants de la cotisation ?", "ar": "ما هو الأجل الأقصى لدفع 50% المتبقية من الاشتراك؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le 25 mars", "ar": "25 مارس" } },
+      { "id": "b", "texte": { "fr": "Le 30 avril", "ar": "30 أفريل" } },
+      { "id": "c", "texte": { "fr": "Le 30 juin", "ar": "30 جوان" } },
+      { "id": "d", "texte": { "fr": "Le 31 décembre", "ar": "31 ديسمبر" } }
+    ],
+    "bonneReponseId": "c",
+    "explication": { "fr": "Article 2.3.c : 50% au plus tard le 25 mars, 50% au plus tard le 30 juin.", "ar": "المادة 2.3.ج: 50% في أجل أقصاه 25 مارس، و50% في أجل أقصاه 30 جوان." },
+    "reference": { "fr": "Article 2.3.c, RI ONM, p. 18", "ar": "المادة 2.3.ج من النظام الداخلي للمنظمة الوطنية، ص. 18" }
+  },
+  {
+    "id": "onm-cotisation-q3",
+    "reglement": "onm",
+    "chapitreId": "onm-cotisation-finances",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Que se passe-t-il pour une OLM qui n'a pas payé sa cotisation dans les délais ?", "ar": "ماذا يحدث للمنظمة المحلية التي لم تدفع اشتراكها في الآجال؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Rien, un simple rappel est envoyé", "ar": "لا شيء، تُرسل تذكرة فقط" } },
+      { "id": "b", "texte": { "fr": "Elle ne peut plus voter aux conférences et est suspendue de fait", "ar": "لا يمكنها التصويت في المؤتمرات وتُعلَّق بحكم الواقع" } },
+      { "id": "c", "texte": { "fr": "Elle est automatiquement radiée", "ar": "يتم حلها تلقائيًا" } },
+      { "id": "d", "texte": { "fr": "Son Président est démis", "ar": "يُعزل رئيسها" } }
+    ],
+    "bonneReponseId": "b",
+    "explication": { "fr": "Articles 2.3.c et 2.4 : perte du droit de vote puis suspension de fait jusqu'à régularisation.", "ar": "المادتان 2.3.ج و2.4: فقدان حق التصويت ثم التعليق بحكم الواقع إلى حين التسوية." },
+    "reference": { "fr": "Articles 2.3.c et 2.4, RI ONM, p. 18", "ar": "المادتان 2.3.ج و2.4 من النظام الداخلي للمنظمة الوطنية، ص. 18" }
+  },
+  {
+    "id": "onm-cotisation-q4",
+    "reglement": "onm",
+    "chapitreId": "onm-cotisation-finances",
+    "type": "qcm",
+    "essentiel": true,
+    "question": { "fr": "Avant quelle date la liste nominative des adhérents d'une OLM doit-elle être communiquée au Bureau National ?", "ar": "قبل أي تاريخ يجب إرسال القائمة الاسمية لأعضاء المنظمة المحلية إلى المكتب الوطني؟" },
+    "options": [
+      { "id": "a", "texte": { "fr": "Le 30 mai", "ar": "30 ماي" } },
+      { "id": "b", "texte": { "fr": "Le 25 mars", "ar": "25 مارس" } },
+      { "id": "c", "texte": { "fr": "Le 30 juin", "ar": "30 جوان" } },
+      { "id": "d", "texte": { "fr": "Le 31 décembre", "ar": "31 ديسمبر" } }
+    ],
+    "bonneReponseId": "a",
+    "explication": { "fr": "Article 2.3.b.", "ar": "المادة 2.3.ب." },
+    "reference": { "fr": "Article 2.3.b, RI ONM, p. 18", "ar": "المادة 2.3.ب من النظام الداخلي للمنظمة الوطنية، ص. 18" }
+  },
+  {
+    "id": "onm-cotisation-tl1",
+    "reglement": "onm",
+    "chapitreId": "onm-cotisation-finances",
+    "type": "texte_libre",
+    "essentiel": true,
+    "question": { "fr": "Décrivez l'échéancier de paiement des cotisations d'une OLM à l'ONM (deux versements).", "ar": "صف جدول دفع اشتراكات المنظمة المحلية للمنظمة الوطنية (دفعتان)." },
+    "reponseModele": {
+      "fr": "La cotisation est payée en deux versements : 50% du montant total au plus tard le 25 mars, et les 50% restants au plus tard le 30 juin.",
+      "ar": "يُدفع الاشتراك على دفعتين: 50% من المجموع في أجل أقصاه 25 مارس، والـ50% المتبقية في أجل أقصاه 30 جوان."
+    },
+    "pointsCles": [
+      { "fr": ["50% au plus tard le 25 mars", "premier versement 25 mars"], "ar": ["50% في أجل أقصاه 25 مارس", "الدفعة الأولى 25 مارس"] },
+      { "fr": ["50% au plus tard le 30 juin", "second versement 30 juin"], "ar": ["50% في أجل أقصاه 30 جوان", "الدفعة الثانية 30 جوان"] }
+    ],
+    "reference": { "fr": "Article 2.3.c, RI ONM, p. 18", "ar": "المادة 2.3.ج من النظام الداخلي للمنظمة الوطنية، ص. 18" }
+  }
+]
