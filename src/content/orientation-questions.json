@@ -1,0 +1,274 @@
+[
+  {
+    "id": "q1",
+    "type": "situation",
+    "texte": {
+      "fr": "L'OLM organise un grand événement annuel. Le Comité répartit les chantiers. Quelle partie prenez-vous en charge ?",
+      "ar": "تنظم المنظمة المحلية تظاهرة سنوية كبرى. يوزّع المكتب المهام على أعضائه. أي جانب تتولاه؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (budget, formation, commissions de travail, application du règlement), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (الميزانية، التكوين، لجان العمل، تطبيق النظام)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q1-tresorier", "posteId": "tresorier", "texte": { "fr": "Établir le budget prévisionnel de l'événement et suivre les dépenses engagées.", "ar": "وضع الميزانية التقديرية للتظاهرة وتتبع النفقات المنجزة." } },
+      { "id": "q1-vpfd", "posteId": "vpfd", "texte": { "fr": "Organiser une session de formation pour les adhérents en marge de l'événement.", "ar": "تنظيم جلسة تكوينية للأعضاء على هامش التظاهرة." } },
+      { "id": "q1-vppre", "posteId": "vppre", "texte": { "fr": "Mettre sur pied les commissions de travail dédiées à chaque aspect de l'événement.", "ar": "تشكيل لجان العمل المكلفة بمختلف جوانب التظاهرة." } },
+      { "id": "q1-cj", "posteId": "cj", "texte": { "fr": "Vérifier que le déroulement de l'événement respecte le règlement intérieur.", "ar": "التحقق من أن سير التظاهرة يحترم النظام الداخلي." } }
+    ]
+  },
+  {
+    "id": "q2",
+    "type": "situation",
+    "texte": {
+      "fr": "Plusieurs chantiers avancent en parallèle au sein du Comité. Quelle partie prenez-vous en charge ?",
+      "ar": "تتقدم عدة ملفات في آن واحد داخل المكتب. أي جانب تتولاه؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (cotisations, annuaire, dossiers de récompenses, avis au Comité), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (الاشتراكات، الدليل، ملفات المكافآت، الرأي للمكتب)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q2-tresorier", "posteId": "tresorier", "texte": { "fr": "Relancer les adhérents concernés et suivre le recouvrement des cotisations.", "ar": "متابعة الأعضاء المعنيين وتحصيل الاشتراكات المتأخرة." } },
+      { "id": "q2-vpfd", "posteId": "vpfd", "texte": { "fr": "Mettre à jour l'annuaire des adhérents pour fiabiliser les contacts.", "ar": "تحديث دليل الأعضاء لضمان دقة بيانات الاتصال." } },
+      { "id": "q2-vppre", "posteId": "vppre", "texte": { "fr": "Préparer un dossier de candidature de l'OLM à une récompense nationale.", "ar": "تحضير ملف ترشح المنظمة المحلية لمكافأة وطنية." } },
+      { "id": "q2-cj", "posteId": "cj", "texte": { "fr": "Donner un avis sur la procédure à suivre avant la prochaine Assemblée Générale.", "ar": "تقديم رأي حول الإجراء المتبع قبل الجمعية العامة القادمة." } }
+    ]
+  },
+  {
+    "id": "q3",
+    "type": "situation",
+    "texte": {
+      "fr": "L'OLM prépare sa prochaine Assemblée Générale. Quelle partie prenez-vous en charge ?",
+      "ar": "تُحضّر المنظمة المحلية لجمعيتها العامة القادمة. أي جانب تتولاه؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (rapport financier, récompenses des adhérents, moyens du programme, contrôle des candidatures), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (التقرير المالي، مكافآت الأعضاء، موارد البرنامج، مراقبة الترشحات)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q3-tresorier", "posteId": "tresorier", "texte": { "fr": "Finaliser le rapport financier de l'exercice à présenter à l'Assemblée.", "ar": "استكمال التقرير المالي للسنة لتقديمه للجمعية العامة." } },
+      { "id": "q3-vpfd", "posteId": "vpfd", "texte": { "fr": "Préparer les dossiers de récompenses pour les adhérents les plus méritants.", "ar": "تحضير ملفات مكافآت الأعضاء الأكثر تميزًا." } },
+      { "id": "q3-vppre", "posteId": "vppre", "texte": { "fr": "Définir les moyens humains, matériels et financiers du programme de l'année suivante.", "ar": "تحديد الموارد البشرية والمادية والمالية لبرنامج السنة القادمة." } },
+      { "id": "q3-cj", "posteId": "cj", "texte": { "fr": "Contrôler la régularité des candidatures déposées pour le futur Comité.", "ar": "مراقبة سلامة الترشحات المقدمة للمكتب القادم." } }
+    ]
+  },
+  {
+    "id": "q4",
+    "type": "situation",
+    "texte": {
+      "fr": "Le Comité travaille sur plusieurs dossiers de fond pour l'année. Quelle partie prenez-vous en charge ?",
+      "ar": "يعمل المكتب على عدة ملفات جوهرية للسنة. أي جانب تتولاه؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (comptes, recrutement, jumelages, amendements), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (الحسابات، الانتساب، التوأمة، التعديلات)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q4-tresorier", "posteId": "tresorier", "texte": { "fr": "Suivre les comptes et régler les dépenses courantes avec le Président.", "ar": "تتبع الحسابات وتسديد النفقات الجارية بالتعاون مع الرئيس." } },
+      { "id": "q4-vpfd", "posteId": "vpfd", "texte": { "fr": "Veiller à ce que les nouveaux adhérents recrutés suivent la procédure d'intronisation.", "ar": "التأكد من أن الأعضاء الجدد يتبعون إجراءات التنصيب." } },
+      { "id": "q4-vppre", "posteId": "vppre", "texte": { "fr": "Lancer un projet de jumelage avec une autre OLM.", "ar": "إطلاق مشروع توأمة مع منظمة محلية أخرى." } },
+      { "id": "q4-cj", "posteId": "cj", "texte": { "fr": "Recueillir et mettre en forme les amendements au règlement proposés par les adhérents.", "ar": "جمع وصياغة التعديلات على النظام الداخلي التي يقترحها الأعضاء." } }
+    ]
+  },
+  {
+    "id": "q5",
+    "type": "situation",
+    "texte": {
+      "fr": "Le Comité se réunit pour préparer les grandes orientations de l'année à venir. Quatre chantiers sont identifiés. Lequel prenez-vous en charge ?",
+      "ar": "يجتمع المكتب لتحديد التوجهات الكبرى للسنة القادمة. تم تحديد أربع مهام. أيها تتولاه؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (recherche de ressources, formation, jumelages, conformité réglementaire), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (البحث عن الموارد، التكوين، التوأمة، التوافق النظامي)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q5-tresorier", "posteId": "tresorier", "texte": { "fr": "Identifier de nouveaux partenaires financiers pour soutenir les projets de l'OLM.", "ar": "البحث عن شركاء ماليين جدد لدعم مشاريع المنظمة المحلية." } },
+      { "id": "q5-vpfd", "posteId": "vpfd", "texte": { "fr": "Préparer le contenu d'une formation destinée aux adhérents impliqués dans ces projets.", "ar": "تحضير محتوى تكوين موجه للأعضاء المشاركين في هذه المشاريع." } },
+      { "id": "q5-vppre", "posteId": "vppre", "texte": { "fr": "Construire un projet d'échange avec une organisation locale ou internationale.", "ar": "بناء مشروع تبادل مع منظمة محلية أو دولية." } },
+      { "id": "q5-cj", "posteId": "cj", "texte": { "fr": "Vérifier la conformité de ces projets avec le règlement intérieur.", "ar": "التحقق من توافق هذه المشاريع مع النظام الداخلي." } }
+    ]
+  },
+  {
+    "id": "q6",
+    "type": "situation",
+    "texte": {
+      "fr": "Le Comité se réunit pour faire le point sur plusieurs chantiers en cours. Lequel prenez-vous en charge ?",
+      "ar": "يجتمع المكتب لتقييم عدة ملفات جارية. أي جانب تتولاه؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (comptes, cohésion entre adhérents, partenariats, avis au Comité), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (الحسابات، التقارب بين الأعضاء، الشراكات، الرأي للمكتب)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q6-tresorier", "posteId": "tresorier", "texte": { "fr": "Mettre à jour le tableau de suivi des dépenses de l'OLM.", "ar": "تحديث جدول تتبع نفقات المنظمة المحلية." } },
+      { "id": "q6-vpfd", "posteId": "vpfd", "texte": { "fr": "Organiser un temps convivial pour mieux connaître les nouveaux adhérents.", "ar": "تنظيم لقاء ودي للتعرف بشكل أفضل على الأعضاء الجدد." } },
+      { "id": "q6-vppre", "posteId": "vppre", "texte": { "fr": "Monter un partenariat avec une structure locale pour un futur projet.", "ar": "بناء شراكة مع هيكل محلي من أجل مشروع مستقبلي." } },
+      { "id": "q6-cj", "posteId": "cj", "texte": { "fr": "Donner un avis sur un point de règlement resté en suspens.", "ar": "تقديم رأي حول نقطة نظامية لم تُحسم بعد." } }
+    ]
+  },
+  {
+    "id": "q7",
+    "type": "situation",
+    "texte": {
+      "fr": "Le programme annuel est prêt ; le Comité passe à sa mise en œuvre. Quelle partie prenez-vous en charge ?",
+      "ar": "برنامج السنة جاهز، وينتقل المكتب إلى تنفيذه. أي جانب تتولاه؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (budget, annuaire, promotion du programme, conformité réglementaire), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (الميزانية، الدليل، الترويج للبرنامج، التوافق النظامي)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q7-tresorier", "posteId": "tresorier", "texte": { "fr": "Suivre l'exécution du budget alloué à chaque action du programme.", "ar": "تتبع تنفيذ الميزانية المخصصة لكل نشاط من البرنامج." } },
+      { "id": "q7-vpfd", "posteId": "vpfd", "texte": { "fr": "Mettre à jour l'annuaire des adhérents qui participeront aux actions.", "ar": "تحديث دليل الأعضاء الذين سيشاركون في الأنشطة." } },
+      { "id": "q7-vppre", "posteId": "vppre", "texte": { "fr": "Assurer la promotion du programme auprès des adhérents et des partenaires.", "ar": "ضمان الترويج للبرنامج لدى الأعضاء والشركاء." } },
+      { "id": "q7-cj", "posteId": "cj", "texte": { "fr": "Contrôler que les actions prévues restent conformes au règlement intérieur.", "ar": "التحقق من أن الأنشطة المبرمجة تبقى متوافقة مع النظام الداخلي." } }
+    ]
+  },
+  {
+    "id": "q8",
+    "type": "situation",
+    "texte": {
+      "fr": "Le Comité fait le point en début d'année sur les priorités à traiter. Quatre pistes sont proposées. Laquelle suivez-vous ?",
+      "ar": "يقيّم المكتب في بداية السنة أولوياته. تم اقتراح أربعة محاور. أيها تتابعه؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (budget, formation, commissions de travail, statuts et règlements), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (الميزانية، التكوين، لجان العمل، الأنظمة الأساسية والداخلية)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q8-tresorier", "posteId": "tresorier", "texte": { "fr": "Mettre en place un tableau de bord budgétaire pour l'année.", "ar": "إعداد لوحة متابعة للميزانية الخاصة بالسنة." } },
+      { "id": "q8-vpfd", "posteId": "vpfd", "texte": { "fr": "Construire le plan de formation de l'année avec le CRF.", "ar": "بناء برنامج التكوين السنوي بالتعاون مع الدائرة الجهوية للتكوين." } },
+      { "id": "q8-vppre", "posteId": "vppre", "texte": { "fr": "Préparer les premières commissions de travail du programme annuel.", "ar": "تحضير أولى لجان العمل الخاصة بالبرنامج السنوي." } },
+      { "id": "q8-cj", "posteId": "cj", "texte": { "fr": "Relire les statuts et règlements pour en rappeler les points clés.", "ar": "مراجعة الأنظمة الأساسية والداخلية للتذكير بأهم نقاطها." } }
+    ]
+  },
+  {
+    "id": "q9",
+    "type": "situation",
+    "texte": {
+      "fr": "À mi-mandat, le Comité évalue l'avancement de plusieurs chantiers. Lequel suivez-vous de près ?",
+      "ar": "في منتصف المأمورية، يقيّم المكتب تقدم عدة ملفات. أيها تتابعه عن قرب؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (cotisations, formation, partenariats, application du règlement), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (الاشتراكات، التكوين، الشراكات، تطبيق النظام)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q9-tresorier", "posteId": "tresorier", "texte": { "fr": "Vérifier l'état des cotisations encaissées à ce stade de l'année.", "ar": "التحقق من وضعية الاشتراكات المحصّلة في هذه المرحلة من السنة." } },
+      { "id": "q9-vpfd", "posteId": "vpfd", "texte": { "fr": "Faire le bilan des formations organisées depuis le début de l'année.", "ar": "تقييم التكوينات التي نُظّمت منذ بداية السنة." } },
+      { "id": "q9-vppre", "posteId": "vppre", "texte": { "fr": "Évaluer l'avancement des projets de partenariat actuellement en cours.", "ar": "تقييم تقدم مشاريع الشراكة الجارية حاليًا." } },
+      { "id": "q9-cj", "posteId": "cj", "texte": { "fr": "Vérifier que les décisions prises jusqu'ici respectent le règlement.", "ar": "التحقق من أن القرارات المتخذة إلى حد الآن تحترم النظام الداخلي." } }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "situation",
+    "texte": {
+      "fr": "Le Comité se répartit la préparation des documents pour la prochaine réunion. Laquelle préparez-vous ?",
+      "ar": "يوزّع المكتب تحضير الوثائق للاجتماع القادم. أيها تحضّره؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (rapport financier, formation, démarches partenariales, avis au Comité), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (التقرير المالي، التكوين، المساعي مع الشركاء، الرأي للمكتب)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q10-tresorier", "posteId": "tresorier", "texte": { "fr": "Préparer le point sur les dépenses et les recettes du trimestre.", "ar": "تحضير وضعية النفقات والمداخيل الخاصة بالثلاثية." } },
+      { "id": "q10-vpfd", "posteId": "vpfd", "texte": { "fr": "Préparer la liste des adhérents formés et de ceux restant à former.", "ar": "تحضير قائمة الأعضاء الذين تلقوا تكوينًا والباقي تكوينهم." } },
+      { "id": "q10-vppre", "posteId": "vppre", "texte": { "fr": "Préparer le bilan des démarches menées auprès des partenaires.", "ar": "تحضير حصيلة المساعي المنجزة لدى الشركاء." } },
+      { "id": "q10-cj", "posteId": "cj", "texte": { "fr": "Préparer un avis sur une question de règlement soulevée au dernier Comité.", "ar": "تحضير رأي حول نقطة نظامية أثيرت في آخر اجتماع للمكتب." } }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "situation",
+    "texte": {
+      "fr": "Un nouveau projet est proposé au Comité. Chacun l'examine sous un angle différent avant de le valider. Quel angle prenez-vous ?",
+      "ar": "يُعرض مشروع جديد على المكتب. يدرسه كل عضو من زاوية مختلفة قبل المصادقة عليه. أي زاوية تتولاها؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (ressources, formation, partenariats, conformité réglementaire), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (الموارد، التكوين، الشراكات، التوافق النظامي)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q11-tresorier", "posteId": "tresorier", "texte": { "fr": "Examiner son coût et les moyens financiers nécessaires à sa réalisation.", "ar": "دراسة كلفته والموارد المالية اللازمة لتنفيذه." } },
+      { "id": "q11-vpfd", "posteId": "vpfd", "texte": { "fr": "Examiner les besoins de formation qu'il implique pour les adhérents concernés.", "ar": "دراسة حاجيات التكوين التي يتطلبها لدى الأعضاء المعنيين." } },
+      { "id": "q11-vppre", "posteId": "vppre", "texte": { "fr": "Examiner les partenaires externes à associer pour le mener à bien.", "ar": "دراسة الشركاء الخارجيين الذين يجب إشراكهم لإنجاحه." } },
+      { "id": "q11-cj", "posteId": "cj", "texte": { "fr": "Examiner sa conformité avec les statuts et le règlement intérieur.", "ar": "دراسة توافقه مع الأنظمة الأساسية والنظام الداخلي." } }
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "situation",
+    "texte": {
+      "fr": "En fin d'année, le Comité prépare la transmission du dossier au futur Comité. Quelle partie préparez-vous ?",
+      "ar": "في نهاية السنة، يُحضّر المكتب ملف تسليم المهام للمكتب القادم. أي جزء من الملف تحضّره؟"
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM (passation, annuaire, bilan des projets, obligations réglementaires), p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية (تسليم المهام، الدليل، حصيلة المشاريع، الالتزامات النظامية)، ص. 28-29"
+    },
+    "options": [
+      { "id": "q12-tresorier", "posteId": "tresorier", "texte": { "fr": "Préparer les comptes et les documents financiers à transmettre.", "ar": "تحضير الحسابات والوثائق المالية المقرر تسليمها." } },
+      { "id": "q12-vpfd", "posteId": "vpfd", "texte": { "fr": "Préparer l'annuaire des adhérents et le bilan des formations de l'année.", "ar": "تحضير دليل الأعضاء وحصيلة تكوينات السنة." } },
+      { "id": "q12-vppre", "posteId": "vppre", "texte": { "fr": "Préparer le bilan des projets et partenariats menés dans l'année.", "ar": "تحضير حصيلة المشاريع والشراكات التي تمت خلال السنة." } },
+      { "id": "q12-cj", "posteId": "cj", "texte": { "fr": "Vérifier que le dossier transmis respecte les obligations prévues par le règlement.", "ar": "التحقق من أن الملف المسلَّم يستجيب للالتزامات التي يحددها النظام الداخلي." } }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "preference",
+    "texte": {
+      "fr": "Si vous deviez suivre un seul dossier toute l'année, lequel choisiriez-vous ?",
+      "ar": "لو كان عليك متابعة ملف واحد فقط طوال السنة، أي ملف تختاره؟"
+    },
+    "options": [
+      { "id": "q13-tresorier", "posteId": "tresorier", "texte": { "fr": "Le suivi des cotisations et des comptes de l'OLM.", "ar": "متابعة اشتراكات وحسابات المنظمة المحلية." } },
+      { "id": "q13-vpfd", "posteId": "vpfd", "texte": { "fr": "L'annuaire des adhérents et leur accompagnement.", "ar": "دليل الأعضاء ومرافقتهم." } },
+      { "id": "q13-vppre", "posteId": "vppre", "texte": { "fr": "Les partenariats et les projets avec d'autres organisations.", "ar": "الشراكات والمشاريع مع منظمات أخرى." } },
+      { "id": "q13-cj", "posteId": "cj", "texte": { "fr": "La conformité des décisions du Comité avec le règlement.", "ar": "توافق قرارات المكتب مع النظام الداخلي." } }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "competence",
+    "texte": {
+      "fr": "Quelle compétence décrit le mieux votre point fort ?",
+      "ar": "أي كفاءة تصف نقطة قوتك بشكل أفضل؟"
+    },
+    "options": [
+      { "id": "q14-tresorier", "posteId": "tresorier", "texte": { "fr": "La rigueur dans la gestion des chiffres et des documents comptables.", "ar": "الدقة في التعامل مع الأرقام والوثائق المحاسبية." } },
+      { "id": "q14-vpfd", "posteId": "vpfd", "texte": { "fr": "La pédagogie et l'envie de transmettre.", "ar": "حب التعليم والرغبة في نقل المعرفة." } },
+      { "id": "q14-vppre", "posteId": "vppre", "texte": { "fr": "La créativité et le réseau pour monter des partenariats.", "ar": "الإبداع والعلاقات اللازمة لبناء الشراكات." } },
+      { "id": "q14-cj", "posteId": "cj", "texte": { "fr": "La capacité d'analyse et le souci du respect des règles.", "ar": "القدرة على التحليل والحرص على احترام القواعد." } }
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "competence",
+    "texte": {
+      "fr": "Dans un projet d'équipe, quel rôle prenez-vous naturellement ?",
+      "ar": "في مشروع جماعي، أي دور تأخذه بشكل طبيعي؟"
+    },
+    "options": [
+      { "id": "q15-tresorier", "posteId": "tresorier", "texte": { "fr": "Celui qui tient les comptes et alerte sur le budget.", "ar": "من يتابع الحسابات وينبّه إلى وضعية الميزانية." } },
+      { "id": "q15-vpfd", "posteId": "vpfd", "texte": { "fr": "Celui qui forme et accompagne les autres membres.", "ar": "من يكوّن الآخرين ويرافقهم." } },
+      { "id": "q15-vppre", "posteId": "vppre", "texte": { "fr": "Celui qui va chercher des partenaires et fait connaître le projet.", "ar": "من يبحث عن شركاء ويُعرّف بالمشروع." } },
+      { "id": "q15-cj", "posteId": "cj", "texte": { "fr": "Celui qui vérifie que tout est fait dans les règles.", "ar": "من يتحقق من أن كل شيء يتم وفق القواعد." } }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "competence",
+    "texte": {
+      "fr": "Quel exercice vous met le plus à l'aise ?",
+      "ar": "أي تمرين تشعر فيه بأكبر راحة؟"
+    },
+    "options": [
+      { "id": "q16-tresorier", "posteId": "tresorier", "texte": { "fr": "Construire un tableau de suivi financier.", "ar": "إعداد جدول لمتابعة الوضعية المالية." } },
+      { "id": "q16-vpfd", "posteId": "vpfd", "texte": { "fr": "Préparer le contenu d'une formation.", "ar": "تحضير محتوى تكوين." } },
+      { "id": "q16-vppre", "posteId": "vppre", "texte": { "fr": "Démarcher un partenaire pour un projet.", "ar": "التواصل مع شريك من أجل مشروع." } },
+      { "id": "q16-cj", "posteId": "cj", "texte": { "fr": "Relire un texte pour vérifier sa conformité à un règlement.", "ar": "مراجعة نص للتحقق من توافقه مع قاعدة معينة." } }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-jci-blue-50: #eef3fb;
+  --color-jci-blue-100: #d7e3f6;
+  --color-jci-blue-200: #b3c9ec;
+  --color-jci-blue-300: #85a7de;
+  --color-jci-blue-400: #5a84d0;
+  --color-jci-blue-500: #3864bf;
+  --color-jci-blue-600: #294a9e;
+  --color-jci-blue-700: #1f3a80;
+  --color-jci-blue-800: #1a2f65;
+  --color-jci-blue-900: #152551;
+
+  --font-sans: "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #152551;
+}
+
+html[dir="rtl"] {
+  font-family: "Inter", "Noto Kufi Arabic", system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-jci-blue-500);
+  outline-offset: 2px;
+}

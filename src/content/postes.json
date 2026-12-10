@@ -1,0 +1,125 @@
+[
+  {
+    "id": "president",
+    "statut": "elu",
+    "nom": { "fr": "Président", "ar": "الرئيس" },
+    "responsabilites": {
+      "fr": "Représente l'OLM auprès de la JCET et dans tous les actes de la vie civile et judiciaire. Ordonne les dépenses après approbation du Comité et peut déléguer des missions. Préside les réunions du Comité et les Assemblées Générales. Favorise la formation et les contacts entre adhérents, et propose les récompenses aux adhérents méritants.",
+      "ar": "يمثل المنظمة المحلية لدى الغرفة الاقتصادية للشبان بتونس (JCET) وفي جميع التصرفات المدنية والقضائية. يأمر بالنفقات بعد موافقة المكتب، ويمكنه تفويض بعض المهام. يرأس اجتماعات المكتب والجمعيات العامة. يشجع التكوين والتواصل بين الأعضاء، ويقترح مكافآت الأعضاء المتميزين."
+    },
+    "conditions": {
+      "fr": "Être membre régulièrement inscrit à une OLM. Avoir au moins 3 ans d'ancienneté à la JCET (sauf dérogation pour les nouvelles OLM qui n'ont pas cette ancienneté). Avoir été membre du bureau local pendant au moins une année entière (deux ans au maximum). Avoir été directeur d'action locale. Avoir participé à au moins une Assemblée Générale et une réunion trimestrielle de la JCET.",
+      "ar": "أن يكون عضوًا منتسبًا بصفة منتظمة إلى منظمة محلية. أن يكون له أقدمية لا تقل عن 3 سنوات في الغرفة الاقتصادية للشبان بتونس (باستثناء المنظمات المحلية الجديدة التي لم تبلغ هذه الأقدمية). أن يكون قد شغل منصبًا في المكتب المحلي لمدة سنة كاملة على الأقل (وسنتين كحد أقصى). أن يكون قد كان مديرًا لعمل محلي. أن يكون قد شارك في جمعية عامة واحدة على الأقل وفي اجتماع فصلي واحد على الأقل للغرفة الاقتصادية للشبان بتونس."
+    },
+    "reference": {
+      "fr": "Articles 5 et 6.1, Règlement intérieur de l'OLM, p. 28-29",
+      "ar": "المادة 5 والمادة 6.1 من النظام الداخلي للمنظمة المحلية، ص. 28-29"
+    }
+  },
+  {
+    "id": "secretaire_general",
+    "statut": "elu",
+    "nom": { "fr": "Secrétaire Général", "ar": "الكاتب العام" },
+    "responsabilites": {
+      "fr": "Responsable de tous les travaux de secrétariat. Assure la diffusion des documents aux adhérents. Établit avec le Président les ordres du jour des Assemblées Générales et des réunions de Comité, en assure le secrétariat de séance et diffuse les procès-verbaux. Organise la logistique des réunions. Établit le rapport moral en fin d'exercice.",
+      "ar": "مسؤول عن جميع أعمال الكتابة. يتولى نشر الوثائق على الأعضاء. يُعِدّ مع الرئيس جدول أعمال الجمعيات العامة واجتماعات المكتب، ويتولى كتابة محاضر الجلسات ونشرها. ينظم الجوانب اللوجستية للاجتماعات. يُعِدّ التقرير الأخلاقي في نهاية السنة."
+    },
+    "conditions": {
+      "fr": "Le règlement intérieur ne fixe aucune condition particulière pour ce poste, au-delà des conditions générales d'adhérent (Article 3).",
+      "ar": "لا يحدد النظام الداخلي أي شرط خاص لهذا المنصب، بخلاف الشروط العامة للانتساب (المادة 3)."
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM, p. 28-29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 28-29"
+    }
+  },
+  {
+    "id": "tresorier",
+    "statut": "elu",
+    "nom": { "fr": "Trésorier", "ar": "أمين المال" },
+    "responsabilites": {
+      "fr": "Tient régulièrement les comptes de l'OLM et règle les dépenses conjointement avec le Président. Propose en début d'exercice un budget d'activité et de fonctionnement, et en assure l'exécution. Gère les cotisations et recherche de nouvelles ressources. En fin d'exercice, établit le rapport financier et transmet documents et biens au trésorier élu au plus tard le 31 décembre.",
+      "ar": "يتولى بصفة منتظمة مسك حسابات المنظمة المحلية، ويُسدد النفقات بالتعاون مع الرئيس. يقترح في بداية السنة ميزانية للنشاط والتسيير ويتولى تنفيذها. يدير الاشتراكات ويبحث عن موارد جديدة. في نهاية السنة، يُعِدّ التقرير المالي ويسلم الوثائق والممتلكات لأمين المال المنتخب في موفى شهر ديسمبر على أقصى تقدير."
+    },
+    "conditions": {
+      "fr": "Le règlement intérieur ne fixe aucune condition particulière pour ce poste, au-delà des conditions générales d'adhérent (Article 3).",
+      "ar": "لا يحدد النظام الداخلي أي شرط خاص لهذا المنصب، بخلاف الشروط العامة للانتساب (المادة 3)."
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM, p. 29",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 29"
+    }
+  },
+  {
+    "id": "vp_formation_developpement",
+    "statut": "elu",
+    "nom": { "fr": "VP Formation et Développement", "ar": "نائب الرئيس المكلف بالتكوين والتنمية" },
+    "responsabilites": {
+      "fr": "Élabore le programme de formation voté par l'Assemblée, en assure l'exécution et le suivi avec le CRF et l'INF. Responsable de l'organisation des cours et séminaires. Participe aux assises nationales du CNF. Chargé du développement de l'effectif : tient à jour l'annuaire des adhérents, veille aux règles de recrutement et d'intronisation. Favorise les contacts entre adhérents et propose les récompenses aux adhérents méritants.",
+      "ar": "يضع برنامج التكوين الذي توافق عليه الجمعية، ويتولى تنفيذه وتتبعه بالتعاون مع الدائرة الجهوية للتكوين (CRF) والمعهد الوطني للتكوين (INF). مسؤول عن تنظيم الدورات والندوات التكوينية. يشارك في الملتقيات الوطنية للمجلس الوطني للتكوين (CNF). مكلف بتنمية عدد الأعضاء كمًا وكيفًا: يحدّث دليل الأعضاء، ويراقب احترام قواعد الانتساب وإجراءات التنصيب. يشجع التواصل بين الأعضاء ويقترح مكافآت الأعضاء المتميزين."
+    },
+    "conditions": {
+      "fr": "Être membre régulièrement inscrit à une OLM. Avoir au moins 2 ans d'ancienneté à la JCET. Avoir été membre de la commission. Avoir participé à au moins une Assemblée Générale de la JCET. Ne pas avoir déjà exercé plus de deux mandats de Vice-Président local.",
+      "ar": "أن يكون عضوًا منتسبًا بصفة منتظمة إلى منظمة محلية. أن يكون له أقدمية لا تقل عن سنتين في الغرفة الاقتصادية للشبان بتونس. أن يكون قد كان عضوًا في لجنة. أن يكون قد شارك في جمعية عامة واحدة على الأقل للغرفة الاقتصادية للشبان بتونس. ألا يكون قد شغل أكثر من ولايتين كنائب رئيس محلي."
+    },
+    "reference": {
+      "fr": "Articles 5 et 6.2, Règlement intérieur de l'OLM, p. 28-29",
+      "ar": "المادة 5 والمادة 6.2 من النظام الداخلي للمنظمة المحلية، ص. 28-29"
+    }
+  },
+  {
+    "id": "vp_programmes_relations_exterieures",
+    "statut": "elu",
+    "nom": { "fr": "VP Programmes et Relations Extérieures", "ar": "نائب الرئيس المكلف بالبرامج والعلاقات الخارجية" },
+    "responsabilites": {
+      "fr": "Définit les orientations du programme d'activité, en priorité sur les actions engagées par le Comité sortant, et propose les moyens nécessaires à leur réussite. Soumet le programme à l'approbation de la première Assemblée Générale périodique et met en place les commissions de travail correspondantes. Prépare les dossiers de récompenses de l'OLM auprès de la JCET et de la JCI. Favorise l'esprit d'internationalisme : jumelages et échanges avec d'autres OLM.",
+      "ar": "يحدد توجهات برنامج النشاط، مع إعطاء الأولوية للأعمال التي بدأها المكتب السابق، ويقترح الوسائل اللازمة لإنجاحها. يعرض البرنامج على أول جمعية عامة دورية للموافقة عليه، ويُشكّل لجان العمل المتعلقة بكل نشاط. يُعِدّ ملفات مكافآت المنظمة المحلية لدى الغرفة الاقتصادية للشبان بتونس والغرفة الشبابية الدولية (JCI). يشجع روح الانفتاح الدولي من خلال التوأمة والتبادل مع منظمات محلية أخرى."
+    },
+    "conditions": {
+      "fr": "Mêmes conditions générales que les Vice-Présidents (voir VP Formation et Développement).",
+      "ar": "نفس الشروط العامة للنواب (انظر نائب الرئيس المكلف بالتكوين والتنمية)."
+    },
+    "reference": {
+      "fr": "Articles 5 et 6.2, Règlement intérieur de l'OLM, p. 28-29",
+      "ar": "المادة 5 والمادة 6.2 من النظام الداخلي للمنظمة المحلية، ص. 28-29"
+    }
+  },
+  {
+    "id": "conseiller_juridique",
+    "statut": "designe",
+    "nom": { "fr": "Conseiller Juridique", "ar": "المستشار القانوني" },
+    "designation": {
+      "fr": "Poste désigné par le Président de l'OLM nouvellement élu, avec l'approbation du Comité — il n'est pas soumis à candidature ni à élection.",
+      "ar": "منصب يُعيّنه رئيس المنظمة المحلية المنتخب حديثًا، بموافقة المكتب — لا يخضع لترشح أو انتخاب."
+    },
+    "responsabilites": {
+      "fr": "Veille à l'application des statuts et règlements au sein du Comité local. Donne son avis au Comité, à l'Assemblée Générale et aux adhérents. Recueille et met en forme les amendements aux statuts et au règlement intérieur proposés par les adhérents. Contrôle la régularité des candidatures au Comité de l'OLM.",
+      "ar": "يسهر على تطبيق الأنظمة الأساسية والداخلية داخل المكتب المحلي. يقدم رأيه للمكتب والجمعية العامة والأعضاء. يجمع ويُصيغ التعديلات على الأنظمة الأساسية والداخلية التي يقترحها الأعضاء. يراقب سلامة الترشحات لمكتب المنظمة المحلية."
+    },
+    "conditions": {
+      "fr": "Doit justifier d'au moins 3 ans d'ancienneté à la JCET et d'une année de responsabilité élective.",
+      "ar": "يجب أن يكون له أقدمية لا تقل عن 3 سنوات في الغرفة الاقتصادية للشبان بتونس، وسنة واحدة من المسؤولية الانتخابية."
+    },
+    "reference": {
+      "fr": "Articles 5 et 6.3, Règlement intérieur de l'OLM, p. 29-30",
+      "ar": "المادة 5 والمادة 6.3 من النظام الداخلي للمنظمة المحلية، ص. 29-30"
+    }
+  },
+  {
+    "id": "past_president",
+    "statut": "de_droit",
+    "nom": { "fr": "Past-Président", "ar": "الرئيس السابق" },
+    "responsabilites": {
+      "fr": "Membre de droit du Comité, il incarne la continuité de l'OLM. Transmet ses pouvoirs ainsi que les biens de l'OLM au nouveau Comité au plus tard le 31 décembre de l'année civile.",
+      "ar": "عضو بحكم القانون في المكتب، يمثل استمرارية المنظمة المحلية. يسلم صلاحياته وممتلكات المنظمة المحلية إلى المكتب الجديد في موفى شهر ديسمبر من السنة الميلادية على أقصى تقدير."
+    },
+    "conditions": {
+      "fr": "Aucune condition d'éligibilité : ce poste revient automatiquement au Président sortant, sans élection ni désignation.",
+      "ar": "لا يوجد أي شرط للترشح: هذا المنصب يُسنَد تلقائيًا للرئيس المنتهية ولايته، دون ترشح أو تعيين."
+    },
+    "reference": {
+      "fr": "Article 5, Règlement intérieur de l'OLM, p. 28",
+      "ar": "المادة 5 من النظام الداخلي للمنظمة المحلية، ص. 28"
+    }
+  }
+]
