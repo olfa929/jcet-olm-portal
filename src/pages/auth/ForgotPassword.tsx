@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { supabase } from '../../lib/supabase'
+import { AuthLayout } from '../../components/AuthLayout'
 
 export function ForgotPassword() {
   const { t } = useTranslation()
@@ -20,31 +21,26 @@ export function ForgotPassword() {
   }
 
   return (
-    <div className="mx-auto max-w-sm px-4 py-10">
-      <h1 className="mb-6 text-2xl font-semibold text-jci-blue-900">{t('auth.login.forgot')}</h1>
+    <AuthLayout title={t('auth.login.forgot')}>
       {sent ? (
-        <p className="text-sm">{t('auth.forgot.sent')}</p>
+        <p className="text-sm text-jci-blue-800">{t('auth.forgot.sent')}</p>
       ) : (
         <form onSubmit={handleSubmit} className="flex flex-col gap-4">
-          <label className="flex flex-col gap-1 text-sm">
-            {t('auth.login.email')}
+          <label>
+            <span className="field-label">{t('auth.login.email')}</span>
             <input
               type="email"
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="rounded border border-jci-blue-200 px-3 py-2"
+              className="field-input"
             />
           </label>
-          <button
-            type="submit"
-            disabled={submitting}
-            className="rounded bg-jci-blue-700 px-4 py-2 font-medium text-white disabled:opacity-60"
-          >
+          <button type="submit" disabled={submitting} className="btn-primary btn-arrow">
             {t('auth.forgot.submit')}
           </button>
         </form>
       )}
-    </div>
+    </AuthLayout>
   )
 }

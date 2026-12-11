@@ -1,18 +1,26 @@
 @import "tailwindcss";
 
 @theme {
-  --color-jci-blue-50: #eef3fb;
-  --color-jci-blue-100: #d7e3f6;
-  --color-jci-blue-200: #b3c9ec;
-  --color-jci-blue-300: #85a7de;
-  --color-jci-blue-400: #5a84d0;
-  --color-jci-blue-500: #3864bf;
-  --color-jci-blue-600: #294a9e;
-  --color-jci-blue-700: #1f3a80;
-  --color-jci-blue-800: #1a2f65;
-  --color-jci-blue-900: #152551;
+  /* Échelle bleue JCI, ancrée sur #0097D7 à l'étage 700 (c'est la couleur de
+     marque exacte) : le reste de l'app utilise déjà bg-jci-blue-700 comme
+     couleur "primaire" pour tous les boutons, donc ce seul fichier met à
+     jour toute l'appli sans retoucher chaque page une par une. */
+  --color-jci-blue-50: #f2fafd;
+  --color-jci-blue-100: #dcf0f9;
+  --color-jci-blue-200: #b8e0f2;
+  --color-jci-blue-300: #7fc4ea;
+  --color-jci-blue-400: #3daedd;
+  --color-jci-blue-500: #1aa0dc;
+  --color-jci-blue-600: #0082bb;
+  --color-jci-blue-700: #0097d7;
+  --color-jci-blue-800: #006894;
+  --color-jci-blue-900: #130f2d;
 
-  --font-sans: "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+  --color-navy: #130f2d;
+  --color-teal: #5bbfba;
+  --color-footer: #f2f2f2;
+
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Arabic", system-ui, "Segoe UI", sans-serif;
 }
 
 html {
@@ -22,14 +30,174 @@ html {
 body {
   margin: 0;
   background: #ffffff;
-  color: #152551;
+  color: #111111;
 }
 
-html[dir="rtl"] {
-  font-family: "Inter", "Noto Kufi Arabic", system-ui, sans-serif;
+h1,
+h2,
+h3 {
+  font-weight: 800;
 }
 
 :focus-visible {
   outline: 2px solid var(--color-jci-blue-500);
   outline-offset: 2px;
+}
+
+/* Espace réservé à la nav mobile fixe en bas d'écran. */
+.page-content {
+  padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
+}
+@media (min-width: 768px) {
+  .page-content {
+    padding-bottom: 0;
+  }
+}
+
+@layer components {
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    border-radius: 5px;
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .btn:disabled,
+  .btn-primary:disabled,
+  .btn-secondary:disabled,
+  .btn-ghost:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+  .btn-primary {
+    @apply bg-jci-blue-700 text-white hover:bg-jci-blue-800;
+  }
+  .btn-secondary {
+    @apply border border-jci-blue-200 text-jci-blue-700 hover:bg-jci-blue-50;
+  }
+  .btn-ghost {
+    @apply text-jci-blue-700 hover:bg-jci-blue-50;
+  }
+  /* Flèche montante ↗ sur les actions principales, en plus du texte. */
+  .btn-arrow::after {
+    content: "↗";
+  }
+
+  .card {
+    @apply rounded-xl border border-jci-blue-100 bg-white p-4 shadow-sm;
+  }
+
+  .field-label {
+    @apply mb-1 block text-sm font-medium text-jci-blue-900;
+  }
+  .field-input {
+    @apply w-full rounded-[5px] border border-jci-blue-200 px-3 py-2.5 text-base text-jci-blue-900 placeholder:text-jci-blue-300 focus:border-jci-blue-500;
+  }
+
+  .badge,
+  .badge-info,
+  .badge-success,
+  .badge-warning {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 9999px;
+    padding: 0.125rem 0.625rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+  }
+  .badge-info {
+    @apply bg-jci-blue-50 text-jci-blue-700;
+  }
+  .badge-success {
+    @apply bg-green-50 text-green-800;
+  }
+  .badge-warning {
+    @apply bg-amber-50 text-amber-800;
+  }
+
+  .progress-track {
+    @apply h-2 w-full overflow-hidden rounded-full bg-jci-blue-100;
+  }
+  .progress-fill {
+    @apply h-full rounded-full bg-jci-blue-700 transition-[width];
+  }
+
+  /* --- Hero plein écran en haut de chaque page --- */
+  .hero {
+    background-color: var(--color-navy);
+    border-bottom-left-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+    padding: 2.5rem 1.25rem 3rem;
+    color: #ffffff;
+  }
+  @media (min-width: 768px) {
+    .hero {
+      padding: 3.5rem 2rem 4rem;
+    }
+  }
+  .hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .hero-title {
+    font-weight: 800;
+    color: #ffffff;
+  }
+
+  /* Rangée de tirets parallélogrammes, sarcelle -> bleu, en CSS pur. */
+  .hero-dashes {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+  }
+  .hero-dashes span {
+    display: block;
+    width: 2.25rem;
+    height: 0.5rem;
+    transform: skewX(-20deg);
+    background: var(--color-teal);
+  }
+  .hero-dashes span:nth-child(1) {
+    background: var(--color-teal);
+  }
+  .hero-dashes span:nth-child(2) {
+    background: color-mix(in srgb, var(--color-teal) 55%, var(--color-jci-blue-700));
+  }
+  .hero-dashes span:nth-child(3) {
+    background: color-mix(in srgb, var(--color-teal) 25%, var(--color-jci-blue-700));
+  }
+  .hero-dashes span:nth-child(4) {
+    background: var(--color-jci-blue-700);
+  }
+  .hero-dashes span:nth-child(5) {
+    background: var(--color-jci-blue-800);
+  }
+
+  /* --- Panneau bleu pâle sous le hero --- */
+  .panel {
+    background-color: var(--color-jci-blue-50);
+    border: 1px solid var(--color-jci-blue-200);
+    border-radius: 1.25rem;
+    padding: 2rem 1.25rem;
+  }
+  .panel-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .panel-title {
+    font-weight: 800;
+    color: var(--color-navy);
+    text-align: center;
+  }
+  .panel-subtitle {
+    text-align: center;
+    color: var(--color-jci-blue-800);
+  }
 }

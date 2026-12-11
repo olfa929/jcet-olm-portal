@@ -7,6 +7,7 @@ import { matchKeywords, type KeywordMatchResult } from '../../lib/textMatching'
 import { fetchProgressMap, recordAttempt } from '../../lib/revisionProgressStore'
 import type { QuestionProgress } from '../../lib/revisionProgress'
 import type { RevisionQuestion } from '../../types/revision'
+import { CheckCircleIcon, XCircleIcon } from '../icons'
 
 export function QuestionRunner({ questions, onFinish }: { questions: RevisionQuestion[]; onFinish: () => void }) {
   const { t } = useTranslation()
@@ -102,148 +103,184 @@ export function QuestionRunner({ questions, onFinish }: { questions: RevisionQue
 
   if (currentIndex >= questions.length) {
     return (
-      <div className="mx-auto max-w-2xl px-4 py-10 text-center">
-        <h1 className="mb-2 text-xl font-semibold text-jci-blue-900">{t('revision.summary.title')}</h1>
-        <p className="mb-6 text-jci-blue-700">
-          {t('revision.summary.score', { correct: correctCount, total: questions.length })}
-        </p>
-        <button type="button" onClick={onFinish} className="rounded bg-jci-blue-700 px-4 py-2 text-white">
-          {t('revision.finish')}
-        </button>
+      <div>
+        <div className="hero">
+          <div className="hero-inner text-center">
+            <h1 className="hero-title text-2xl md:text-3xl">{t('revision.summary.title')}</h1>
+          </div>
+        </div>
+        <div className="px-4 py-10 text-center">
+          <div className="panel">
+            <div className="panel-inner max-w-md">
+              <p className="mb-6 text-lg text-jci-blue-800">
+                {t('revision.summary.score', { correct: correctCount, total: questions.length })}
+              </p>
+              <button type="button" onClick={onFinish} className="btn-primary btn-arrow">
+                {t('revision.finish')}
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
     )
   }
 
   return (
-    <div className="mx-auto max-w-2xl px-4 py-10">
-      <p className="mb-2 text-sm text-jci-blue-500">
-        {t('revision.question', { current: currentIndex + 1, total: questions.length })}
-      </p>
-      <h1 className="mb-4 text-lg font-semibold text-jci-blue-900">{question.question[lang]}</h1>
-
-      {question.type === 'qcm' && (
-        <div className="flex flex-col gap-2">
-          {shuffledOptions.map((opt) => {
-            const isSelected = selectedOptionId === opt.id
-            const isCorrectOption = opt.id === question.bonneReponseId
-            let style = 'border-jci-blue-200 text-jci-blue-800'
-            if (qcmAnswered && isCorrectOption) style = 'border-green-600 bg-green-50 text-green-900'
-            else if (qcmAnswered && isSelected) style = 'border-red-500 bg-red-50 text-red-900'
-
-            return (
-              <button
-                key={opt.id}
-                type="button"
-                disabled={qcmAnswered}
-                onClick={() => handleQcmSelect(opt.id)}
-                className={`rounded border px-3 py-2 text-left text-sm disabled:cursor-default ${style}`}
-              >
-                {opt.texte[lang]}
-              </button>
-            )
-          })}
-
-          {qcmAnswered && (
-            <div className="mt-3 rounded bg-jci-blue-50 p-3 text-sm">
-              <p className="mb-1 font-medium text-jci-blue-900">
-                {selectedOptionId === question.bonneReponseId ? t('revision.qcm.correct') : t('revision.qcm.incorrect')}
-              </p>
-              <p className="mb-1 text-jci-blue-800">{question.explication[lang]}</p>
-              <p className="text-xs text-jci-blue-500">{question.reference[lang]}</p>
-            </div>
-          )}
-
-          {qcmAnswered && (
-            <button
-              type="button"
-              onClick={goNext}
-              className="mt-3 self-end rounded bg-jci-blue-700 px-4 py-2 text-sm font-medium text-white"
-            >
-              {t('revision.qcm.next')}
-            </button>
-          )}
+    <div>
+      <div className="hero">
+        <div className="hero-inner">
+          <h1 className="hero-title text-xl md:text-2xl">
+            {t('revision.question', { current: currentIndex + 1, total: questions.length })}
+          </h1>
         </div>
-      )}
+      </div>
 
-      {question.type === 'texte_libre' && (
-        <div className="flex flex-col gap-3">
-          <textarea
-            value={responseText}
-            onChange={(e) => setResponseText(e.target.value)}
-            disabled={!!matchResult}
-            placeholder={t('revision.texteLibre.placeholder')}
-            className="min-h-[100px] rounded border border-jci-blue-200 p-3 text-sm disabled:bg-jci-blue-50"
-          />
+      <div className="px-4 py-10 md:px-8">
+        <div className="panel">
+          <div className="panel-inner max-w-2xl">
+            <div className="card">
+              <h2 className="mb-5 text-lg font-bold text-navy">{question.question[lang]}</h2>
 
-          {!matchResult && (
-            <button
-              type="button"
-              onClick={handleVerifyTexteLibre}
-              disabled={responseText.trim().length === 0}
-              className="self-end rounded bg-jci-blue-700 px-4 py-2 text-sm font-medium text-white disabled:opacity-40"
-            >
-              {t('revision.texteLibre.verify')}
-            </button>
-          )}
+              {question.type === 'qcm' && (
+                <div className="flex flex-col gap-2.5">
+                  {shuffledOptions.map((opt) => {
+                    const isSelected = selectedOptionId === opt.id
+                    const isCorrectOption = opt.id === question.bonneReponseId
+                    let style = 'border-jci-blue-200 text-jci-blue-800'
+                    if (qcmAnswered && isCorrectOption) style = 'border-green-600 bg-green-50 text-green-900'
+                    else if (qcmAnswered && isSelected) style = 'border-red-500 bg-red-50 text-red-900'
 
-          {matchResult && (
-            <div className="rounded bg-jci-blue-50 p-3 text-sm">
-              {matchResult.found.length > 0 && (
-                <div className="mb-2">
-                  <p className="font-medium text-green-800">{t('revision.texteLibre.pointsFound')}</p>
-                  <ul className="list-inside list-disc text-jci-blue-800">
-                    {matchResult.found.map((p, i) => (
-                      <li key={i}>{p[lang][0]}</li>
-                    ))}
-                  </ul>
+                    return (
+                      <button
+                        key={opt.id}
+                        type="button"
+                        disabled={qcmAnswered}
+                        onClick={() => handleQcmSelect(opt.id)}
+                        className={`flex items-center gap-3 rounded-[5px] border px-4 py-4 text-left text-sm disabled:cursor-default ${style}`}
+                      >
+                        {qcmAnswered && isCorrectOption && <CheckCircleIcon className="h-5 w-5 shrink-0 text-green-700" />}
+                        {qcmAnswered && !isCorrectOption && isSelected && (
+                          <XCircleIcon className="h-5 w-5 shrink-0 text-red-600" />
+                        )}
+                        <span>{opt.texte[lang]}</span>
+                      </button>
+                    )
+                  })}
+
+                  {qcmAnswered && (
+                    <div className="mt-2 flex items-start gap-2 rounded-[5px] bg-jci-blue-50 p-4 text-sm">
+                      {selectedOptionId === question.bonneReponseId ? (
+                        <CheckCircleIcon className="mt-0.5 h-5 w-5 shrink-0 text-green-700" />
+                      ) : (
+                        <XCircleIcon className="mt-0.5 h-5 w-5 shrink-0 text-red-600" />
+                      )}
+                      <div>
+                        <p className="mb-1 font-semibold text-navy">
+                          {selectedOptionId === question.bonneReponseId
+                            ? t('revision.qcm.correct')
+                            : t('revision.qcm.incorrect')}
+                        </p>
+                        <p className="mb-1 text-jci-blue-800">{question.explication[lang]}</p>
+                        <p className="text-xs text-jci-blue-500">{question.reference[lang]}</p>
+                      </div>
+                    </div>
+                  )}
+
+                  {qcmAnswered && (
+                    <button type="button" onClick={goNext} className="btn-primary btn-arrow mt-2 self-end">
+                      {t('revision.qcm.next')}
+                    </button>
+                  )}
                 </div>
               )}
-              {matchResult.missing.length > 0 && (
-                <div className="mb-2">
-                  <p className="font-medium text-amber-800">{t('revision.texteLibre.pointsMissing')}</p>
-                  <ul className="list-inside list-disc text-jci-blue-800">
-                    {matchResult.missing.map((p, i) => (
-                      <li key={i}>{p[lang][0]}</li>
-                    ))}
-                  </ul>
+
+              {question.type === 'texte_libre' && (
+                <div className="flex flex-col gap-3">
+                  <textarea
+                    value={responseText}
+                    onChange={(e) => setResponseText(e.target.value)}
+                    disabled={!!matchResult}
+                    placeholder={t('revision.texteLibre.placeholder')}
+                    className="field-input min-h-[120px] disabled:bg-jci-blue-50"
+                  />
+
+                  {!matchResult && (
+                    <button
+                      type="button"
+                      onClick={handleVerifyTexteLibre}
+                      disabled={responseText.trim().length === 0}
+                      className="btn-primary self-end"
+                    >
+                      {t('revision.texteLibre.verify')}
+                    </button>
+                  )}
+
+                  {matchResult && (
+                    <div className="rounded-[5px] bg-jci-blue-50 p-4 text-sm">
+                      {matchResult.found.length > 0 && (
+                        <div className="mb-3 flex items-start gap-2">
+                          <CheckCircleIcon className="mt-0.5 h-5 w-5 shrink-0 text-green-700" />
+                          <div>
+                            <p className="font-semibold text-green-800">{t('revision.texteLibre.pointsFound')}</p>
+                            <ul className="list-inside list-disc text-jci-blue-800">
+                              {matchResult.found.map((p, i) => (
+                                <li key={i}>{p[lang][0]}</li>
+                              ))}
+                            </ul>
+                          </div>
+                        </div>
+                      )}
+                      {matchResult.missing.length > 0 && (
+                        <div className="mb-3 flex items-start gap-2">
+                          <XCircleIcon className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" />
+                          <div>
+                            <p className="font-semibold text-amber-800">{t('revision.texteLibre.pointsMissing')}</p>
+                            <ul className="list-inside list-disc text-jci-blue-800">
+                              {matchResult.missing.map((p, i) => (
+                                <li key={i}>{p[lang][0]}</li>
+                              ))}
+                            </ul>
+                          </div>
+                        </div>
+                      )}
+                      <p className="mb-1 font-semibold text-navy">{t('revision.texteLibre.modelAnswer')}</p>
+                      <p className="mb-2 text-jci-blue-800">{question.reponseModele[lang]}</p>
+                      <p className="mb-3 text-xs italic text-jci-blue-500">{t('revision.texteLibre.disclaimer')}</p>
+
+                      {!selfAssessment ? (
+                        <div className="flex flex-wrap gap-2">
+                          <button
+                            type="button"
+                            onClick={() => handleSelfAssessment('bon')}
+                            className="btn bg-green-600 text-white hover:bg-green-700"
+                          >
+                            <CheckCircleIcon className="h-4 w-4" />
+                            {t('revision.texteLibre.markGood')}
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => handleSelfAssessment('a_revoir')}
+                            className="btn bg-amber-500 text-white hover:bg-amber-600"
+                          >
+                            <XCircleIcon className="h-4 w-4" />
+                            {t('revision.texteLibre.markReview')}
+                          </button>
+                        </div>
+                      ) : (
+                        <button type="button" onClick={goNext} className="btn-primary btn-arrow">
+                          {t('revision.qcm.next')}
+                        </button>
+                      )}
+
+                      <p className="mt-2 text-xs text-jci-blue-400">{question.reference[lang]}</p>
+                    </div>
+                  )}
                 </div>
               )}
-              <p className="mb-1 font-medium text-jci-blue-900">{t('revision.texteLibre.modelAnswer')}</p>
-              <p className="mb-2 text-jci-blue-800">{question.reponseModele[lang]}</p>
-              <p className="mb-3 text-xs italic text-jci-blue-500">{t('revision.texteLibre.disclaimer')}</p>
-
-              {!selfAssessment ? (
-                <div className="flex gap-2">
-                  <button
-                    type="button"
-                    onClick={() => handleSelfAssessment('bon')}
-                    className="rounded bg-green-600 px-3 py-2 text-sm font-medium text-white"
-                  >
-                    {t('revision.texteLibre.markGood')}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => handleSelfAssessment('a_revoir')}
-                    className="rounded bg-amber-500 px-3 py-2 text-sm font-medium text-white"
-                  >
-                    {t('revision.texteLibre.markReview')}
-                  </button>
-                </div>
-              ) : (
-                <button
-                  type="button"
-                  onClick={goNext}
-                  className="rounded bg-jci-blue-700 px-4 py-2 text-sm font-medium text-white"
-                >
-                  {t('revision.qcm.next')}
-                </button>
-              )}
-
-              <p className="mt-2 text-xs text-jci-blue-400">{question.reference[lang]}</p>
             </div>
-          )}
+          </div>
         </div>
-      )}
+      </div>
     </div>
   )
 }

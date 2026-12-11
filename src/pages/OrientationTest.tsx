@@ -14,8 +14,27 @@ import {
 import type { PosteCible } from '../types/content'
 import type { OrientationAttemptRow } from '../types/db'
 import { OrientationResult } from '../components/OrientationResult'
+import { CheckCircleIcon } from '../components/icons'
 
 type Mode = 'intro' | 'testing' | 'result'
+
+function Hero({ title, subtitle }: { title: string; subtitle?: string }) {
+  return (
+    <div className="hero">
+      <div className="hero-inner">
+        <h1 className="hero-title text-2xl md:text-3xl">{title}</h1>
+        {subtitle && <p className="mt-3 max-w-2xl text-jci-blue-100">{subtitle}</p>}
+        <div className="hero-dashes">
+          <span />
+          <span />
+          <span />
+          <span />
+          <span />
+        </div>
+      </div>
+    </div>
+  )
+}
 
 export function OrientationTest() {
   const { t } = useTranslation()
@@ -105,123 +124,138 @@ export function OrientationTest() {
 
   if (mode === 'intro') {
     return (
-      <div className="mx-auto max-w-2xl px-4 py-10">
-        <h1 className="mb-2 text-2xl font-semibold text-jci-blue-900">{t('orientation.title')}</h1>
-        <p className="mb-6 text-sm text-jci-blue-700">{t('orientation.intro')}</p>
-        <button
-          type="button"
-          onClick={startTest}
-          className="mb-8 rounded bg-jci-blue-700 px-4 py-2 font-medium text-white"
-        >
-          {history.length > 0 ? t('orientation.retry') : t('orientation.start')}
-        </button>
+      <div>
+        <Hero title={t('orientation.title')} subtitle={t('orientation.intro')} />
+        <div className="px-4 py-10 md:px-8">
+          <div className="panel">
+            <div className="panel-inner max-w-2xl">
+              <button type="button" onClick={startTest} className="btn-primary btn-arrow mb-10">
+                {history.length > 0 ? t('orientation.retry') : t('orientation.start')}
+              </button>
 
-        <h2 className="mb-2 text-lg font-semibold text-jci-blue-900">{t('orientation.history.title')}</h2>
-        {history.length === 0 ? (
-          <p className="text-sm text-jci-blue-600">{t('orientation.history.empty')}</p>
-        ) : (
-          <div className="flex flex-col gap-6">
-            {history.map((attempt) => (
-              <div key={attempt.id}>
-                <p className="mb-2 text-xs text-jci-blue-500">
-                  {t('orientation.history.passedOn', {
-                    date: new Date(attempt.completed_at).toLocaleDateString(lang === 'ar' ? 'ar-TN' : 'fr-FR'),
-                  })}
-                </p>
-                <OrientationResult ranking={attempt.ranking} />
-              </div>
-            ))}
+              <h2 className="mb-4 text-lg font-bold text-navy">{t('orientation.history.title')}</h2>
+              {history.length === 0 ? (
+                <p className="text-sm text-jci-blue-600">{t('orientation.history.empty')}</p>
+              ) : (
+                <div className="flex flex-col gap-4">
+                  {history.map((attempt) => (
+                    <div key={attempt.id} className="card">
+                      <p className="mb-2 text-xs text-jci-blue-500">
+                        {t('orientation.history.passedOn', {
+                          date: new Date(attempt.completed_at).toLocaleDateString(lang === 'ar' ? 'ar-TN' : 'fr-FR'),
+                        })}
+                      </p>
+                      <OrientationResult ranking={attempt.ranking} />
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
           </div>
-        )}
+        </div>
       </div>
     )
   }
 
   if (mode === 'result' && ranking) {
     return (
-      <div className="mx-auto max-w-2xl px-4 py-10">
-        <h1 className="mb-6 text-2xl font-semibold text-jci-blue-900">{t('orientation.result.title')}</h1>
-        {saveError && <p className="mb-4 text-sm text-red-600">{t('orientation.error.save')}</p>}
-        <OrientationResult ranking={ranking} />
-        <button
-          type="button"
-          onClick={startTest}
-          className="mt-6 rounded bg-jci-blue-700 px-4 py-2 font-medium text-white"
-        >
-          {t('orientation.retry')}
-        </button>
+      <div>
+        <Hero title={t('orientation.result.title')} />
+        <div className="px-4 py-10 md:px-8">
+          <div className="panel">
+            <div className="panel-inner max-w-2xl">
+              <div className="card">
+                {saveError && <p className="mb-4 text-sm text-red-600">{t('orientation.error.save')}</p>}
+                <OrientationResult ranking={ranking} />
+              </div>
+              <button type="button" onClick={startTest} className="btn-primary btn-arrow mt-6">
+                {t('orientation.retry')}
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
     )
   }
 
   // mode === 'testing'
   return (
-    <div className="mx-auto max-w-2xl px-4 py-10">
-      <p className="mb-2 text-sm text-jci-blue-500">
-        {t('orientation.question', { current: currentIndex + 1, total: orientationQuestions.length })}
-      </p>
-      <h1 className="mb-6 text-xl font-semibold text-jci-blue-900">{question.texte[lang]}</h1>
+    <div>
+      <Hero title={t('orientation.question', { current: currentIndex + 1, total: orientationQuestions.length })} />
+      <div className="px-4 py-10 md:px-8">
+        <div className="panel">
+          <div className="panel-inner max-w-2xl">
+            <div className="card">
+              <h2 className="mb-6 text-lg font-bold text-navy">{question.texte[lang]}</h2>
 
-      <fieldset className="mb-6">
-        <legend className="mb-2 text-sm font-medium text-jci-blue-800">{t('orientation.firstChoice')}</legend>
-        <div className="flex flex-col gap-2">
-          {shuffledOptions.map((opt) => (
-            <button
-              key={opt.id}
-              type="button"
-              onClick={() => choose('first', opt.posteId)}
-              disabled={draft.second === opt.posteId}
-              className={`rounded border px-3 py-2 text-left text-sm disabled:cursor-not-allowed disabled:opacity-40 ${
-                draft.first === opt.posteId
-                  ? 'border-jci-blue-700 bg-jci-blue-50 font-medium text-jci-blue-900'
-                  : 'border-jci-blue-200 text-jci-blue-800'
-              }`}
-            >
-              {opt.texte[lang]}
-            </button>
-          ))}
+              <fieldset className="mb-6">
+                <legend className="mb-2 text-sm font-semibold text-jci-blue-800">{t('orientation.firstChoice')}</legend>
+                <div className="flex flex-col gap-2">
+                  {shuffledOptions.map((opt) => {
+                    const isSelected = draft.first === opt.posteId
+                    return (
+                      <button
+                        key={opt.id}
+                        type="button"
+                        onClick={() => choose('first', opt.posteId)}
+                        disabled={draft.second === opt.posteId}
+                        className={`flex items-center gap-3 rounded-[5px] border px-4 py-3.5 text-left text-sm disabled:cursor-not-allowed disabled:opacity-40 ${
+                          isSelected
+                            ? 'border-jci-blue-700 bg-jci-blue-50 font-medium text-jci-blue-900'
+                            : 'border-jci-blue-200 text-jci-blue-800'
+                        }`}
+                      >
+                        {isSelected && <CheckCircleIcon className="h-5 w-5 shrink-0 text-jci-blue-700" />}
+                        <span>{opt.texte[lang]}</span>
+                      </button>
+                    )
+                  })}
+                </div>
+              </fieldset>
+
+              <fieldset className="mb-6">
+                <legend className="mb-2 text-sm font-semibold text-jci-blue-800">{t('orientation.secondChoice')}</legend>
+                <div className="flex flex-col gap-2">
+                  {shuffledOptions.map((opt) => {
+                    const isSelected = draft.second === opt.posteId
+                    return (
+                      <button
+                        key={opt.id}
+                        type="button"
+                        onClick={() => choose('second', opt.posteId)}
+                        disabled={draft.first === opt.posteId}
+                        className={`flex items-center gap-3 rounded-[5px] border px-4 py-3.5 text-left text-sm disabled:cursor-not-allowed disabled:opacity-40 ${
+                          isSelected
+                            ? 'border-jci-blue-700 bg-jci-blue-50 font-medium text-jci-blue-900'
+                            : 'border-jci-blue-200 text-jci-blue-800'
+                        }`}
+                      >
+                        {isSelected && <CheckCircleIcon className="h-5 w-5 shrink-0 text-jci-blue-700" />}
+                        <span>{opt.texte[lang]}</span>
+                      </button>
+                    )
+                  })}
+                </div>
+              </fieldset>
+
+              {formError && <p className="mb-4 text-sm text-red-600">{t('orientation.error.incomplete')}</p>}
+
+              <div className="flex justify-between">
+                <button
+                  type="button"
+                  onClick={() => goTo(Math.max(0, currentIndex - 1))}
+                  disabled={currentIndex === 0}
+                  className="btn-secondary disabled:opacity-40"
+                >
+                  {t('orientation.prev')}
+                </button>
+                <button type="button" onClick={handleNext} className="btn-primary btn-arrow">
+                  {isLast ? t('orientation.submit') : t('orientation.next')}
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
-      </fieldset>
-
-      <fieldset className="mb-6">
-        <legend className="mb-2 text-sm font-medium text-jci-blue-800">{t('orientation.secondChoice')}</legend>
-        <div className="flex flex-col gap-2">
-          {shuffledOptions.map((opt) => (
-            <button
-              key={opt.id}
-              type="button"
-              onClick={() => choose('second', opt.posteId)}
-              disabled={draft.first === opt.posteId}
-              className={`rounded border px-3 py-2 text-left text-sm disabled:cursor-not-allowed disabled:opacity-40 ${
-                draft.second === opt.posteId
-                  ? 'border-jci-blue-700 bg-jci-blue-50 font-medium text-jci-blue-900'
-                  : 'border-jci-blue-200 text-jci-blue-800'
-              }`}
-            >
-              {opt.texte[lang]}
-            </button>
-          ))}
-        </div>
-      </fieldset>
-
-      {formError && <p className="mb-4 text-sm text-red-600">{t('orientation.error.incomplete')}</p>}
-
-      <div className="flex justify-between">
-        <button
-          type="button"
-          onClick={() => goTo(Math.max(0, currentIndex - 1))}
-          disabled={currentIndex === 0}
-          className="rounded border border-jci-blue-200 px-4 py-2 text-sm text-jci-blue-700 disabled:opacity-40"
-        >
-          {t('orientation.prev')}
-        </button>
-        <button
-          type="button"
-          onClick={handleNext}
-          className="rounded bg-jci-blue-700 px-4 py-2 text-sm font-medium text-white"
-        >
-          {isLast ? t('orientation.submit') : t('orientation.next')}
-        </button>
       </div>
     </div>
   )

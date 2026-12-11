@@ -4,6 +4,8 @@ import { useTranslation } from 'react-i18next'
 import { AuthProvider, useAuth } from './context/AuthContext'
 import { ProtectedRoute } from './components/ProtectedRoute'
 import { LanguageSwitcher } from './components/LanguageSwitcher'
+import { BottomNav } from './components/BottomNav'
+import { Footer } from './components/Footer'
 import { Login } from './pages/auth/Login'
 import { Signup } from './pages/auth/Signup'
 import { ForgotPassword } from './pages/auth/ForgotPassword'
@@ -20,28 +22,52 @@ function Shell({ children }: { children: ReactNode }) {
   const { session, profile, signOut } = useAuth()
 
   return (
-    <div className="flex min-h-screen flex-col">
-      <header className="flex flex-wrap items-center justify-between gap-2 border-b border-jci-blue-100 px-4 py-3">
-        <Link to="/" className="font-semibold text-jci-blue-900">
-          {t('app.title')}
-        </Link>
-        <nav className="flex flex-wrap items-center gap-4 text-sm">
-          {session && (
-            <>
-              <Link to="/">{t('nav.home')}</Link>
-              <Link to="/postes">{t('nav.postes')}</Link>
-              {profile?.role === 'membre' && <Link to="/orientation">{t('nav.orientation')}</Link>}
-              <Link to="/revision">{t('nav.revision')}</Link>
-              {profile?.role === 'president' && <Link to="/tableau-de-bord">{t('nav.dashboard')}</Link>}
-              <button type="button" onClick={signOut} className="text-jci-blue-600 underline">
+    <div className="flex min-h-screen flex-col bg-white">
+      <header className="sticky top-0 z-10 border-b border-jci-blue-100 bg-white">
+        <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-3 px-4 py-3">
+          <Link to="/" className="text-lg font-extrabold text-navy">
+            {t('app.title')}
+          </Link>
+          <nav className="flex flex-wrap items-center gap-6 text-sm font-medium">
+            {session && (
+              <>
+                <Link to="/" className="hidden text-jci-blue-900 hover:text-jci-blue-700 md:inline">
+                  {t('nav.home')}
+                </Link>
+                <Link to="/postes" className="hidden text-jci-blue-900 hover:text-jci-blue-700 md:inline">
+                  {t('nav.postes')}
+                </Link>
+                {profile?.role === 'membre' && (
+                  <Link to="/orientation" className="hidden text-jci-blue-900 hover:text-jci-blue-700 md:inline">
+                    {t('nav.orientation')}
+                  </Link>
+                )}
+                <Link to="/revision" className="hidden text-jci-blue-900 hover:text-jci-blue-700 md:inline">
+                  {t('nav.revision')}
+                </Link>
+                {profile?.role === 'president' && (
+                  <Link to="/tableau-de-bord" className="hidden text-jci-blue-900 hover:text-jci-blue-700 md:inline">
+                    {t('nav.dashboard')}
+                  </Link>
+                )}
+              </>
+            )}
+            <LanguageSwitcher />
+            {session ? (
+              <button type="button" onClick={signOut} className="btn-primary">
                 {t('nav.logout')}
               </button>
-            </>
-          )}
-          <LanguageSwitcher />
-        </nav>
+            ) : (
+              <Link to="/connexion" className="btn-primary">
+                {t('home.landing.login')}
+              </Link>
+            )}
+          </nav>
+        </div>
       </header>
-      <main className="flex-1">{children}</main>
+      <main className="page-content flex-1">{children}</main>
+      <Footer />
+      <BottomNav />
     </div>
   )
 }
@@ -57,14 +83,7 @@ export default function App() {
             <Route path="/mot-de-passe-oublie" element={<ForgotPassword />} />
             <Route path="/reinitialiser-mot-de-passe" element={<ResetPassword />} />
             <Route path="/non-autorise" element={<NotAuthorized />} />
-            <Route
-              path="/"
-              element={
-                <ProtectedRoute>
-                  <Home />
-                </ProtectedRoute>
-              }
-            />
+            <Route path="/" element={<Home />} />
             <Route
               path="/postes"
               element={

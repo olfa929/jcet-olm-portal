@@ -20,11 +20,7 @@ export function OrientationResult({ ranking }: { ranking: PosteRanking[] }) {
               {r.rank}
             </span>
             <span className="font-medium text-jci-blue-900">{getPosteNom(r.posteId, lang)}</span>
-            {r.exAequo && (
-              <span className="rounded bg-amber-50 px-2 py-0.5 text-xs font-medium text-amber-800">
-                {t('orientation.result.exAequo')}
-              </span>
-            )}
+            {r.exAequo && <span className="badge-warning">{t('orientation.result.exAequo')}</span>}
           </div>
           <span className="text-lg font-semibold text-jci-blue-700">{r.pct}%</span>
         </div>
