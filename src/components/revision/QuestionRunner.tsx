@@ -31,9 +31,12 @@ export function QuestionRunner({ questions, onFinish }: { questions: RevisionQue
     if (session) void fetchProgressMap(session.user.id).then(setProgressMap)
   }, [session])
 
-  const question = questions[currentIndex]
+  // Une fois la dernière question répondue, currentIndex dépasse la liste
+  // (voir goNext) : question est alors undefined jusqu'à ce que le rendu du
+  // résumé prenne le relais plus bas. Le hook doit rester inconditionnel.
+  const question = questions[currentIndex] as RevisionQuestion | undefined
   const shuffledOptions = useMemo(
-    () => (question.type === 'qcm' ? shuffle(question.options) : []),
+    () => (question?.type === 'qcm' ? shuffle(question.options) : []),
     [question],
   )
 
@@ -55,7 +58,7 @@ export function QuestionRunner({ questions, onFinish }: { questions: RevisionQue
   }
 
   const handleQcmSelect = async (optionId: string) => {
-    if (qcmAnswered || question.type !== 'qcm') return
+    if (!question || qcmAnswered || question.type !== 'qcm') return
     setSelectedOptionId(optionId)
     setQcmAnswered(true)
     const isCorrect = optionId === question.bonneReponseId
@@ -74,12 +77,12 @@ export function QuestionRunner({ questions, onFinish }: { questions: RevisionQue
   }
 
   const handleVerifyTexteLibre = () => {
-    if (question.type !== 'texte_libre') return
+    if (!question || question.type !== 'texte_libre') return
     setMatchResult(matchKeywords(responseText, question.pointsCles, lang))
   }
 
   const handleSelfAssessment = async (assessment: 'bon' | 'a_revoir') => {
-    if (question.type !== 'texte_libre') return
+    if (!question || question.type !== 'texte_libre') return
     setSelfAssessment(assessment)
     const isCorrect = assessment === 'bon'
     if (isCorrect) setCorrectCount((c) => c + 1)
@@ -101,7 +104,7 @@ export function QuestionRunner({ questions, onFinish }: { questions: RevisionQue
     }
   }
 
-  if (currentIndex >= questions.length) {
+  if (!question) {
     return (
       <div>
         <div className="hero">
